@@ -2,8 +2,8 @@
 user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Aumente sua marca com o Adobe Brand Visibility. Acompanhe menções, descubra insights e domine a pesquisa orientada por IA. Comece a otimizar agora mesmo para assumir o controle de sua visualização
-nudge: prod
-source-git-commit: 298beffb28570abcd06cc760fa624826d8a6809d
+nudge: all
+source-git-commit: be14d1f0be4f41f508899a5a91d0ccdf88ddef8b
 workflow-type: tm+mt
 source-wordcount: '211'
 ht-degree: 63%
