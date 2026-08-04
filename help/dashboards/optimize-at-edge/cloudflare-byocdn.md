@@ -4,26 +4,15 @@ description: Saiba como configurar o Cloudflare BYOCDN para otimizar no Edge no 
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: d095671a-1355-40aa-8b5f-06c33c68080bid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 1921
-ht-degree: 91%
+source-wordcount: 1706
+ht-degree: 75%
 
 ---
 
@@ -70,46 +59,27 @@ Os seguintes cabeçalhos devem ser definidos nas solicitações para o back-end 
 
 ## Opções de configuração
 
-Há duas maneiras de configurar o Cloudflare Worker para a otimização na borda:
+Há duas maneiras de configurar o Cloud Flare para otimizar na Edge:
 
-* [**Opção 1: implantar no Cloudflare (recomendado)**](#option-1-deploy-to-cloudflare). Cria automaticamente um novo worker e solicita as variáveis e os segredos de ambiente necessários. Use esta opção se você ainda não tiver um Cloudflare Worker para este domínio.
-* [**Opção 2: configuração manual**](#option-2-manual-setup). Instruções passo a passo para criar e configurar o worker você mesmo. Use esta opção se você já tiver um Cloud Worker configurado no seu domínio — é necessário mesclar o código do Edge Optimize ao seu worker existente (consulte [Etapa 2: adicionar o código do Worker](#option-2-manual-setup)) ou se preferir controle total sobre a implantação.
+* [**Opção 1: Configuração guiada no Adobe Brand Visibility (recomendado)**](#option-1-guided-setup-in-adobe-brand-visibility) — Usa o Adobe Brand Visibility para implantar o Worker, adicionar a rota e verificar a configuração.
+* [**Opção 2: configuração manual**](#option-2-manual-setup) — fornece instruções passo a passo para criar e configurar o Trabalhador você mesmo. Use essa opção se você já tiver um Cloud Worker para o domínio e precisar unir o código de otimização do Edge a ele, ou se preferir ter controle total sobre a implantação.
 
-Independentemente da opção escolhida, você deve vincular manualmente o worker ao seu domínio. Consulte a [Etapa: adicionar uma rota ao seu domínio](#add-a-route-to-your-domain).
+Para a configuração manual, você deve vincular manualmente o Worker ao seu domínio. Consulte [Adicionar uma rota ao seu domínio](#add-a-route-to-your-domain).
 
-## Opção 1: implantar no Cloudflare
+## Opção 1: configuração guiada no Adobe Brand Visibility
 
-Esta opção usa o botão **Implantar na Cloudfare** para criar automaticamente o worker e configurar as variáveis de ambiente e os segredos necessários na sua conta da Cloudfare. Essa é a maneira mais rápida de começar se você estiver configurando um novo worker.
+1. Abra a **Configuração da CDN** para a URL que você deseja configurar.
+2. Em **Implantar otimizações em Agentes de IA**, selecione **Habilitar** se necessário.
+3. Selecione **Implantar roteamento em Cloudflare**.
+4. Selecione **Conectar com OAuth de Cloudflare**. Faça logon com um usuário do Cloud Flare que possa gerenciar rotas de Workers e Worker e, em seguida, aprove o acesso à conta e à zona corretas. Não é necessário inserir um token de API no Adobe Brand Visibility.
+5. Selecione a zona Cloud para o site. Certifique-se de que o nome de host de destino tenha um registro DNS com proxy aplicado e não seja manipulado por um Worker personalizado existente ou uma rota de Worker sobreposta.
+6. Siga as etapas guiadas para implantar o Worker dedicado, adicionar a rota e verificar a configuração.
 
->[!IMPORTANT]
+![Implantar roteamento em Cloud Flare a partir do Adobe Brand Visibility](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
 >
->Use esta opção somente se você **não** tem um Cloudflare Worker em seu domínio. Se você já tem um worker, use a [Opção 2: configuração manual](#option-2-manual-setup) para adicionar a lógica de roteamento do Edge Otimize ao worker existente.
-
-### Etapa 1: implantar o trabalhador
-
-Clique no botão abaixo para implantar o worker do Edge Otimize na sua conta da Cloudflare:
-
-[![Implantar na Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/cloudflare/automation)
-
-### Etapa 2: Preencha o formulário de implantação
-
-Clicar no botão abre a página Configuração de workers. Preencha o formulário da seguinte maneira:
-
-![Página de configuração de Cloudflare Workers](/help/assets/optimize-at-edge/cloudflare-deploy-form.png)
-
-1. **Conta Git**: selecione sua conta do GitHub ou GitLab no menu suspenso. A Cloudflare bifurca o código do worker em um repositório em sua conta. Se nenhuma conta estiver listada, você poderá adicionar uma nova conexão diretamente da lista suspensa selecionando **+ Nova conexão GitHub** ou **+ Nova conexão GitLab**. Para obter mais informações, consulte o [Guia de integração do Cloudflare Git](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/github-integration/).
-
-   ![Menu suspenso da conta Git mostrando as opções Nova conexão com o GitHub e Nova conexão com o GitLab](/help/assets/optimize-at-edge/cloudflare-git-connection.png)
-2. **Criar repositório Git privado**: deixe esta opção marcada (padrão).
-3. **Nome do projeto**: deixe como `edge-optimize-router` ou insira um nome de sua escolha.
-4. **EDGE_OPTIMIZE_API_KEY**: cole a chave da API do Edge Optimize fornecida pela Adobe. Esse valor é armazenado como um segredo criptografado.
-5. **EDGE_OTIMIZE_TARGET_HOST**: insira o domínio do site sem o protocolo (por exemplo, `www.example.com`).
-6. **Comando de build**: deixe vazio.
-7. **Comando de implantação**: deixe como `npm run deploy` (pré-preenchido).
-8. **Builds para ramificações de não produção**: deixe desmarcado. Este é um recurso de fluxo de trabalho de desenvolvedor e não é necessário para esta implantação.
-9. Clique em **Criar e implantar**.
-
-Após a implantação do worker, prossiga para [Adicionar uma rota ao seu domínio](#add-a-route-to-your-domain) para vincular o worker ao seu domínio. O roteamento não é configurado automaticamente e deve ser concluído manualmente.
+>A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
 
 ## Opção 2: configuração manual
 
@@ -151,7 +121,7 @@ As variáveis de ambiente armazenam configurações confidenciais, como sua chav
 
 ## Adicionar uma rota ao seu domínio {#add-a-route-to-your-domain}
 
-Independentemente da opção de configuração usada, você deve vincular manualmente o trabalhador ao seu domínio. Essa etapa ativa o trabalhador em seu tráfego.
+Se você usou a configuração manual, vincule manualmente o Worker ao seu domínio. Essa etapa ativa o Trabalhador em seu tráfego.
 
 1. Vá para as **Configurações** > **Acionadores** do seu trabalhador.
 2. Em **Rotas**, clique em **Adicionar rota**.
