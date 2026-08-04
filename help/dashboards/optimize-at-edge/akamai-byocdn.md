@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 797
-ht-degree: 67%
+source-wordcount: 1170
+ht-degree: 46%
 
 ---
 
@@ -38,11 +38,57 @@ Antes de configurar as regras do Akamai Property Manager, verifique se você tem
 * Uma chave de API de otimização do Edge recuperada da interface do usuário do Adobe Brand Visibility. Para obter as etapas, consulte [Recuperar suas chaves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Opcional) Para testar o roteamento de preparo, consulte [Chave de API de preparo](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
+## Opções de configuração
+
+Há duas maneiras de configurar o Akamai para otimizar na Edge:
+
+* [**Opção 1: Configuração guiada no Adobe Brand Visibility (recomendado)**](#option-1-guided-setup-in-adobe-brand-visibility) — Use o Adobe Brand Visibility para implantar a configuração de roteamento.
+* [**Opção 2: configuração manual**](#option-2-manual-setup) — configure o roteamento no Akamai Property Manager.
+
+## Opção 1: configuração guiada no Adobe Brand Visibility
+
+A configuração guiada requer um cliente da API do Akamai EdgeGrid em sua própria conta do Akamai, com **acesso do Gerenciador de Propriedades (PAPI) — LEITURA-GRAVAÇÃO** ao grupo e contrato da propriedade de destino e permissão para ativar versões de propriedade no Armazenamento temporário e na Produção do Akamai. O Adobe Brand Visibility usa essas credenciais somente para a configuração e não as armazena.
+
+### Preparar o cliente da API do Akamai EdgeGrid
+
+Se você ainda não tiver um cliente de API adequado, crie um no Centro de controle do Akamai:
+
+1. Abra **Administração > Identidade e acesso**.
+2. Em **Usuários e Clientes de API**, selecione **Criar cliente de API**.
+3. Selecione **Eu**, depois **Avançado**. Limitar o cliente ao **Gerenciador de Propriedades (PAPI) — LEITURA-GRAVAÇÃO**, reter somente o grupo de destino e o contrato e confirmar a permissão para ativação em Preparo e Produção.
+4. Crie o cliente e baixe ou copie imediatamente o arquivo de credencial. Você precisa do segredo do cliente, host da API, token de acesso e token do cliente. O segredo do cliente é exibido apenas uma vez.
+
+![Criar um cliente de API no Gerenciamento de Identidade e Acesso do Akamai](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+
+![Restringir o cliente da API ao READ-WRITE do Property Manager (PAPI)](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+
+>[!NOTE]
+>
+>Armazene o arquivo de credencial no gerenciador de segredos aprovado pela organização. A Adobe Brand Visibility não armazena essas credenciais; elas permanecem na sessão do navegador e são apagadas quando você fecha o painel de implantação.
+
+### Implantar a configuração de roteamento
+
+1. Abra a **Configuração da CDN** para a URL que você deseja configurar.
+2. Em **Implantar otimizações em Agentes de IA**, selecione **Habilitar** se necessário.
+3. Selecione **Implantar roteamento no Akamai (Beta)**.
+4. Cole o arquivo de credencial do EdgeGrid ou insira o segredo do cliente, o host da API, o token de acesso e o token do cliente individualmente e conecte.
+5. Selecione a propriedade do Akamai, revise as alterações propostas e siga as etapas guiadas para implantar. Obtenha aprovação antes de ativar a nova versão de propriedade.
+
+![Implantar roteamento no Akamai a partir do Adobe Brand Visibility](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
+>
+>A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+
+## Opção 2: configuração manual
+
+Use as etapas a seguir para configurar as regras do Akamai Property Manager manualmente.
+
 **Configuração**
 
 A seguinte regra do Akamai Property Manager roteia o tráfego agêntico da página HTML para o Edge Optimize. A configuração inclui as seguintes etapas:
 
-## &#x200B;1. Definir critérios de roteamento (correspondência de tráfego do usuário-agente e do HTML)
+### &#x200B;1. Definir critérios de roteamento (correspondência de tráfego do usuário-agente e do HTML)
 
 Definir roteamento para os seguintes agentes de usuário:
 
@@ -64,7 +110,7 @@ Definir roteamento para os seguintes agentes de usuário:
 
 ![Definir critérios de roteamento](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-## &#x200B;2. Definir origem e comportamento do SSL
+### &#x200B;2. Definir origem e comportamento do SSL
 
 Definir origem como `live.edgeoptimize.net` e Corresponder SAN a `*.edgeoptimize.net`
 
@@ -74,17 +120,17 @@ Definir origem como `live.edgeoptimize.net` e Corresponder SAN a `*.edgeoptimize
 
 ![Definir origem e comportamento do SSL](/help/assets/optimize-at-edge/akamai-step2-origin.png)
 
-## &#x200B;3. Definir variável de chave de cache
+### &#x200B;3. Definir variável de chave de cache
 
 Defina a variável de chave de cache `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` como `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}`
 
 ![Definir variável de chave de cache](/help/assets/optimize-at-edge/akamai-step3-cachekey.png)
 
-## &#x200B;4. Regras de armazenamento em cache
+### &#x200B;4. Regras de armazenamento em cache
 
 ![Regras de armazenamento em cache](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-## &#x200B;5. Modificar Cabeçalhos de Solicitação Recebidos
+### &#x200B;5. Modificar Cabeçalhos de Solicitação Recebidos
 
 Defina os seguintes cabeçalhos de solicitação recebida:
 `x-edgeoptimize-api-key` para a chave de API recuperada de LLMO
@@ -93,7 +139,7 @@ Defina os seguintes cabeçalhos de solicitação recebida:
 
 ![Modificar cabeçalhos de solicitação de entrada](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-## Permitir otimização no Edge por meio de regras de firewall (opcional)
+### Permitir otimização no Edge por meio de regras de firewall (opcional)
 
 {{waf-allowlist-setup}}
 
@@ -103,25 +149,25 @@ Defina os seguintes cabeçalhos de solicitação recebida:
 >
 >Adicione também o agente de usuário `*AdobeEdgeOptimize/1.0*` e o cabeçalho `x-edgeoptimize-fetcher-key` à lista de permissões no Akamai Bot Manager.
 
-## &#x200B;6. Modificar Cabeçalhos de Resposta Recebida
+### &#x200B;6. Modificar Cabeçalhos de Resposta Recebida
 
 ![Modificar cabeçalhos de resposta de entrada](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
-## &#x200B;7. Modificação da ID de cache
+### &#x200B;7. Modificação da ID de cache
 
 ![Modificação da ID do cache](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-## &#x200B;8. Modificar Cabeçalhos de Solicitações Enviadas
+### &#x200B;8. Modificar Cabeçalhos de Solicitações Enviadas
 
 Definir cabeçalho `x-forwarded-host` como `{{builtin.AK_HOST}}`
 
 ![Modificar cabeçalhos de solicitações de saída](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
 
-## &#x200B;9. Failover do site
+### &#x200B;9. Failover do site
 
 A configuração de failover do site tem duas partes: um comportamento de failover dentro da regra de roteamento principal Otimizar no Edge e uma regra irmã que adiciona um cabeçalho de resposta quando ocorre fallback.
 
-### 9-A. Configurar o comportamento de failover do site
+#### 9-A. Configurar o comportamento de failover do site
 
 Dentro da regra de roteamento principal Otimizar no Edge, crie uma regra filho chamada **Comportamento de Failover do Site**. Defina-o como **Corresponder a qualquer** e adicione estes critérios:
 
@@ -132,7 +178,7 @@ Dentro da regra de roteamento principal Otimizar no Edge, crie uma regra filho c
 
 ![Configurar o comportamento de failover do site](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
 
-### 9-B. Configurar a regra de cabeçalho de resposta de failover
+#### 9-B. Configurar a regra de cabeçalho de resposta de failover
 
 >[!IMPORTANT]
 >
