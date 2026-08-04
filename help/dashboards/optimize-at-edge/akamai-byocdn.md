@@ -1,0 +1,192 @@
+---
+title: Otimizar na borda – Akamai (BYOCDN)
+description: Saiba como configurar o Akamai BYOCDN para Otimizar no Edge no Adobe Brand Visibility.
+feature: Opportunities
+autotag-review: '2026-07-15T17:40:02.356Z'
+TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+workflow-type: tm+mt
+source-wordcount: 797
+ht-degree: 67%
+
+---
+
+
+# Akamai (BYOCDN)
+
+Essa configuração roteia o tráfego agêntico (solicitações de bots de IA e agentes de usuário LLM) para o serviço de back-end do Edge Optimize (`live.edgeoptimize.net`). Visitantes humanos e bots de SEO continuam sendo atendidos a partir da sua origem normalmente. Para testar a configuração, após sua conclusão, procure o cabeçalho `x-edgeoptimize-request-id` na resposta.
+
+**Pré-requisitos**
+
+Antes de configurar as regras do Akamai Property Manager, verifique se você tem:
+
+* Acesso ao Akamai Property Manager para o seu domínio.
+* Uma chave de API de otimização do Edge recuperada da interface do usuário do Adobe Brand Visibility. Para obter as etapas, consulte [Recuperar suas chaves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* (Opcional) Para testar o roteamento de preparo, consulte [Chave de API de preparo](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
+
+**Configuração**
+
+A seguinte regra do Akamai Property Manager roteia o tráfego agêntico da página HTML para o Edge Optimize. A configuração inclui as seguintes etapas:
+
+## &#x200B;1. Definir critérios de roteamento (correspondência de tráfego do usuário-agente e do HTML)
+
+Definir roteamento para os seguintes agentes de usuário:
+
+```
+ *AdobeEdgeOptimize-AI*
+ *ChatGPT-User*
+ *GPTBot*
+ *OAI-SearchBot*
+ *PerplexityBot*
+ *Perplexity-User*
+ *ClaudeBot*
+ *Claude-User*
+ *Claude-SearchBot*
+```
+
+>[!NOTE]
+>
+>Aplique a regra de roteamento Otimizar no Edge somente ao tráfego agêntico de página HTML. Uma configuração comum é usar os critérios do lado da solicitação, como **Extensão de arquivo**, para corresponder a `html` e `EMPTY_STRING` em URLs de página sem extensão. Se seu site fornece HTML de outros padrões de URL ou inclui rotas não relacionadas à página sem extensão, como pontos de acesso de API, refine a regra com critérios adicionais baseados em caminho.
+
+![Definir critérios de roteamento](/help/assets/optimize-at-edge/akamai-step1-routing.png)
+
+## &#x200B;2. Definir origem e comportamento do SSL
+
+Definir origem como `live.edgeoptimize.net` e Corresponder SAN a `*.edgeoptimize.net`
+
+>[!NOTE]
+>
+>Se a ativação de propriedade falhar depois que você adicionar a regra Otimizar na borda, verifique se a regra usa um modo de verificação SSL do servidor de origem diferente da regra padrão. Se isso acontecer, atualize a regra Otimizar na borda de forma que corresponda à regra padrão. Por exemplo, se a regra padrão usa **Configurações de plataforma**, use **Configurações de plataforma** aqui também. Se não conseguir usar a configuração necessária, entre em contato com o suporte da Akamai.
+
+![Definir origem e comportamento do SSL](/help/assets/optimize-at-edge/akamai-step2-origin.png)
+
+## &#x200B;3. Definir variável de chave de cache
+
+Defina a variável de chave de cache `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` como `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}`
+
+![Definir variável de chave de cache](/help/assets/optimize-at-edge/akamai-step3-cachekey.png)
+
+## &#x200B;4. Regras de armazenamento em cache
+
+![Regras de armazenamento em cache](/help/assets/optimize-at-edge/akamai-step4-rules.png)
+
+## &#x200B;5. Modificar Cabeçalhos de Solicitação Recebidos
+
+Defina os seguintes cabeçalhos de solicitação recebida:
+`x-edgeoptimize-api-key` para a chave de API recuperada de LLMO
+`x-edgeoptimize-config` para `LLMCLIENT=TRUE;`
+`x-edgeoptimize-url` para `{{builtin.AK_URL}}`
+
+![Modificar cabeçalhos de solicitação de entrada](/help/assets/optimize-at-edge/akamai-step5-request.png)
+
+## Permitir otimização no Edge por meio de regras de firewall (opcional)
+
+{{waf-allowlist-setup}}
+
+![Definir cabeçalho x-edgeotimize-fetcher-key no Gerenciador de Propriedades](/help/assets/optimize-at-edge/akamai-step10-fetcher-key.png)
+
+>[!NOTE]
+>
+>Adicione também o agente de usuário `*AdobeEdgeOptimize/1.0*` e o cabeçalho `x-edgeoptimize-fetcher-key` à lista de permissões no Akamai Bot Manager.
+
+## &#x200B;6. Modificar Cabeçalhos de Resposta Recebida
+
+![Modificar cabeçalhos de resposta de entrada](/help/assets/optimize-at-edge/akamai-step6-response.png)
+
+## &#x200B;7. Modificação da ID de cache
+
+![Modificação da ID do cache](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
+
+## &#x200B;8. Modificar Cabeçalhos de Solicitações Enviadas
+
+Definir cabeçalho `x-forwarded-host` como `{{builtin.AK_HOST}}`
+
+![Modificar cabeçalhos de solicitações de saída](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
+
+## &#x200B;9. Failover do site
+
+A configuração de failover do site tem duas partes: um comportamento de failover dentro da regra de roteamento principal Otimizar no Edge e uma regra irmã que adiciona um cabeçalho de resposta quando ocorre fallback.
+
+### 9-A. Configurar o comportamento de failover do site
+
+Dentro da regra de roteamento principal Otimizar no Edge, crie uma regra filho chamada **Comportamento de Failover do Site**. Defina-o como **Corresponder a qualquer** e adicione estes critérios:
+
+* **Código de Status da Resposta** está no intervalo de `400` a `599`.
+* **Tempo limite de origem** é `Yes`.
+
+![Failover de site](/help/assets/optimize-at-edge/akamai-step9-failover.png)
+
+![Configurar o comportamento de failover do site](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
+
+### 9-B. Configurar a regra de cabeçalho de resposta de failover
+
+>[!IMPORTANT]
+>
+>Crie a regra **EdgeOtimize Failover – Cabeçalho de Teste** como uma **irmã** (no mesmo nível) das regras de roteamento — **não** aninhadas dentro delas. Na árvore de regras do Akamai Property Manager, a hierarquia deve ser semelhante a:
+>
+>```
+>▼ Optimize at Edge                         ← parent rule group
+>   ▼ Optimize at Edge Routing               ← routing child
+>       Site Failover Behavior                 ← nested child
+>   EdgeOptimize Failover - Test Header      ← sibling of routing child
+>```
+>
+>A regra irmã é avaliada quando o Akamai recria a solicitação com falha para o nome de host original. O critério da chave de API na regra de roteamento impede que essa solicitação seja enviada novamente para o Edge Otimize.
+>
+>Além disso, certifique-se de que a regra **Roteamento de otimização na borda** não seja substituída por nenhuma regra correspondente posterior que altere a origem, o comportamento de armazenamento em cache ou a ID de cache para as mesmas solicitações. Se outra regra correspondente redefinir esses comportamentos, o roteamento ou o armazenamento em cache da Otimização na borda poderá não funcionar como esperado.
+
+![Configurar a regra de cabeçalho de resposta de failover](/help/assets/optimize-at-edge/akamai-step9-failover-header.png)
+
+O failover do site garante que, se o Edge Otimize retornar um erro ou atingir o tempo limite, o Akamai recriará a solicitação para o nome de host original, de modo que o visitante ainda receba a resposta normal do site.
+
+| Cenário | Comportamento |
+| --- | --- |
+| O Edge Otimize retorna `2XX` ou `3XX` | A resposta otimizada é fornecida. `x-edgeoptimize-request-id` está presente. |
+| O Edge Otimize retorna `4XX`-`5XX` ou a origem expira | A solicitação é recriada para o nome de host original. A resposta inclui `x-edgeoptimize-fo: true`. |
+
+## Verificar a configuração
+
+Após concluir a configuração, verifique se o tráfego de bots está sendo roteado para o Edge Optimize e se o tráfego humano permanece inalterado.
+
+**1. Tráfego de bots de teste (deve ser otimizado)**
+
+Simular uma solicitação de bot de IA usando um agente de usuário agêntico:
+
+```
+curl -svo /dev/null https://www.example.com/page.html \
+  --header "user-agent: chatgpt-user"
+```
+
+Uma resposta bem-sucedida inclui o cabeçalho `x-edgeoptimize-request-id`, confirmando que a solicitação foi roteada pelo Edge Otimize:
+
+```
+< HTTP/2 200
+< x-edgeoptimize-request-id: 50fce12d-0519-4fc6-af78-d928785c1b85
+```
+
+**2. Teste o tráfego humano (NÃO deve ser afetado)**
+
+Simule uma solicitação regular de navegador humano:
+
+```
+curl -svo /dev/null https://www.example.com/page.html \
+  --header "user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+```
+
+A resposta **não** deve conter o cabeçalho `x-edgeoptimize-request-id`. O conteúdo da página e o tempo de resposta devem permanecer idênticos aos de antes da habilitação da otimização na borda.
+
+**3. Como diferenciar entre os dois cenários**
+
+| Cabeçalho | Tráfego de bots (otimizado) | Tráfego humano (não afetado) |
+|---|---|---|
+| `x-edgeoptimize-request-id` | Presente — contém uma ID de solicitação exclusiva | Ausente |
+| `x-edgeoptimize-fo` | Presente somente se houver um failover (valor: `true`) | Ausente |
+
+{{verify-routing-status-in-ui}}
+
+{{return-to-overview}}
