@@ -16,19 +16,15 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: 9b80e909c713f8103988743ed3e0bb2181e44d6b
 workflow-type: tm+mt
-source-wordcount: 659
+source-wordcount: 626
 ht-degree: 9%
 
 ---
 
 
 # Adicionar sumário
-
->[!NOTE]
->
-> **Acesso antecipado** — Este recurso está disponível em Acesso antecipado. A disponibilidade, a qualificação e partes do fluxo de trabalho podem mudar à medida que o recurso amadurece. Entre em contato com a equipe de conta da Adobe em caso de dúvidas sobre o acesso.
 
 A oportunidade Adicionar índice identifica páginas de alto tráfego que não têm um **índice** claro e um guia estrutural, o que dificulta aos agentes de IA analisar a página e mapear consultas de usuário para as seções certas. Ele introduz um Sumário estruturado com **cabeçalhos vinculados por âncora** que refletem as seções principais da página. Essa estrutura ajuda os agentes a extrair, mapear e citar passagens relevantes de forma mais confiável.
 

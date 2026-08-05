@@ -18,10 +18,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: ecc41f157b55964e9983288085c17098b17507e4
+source-git-commit: 21ddb260da7eaf4374a3a8b39e0cf591e573e5dd
 workflow-type: tm+mt
 source-wordcount: 1234
-ht-degree: 52%
+ht-degree: 49%
 
 ---
 
@@ -87,7 +87,7 @@ Depois que a versão de avaliação estiver ativa, continue com a integração d
 >[!NOTE]
 >
 > * **Avaliação gratuita:** os clientes da AEM Cloud e da Adobe Analytics/Customer Journey Analytics podem usar a versão de avaliação gratuita do Adobe Brand Visibility.
-> * **Os clientes que ativarem a versão de avaliação de 1º de abril de 2026 em diante** poderão usar até 100 prompts, um domínio e implantar otimizações em até 10 URLs para um único tipo de oportunidade.
+> * **Os clientes que ativarem a avaliação em ou após 1º de abril de 2026** poderão usar até 100 prompts, um domínio e implantar otimizações em até 50 URLs para um único tipo de oportunidade.
 > * **Os clientes que ativaram a versão de avaliação antes de 1º de abril de 2026** continuam tendo acesso a até 200 prompts, de acordo com seus termos existentes.
 >
 >O uso além dos limites incluídos requer um contrato de licença separado. O acesso é fornecido no “estado em que se encontra” e “conforme disponível” e pode ser modificado, limitado ou removido a qualquer momento. Entre em contato com o seu representante de conta para obter mais informações.

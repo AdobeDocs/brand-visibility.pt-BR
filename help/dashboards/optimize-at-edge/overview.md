@@ -24,10 +24,10 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: c23d1a55ec58a9285d12d39d362610c2a13e72d3
+source-git-commit: 1809723e7bec7fb18942d134255f2e74ffa1721f
 workflow-type: tm+mt
-source-wordcount: 2954
-ht-degree: 56%
+source-wordcount: 3195
+ht-degree: 58%
 
 ---
 
@@ -133,8 +133,8 @@ Nas seções a seguir, é possível ver detalhes adicionais sobre cada oportunid
 
 ### Recuperar visibilidade do conteúdo
 
-Essa oportunidade sinaliza páginas em que o conteúdo principal está oculto para agentes de IA devido à renderização do lado do cliente. Para cada página identificada, ele mostra exatamente qual conteúdo está faltando na visualização do agente de IA, destaca as lacunas de visibilidade e permite aplicar as alterações diretamente para recuperar o conteúdo oculto. Ao implantar essa oportunidade com a opção Otimizar no Edge, uma versão pré-renderizada e otimizada para IA da página é disponibilizada aos agentes do usuário do LLM para que eles possam acessar o contexto completo sem executar o Javascript.
-Isso garante que a página fique totalmente visível para os agentes de IA. Aprimoramentos adicionais são aplicados sobre o HTML pré-renderizado.
+Essa oportunidade sinaliza páginas em que o conteúdo principal está oculto para agentes de IA devido à renderização do lado do cliente. Em cada página identificada, é possível ver exatamente qual conteúdo está faltando na visualização do agente de IA, as lacunas de visibilidade e aplicar alterações diretas para recuperar o conteúdo oculto. Ao implantar essa oportunidade com o recurso Otimização na borda, uma versão pré-renderizada e otimizada para IA da página é disponibilizada aos agentes de usuário de LLM para que possam acessar o contexto completo sem executar o Javascript.
+Isso garante que a página fique totalmente visível primeiro para os agentes de IA. Aprimoramentos adicionais são aplicados sobre o HTML pré-renderizado.
 
 >[!IMPORTANT]
 >Essa funcionalidade de pré-renderização se aplica automaticamente a todas as oportunidades apresentadas abaixo quando implantada com o recurso Otimização na borda, para garantir que a página esteja totalmente visível para os agentes de IA.
@@ -223,9 +223,9 @@ P: Os clientes em período de avaliação podem experimentar a Otimização na b
 
 Sim, os clientes em período de avaliação podem acessar uma oportunidade de otimização e implementá-la em até 10 páginas. Por padrão, a oportunidade é Recuperar visibilidade do conteúdo, que permite que os agentes de IA acessem a versão completa do conteúdo da página.
 
-P. Que tipo de LLMs são direcionados com o recurso Otimização na borda?
+P. Quais plataformas de IA você segmenta com a opção Otimizar na Edge?
 
-A lista de agentes de usuário a serem direcionados é definida por você durante o processo de integração.
+Otimizar na Edge oferece oportunidades compatíveis com ChatGPT, Perplexity e Claude, cobrindo a maior e mais impactante parte do tráfego LLM. À medida que o ecossistema de IA evolui, continuaremos avaliando o suporte para plataformas adicionais em que elas agregam valor ao cliente.
 
 <!--
 Q. What does "Edge" in Optimize at Edge mean?
@@ -243,7 +243,7 @@ Se você clicar em **Implantar otimizações** antes de concluir a instalação 
 
 P: O que acontece quando o conteúdo é atualizado na origem?
 
-Oferecemos a versão otimizada da sua página do cache, desde que a página de origem subjacente não tenha sido alterada. No entanto, quando a origem é alterada para **Recuperar Visibilidade do conteúdo**, nosso sistema é atualizado automaticamente para que os agentes de IA sempre recebam o conteúdo mais atualizado. Isso ocorre porque usamos configurações de TTL (low cache time to live) (por ordem de minutos) para que qualquer atualização de conteúdo em seu site acione uma nova otimização dentro dessa janela. Para oportunidades de conteúdo como **Adicionar Resumos Amigáveis a LLM**, o Adobe Brand Visibility monitora as alterações na página de origem. Se uma alteração for detectada, pausaremos a otimização e a sinalizaremos para revisão humana para evitar o descompasso do conteúdo entre a página visível por agente e a página visível por humanos.
+Exibimos a versão otimizada da sua página a partir do cache, desde que a página de origem subjacente não tenha sido alterada. No entanto, quando a origem é alterada para **Recuperar visibilidade do conteúdo**, nosso sistema é atualizado automaticamente para que os agentes de IA recebam sempre o conteúdo mais atualizado. Isso ocorre porque usamos configurações de tempo de vida (TTL) de cache curto (na ordem de minutos), de forma que qualquer atualização de conteúdo no site aciona uma nova otimização dentro desse período. Para oportunidades de conteúdo como **Adicionar Resumos Amigáveis a LLM**, o Adobe Brand Visibility monitora as alterações na página de origem. Se for detectada uma alteração, suspendemos a otimização e a sinalizamos para revisão humana, a fim de evitar divergências de conteúdo entre a página visível para o agente e a página visível para o usuário.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 P. O recurso Otimização na borda é somente para sites que usam o Adobe Edge Delivery Service (EDS)?
