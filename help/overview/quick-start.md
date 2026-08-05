@@ -4,24 +4,15 @@ description: Saiba como integrar sua marca e domínio, ativar sua avaliação e 
 feature: Quickstart, Onboarding
 autotag-review: '2026-07-15T18:07:16.514Z'
 TQID: 'https://experienceleague.adobe.com/Hp5j1st4fkfiBVKTTL-eHQX6Ovmw61-2hX2g1T8Ui8Y'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: ecc41f157b55964e9983288085c17098b17507e4
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9aid: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: d00e9f03-e50b-4162-b143-0c0817c937c2id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 21ddb260da7eaf4374a3a8b39e0cf591e573e5dd
 workflow-type: tm+mt
 source-wordcount: 1234
-ht-degree: 52%
+ht-degree: 49%
 
 ---
 
@@ -87,7 +78,7 @@ Depois que a versão de avaliação estiver ativa, continue com a integração d
 >[!NOTE]
 >
 > * **Avaliação gratuita:** os clientes da AEM Cloud e da Adobe Analytics/Customer Journey Analytics podem usar a versão de avaliação gratuita do Adobe Brand Visibility.
-> * **Os clientes que ativarem a versão de avaliação de 1º de abril de 2026 em diante** poderão usar até 100 prompts, um domínio e implantar otimizações em até 10 URLs para um único tipo de oportunidade.
+> * **Os clientes que ativarem a avaliação em ou após 1º de abril de 2026** poderão usar até 100 prompts, um domínio e implantar otimizações em até 50 URLs para um único tipo de oportunidade.
 > * **Os clientes que ativaram a versão de avaliação antes de 1º de abril de 2026** continuam tendo acesso a até 200 prompts, de acordo com seus termos existentes.
 >
 >O uso além dos limites incluídos requer um contrato de licença separado. O acesso é fornecido no “estado em que se encontra” e “conforme disponível” e pode ser modificado, limitado ou removido a qualquer momento. Entre em contato com o seu representante de conta para obter mais informações.
