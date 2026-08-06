@@ -4,20 +4,12 @@ description: Saiba como conectar o Adobe Analytics com o Adobe Brand Visibility 
 feature: Referral Traffic
 autotag-review: '2026-07-15T16:46:49.693Z'
 TQID: 'https://experienceleague.adobe.com/H0p8HV2bf1KuKYqF1ByAF2BpGlb4YScsWDQU5mMkTRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: e69d5a42-0217-4ca5-9396-a9a826a170da
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c2be0313-b3ae-45e0-b454-d20bf54b23f2id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 958
 ht-degree: 64%
@@ -89,7 +81,7 @@ A visibilidade da IA é apenas parte da história. Para entender se seus esforç
 
 Este vídeo apresenta a visualização **Impacto nos negócios**, que combina o Adobe Brand Visibility com o Adobe Analytics para mostrar como o tráfego indicado por IA se traduz em envolvimento, conversões e receita, ajudando você a medir o verdadeiro valor da presença de IA.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492509/?captions=por_br&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
 
 ## Como funciona {#how-it-works}
 

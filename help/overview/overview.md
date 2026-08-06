@@ -4,20 +4,13 @@ description: Saiba mais sobre como o Adobe Brand Visibility (antigo LLM Optimize
 feature: Onboarding
 autotag-review: '2026-07-15T18:10:25.350Z'
 TQID: 'https://experienceleague.adobe.com/C-54mDBaDgmIWPOrLhkeUHlK1cXMbX0kRNrJZTC--4c'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: c898dfb2-0885-42fb-b2af-b2d756752646
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: 9baeae67c68ee6b5d0d9374ad70f59f5b823ad55
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 540
-ht-degree: 47%
+source-wordcount: 671
+ht-degree: 59%
 
 ---
 
@@ -25,7 +18,7 @@ ht-degree: 47%
 # Visão geral do Adobe Brand Visibility
 
 <!--
->[!VIDEO](https://video.tv.adobe.com/v/3492475/?captions=por_br&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492471/?learn=on){transcript=true}
 
 -->
 
@@ -76,11 +69,11 @@ A GEO é multifuncional por natureza. O Adobe Brand Visibility foi projetado com
 
 Com o Adobe Brand Visibility, você pode:
 
-**Visibilidade da marca de Medida** - rastreie quando, onde e com que frequência sua marca é mencionada nos resultados da pesquisa habilitada por IA. Vá além das suposições com uma pontuação de visibilidade clara que você pode comparar ao longo do tempo. Consulte [exibição do Brand Visibility](/help/dashboards/brand-visibility-overview.md).
-**Faça o benchmark de outros** - veja como sua marca se compara a de outros, inclusive de concorrentes em mecanismos geradores. Identificar lacunas de participação de voz e descobrir vantagens competitivas. Consulte [exibição do Brand Visibility](/help/dashboards/brand-visibility-overview.md).
-**Descubra Oportunidades Acionáveis** - Identifique oportunidades de conteúdo (por exemplo, perguntas frequentes, resumos, esquema) e oportunidades técnicas (rastreabilidade, problemas de indexação) que aumentam diretamente as menções e citações. Consulte [Painel de oportunidades](/help/dashboards/opportunities-overview.md).
-**Rastrear o impacto do tráfego da IA** - Monitore o tráfego direto (dos assistentes de IA) e o tráfego de referência (cliques do usuário nas citações) para suas propriedades. Vincule a visibilidade da GEO a um engajamento real. Consulte [Painel de tráfego de agente](/help/dashboards/agentic-traffic.md) e [painel de Tráfegos de referência](/help/dashboards/referral-traffic.md).
-**Habilitar o Team Collaboration** - Compartilhe painéis, atribua proprietários para prompts ou categorias e garanta que as metas de visibilidade sejam rastreadas em todas as funções de marketing, SEO (otimização de mecanismo de pesquisa) e comunicações. Consulte [painel do Collaboration](/help/dashboards/collaboration.md).
+**Medir a visibilidade da marca**: monitore quando, onde e com que frequência sua marca é mencionada nos resultados de pesquisa viabilizados por IA. Vá além das suposições com uma pontuação de visibilidade clara que você pode comparar ao longo do tempo. Consulte [exibição do Brand Visibility](/help/dashboards/brand-visibility-overview.md).
+**Comparar com outras marcas**: veja como sua marca se sai em relação a outras, incluindo concorrentes, em mecanismos generativos. Identifique as lacunas de participação de voz e descubra vantagens competitivas. Consulte [exibição do Brand Visibility](/help/dashboards/brand-visibility-overview.md).
+**Descobrir oportunidades acionáveis**: identifique oportunidades de conteúdo (por exemplo, perguntas frequentes, resumos, esquemas) e oportunidades técnicas (rastreabilidade, problemas de indexação) que aumentam diretamente as menções e citações. Consulte o [Painel de oportunidades](/help/dashboards/opportunities-overview.md).
+**Acompanhar o impacto do tráfego da IA**: monitore o tráfego agêntico (de Assistentes de IA) e o tráfego de referência (cliques de usuários em citações) em suas propriedades. Vincule a visibilidade geográfica ao engajamento real. Consulte o [painel de Tráfego agêntico](/help/dashboards/agentic-traffic.md) e o [painel de Tráfego de referência](/help/dashboards/referral-traffic.md).
+**Habilitar a colaboração em equipe**: compartilhe painéis, atribua proprietários para prompts ou categorias e garanta que as metas de visibilidade sejam rastreadas em todas as funções de marketing, SEO (otimização de mecanismo de pesquisa) e comunicações. Consulte o [Painel de colaboração](/help/dashboards/collaboration.md).
 
 ## Saiba mais
 

@@ -4,20 +4,12 @@ description: Saiba como o Adobe Brand Visibility identifica páginas de produtos
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:18.330Z'
 TQID: 'https://experienceleague.adobe.com/UINqU57uqqbNJE3cV6zK56hxCcAmRrMMv-esNEfxqKI'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: a6256a78-8814-462c-9627-86699b39cee1
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dcid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 1216
 ht-degree: 7%
@@ -38,7 +30,7 @@ Ele apresenta as seguintes métricas principais rapidamente:
 
 ![Enriquecer Painel das Páginas de Detalhes do Produto](/help/dashboards/opportunities/assets/enrich-product-detail-pages-overview.png)
 
-Esta oportunidade pode ser otimizada via [Otimizar na borda](https://experienceleague.adobe.com/pt-br/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge). As otimizações são fornecidas exclusivamente para agentes de IA sem impacto para visitantes humanos (entrega somente de bot), aplicadas na camada CDN sem a necessidade de alterações no CMS ou catálogo, e podem ter efeito em minutos sem envolvimento do desenvolvedor, tornando-o um caminho de implantação rápido e de baixo risco para catálogos de produtos grandes.
+Esta oportunidade pode ser otimizada via [Otimizar na borda](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge). As otimizações são fornecidas exclusivamente para agentes de IA sem impacto para visitantes humanos (entrega somente de bot), aplicadas na camada CDN sem a necessidade de alterações no CMS ou catálogo, e podem ter efeito em minutos sem envolvimento do desenvolvedor, tornando-o um caminho de implantação rápido e de baixo risco para catálogos de produtos grandes.
 
 ## Como funciona
 
@@ -48,7 +40,7 @@ Para cada página de produto afetada, o Adobe Brand Visibility fornece:
 
 - **Visualização da análise de IA** — uma lista completa de quais informações de catálogo estão ausentes na exibição do agente de IA e por que elas são importantes para a descoberta de produtos orientada por LLM, incluindo uma lista de pontos de dados recuperáveis, como variantes de produtos, opções de tamanho, especificações de material e detalhes de compatibilidade, entre outros.
 
-A correção é aplicada usando [Otimizar no Edge](https://experienceleague.adobe.com/pt-br/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) — o recurso de implantação em borda da Adobe que fornece um instantâneo do HTML totalmente pré-renderizado e amigável para IA a agentes de usuário do LLM na camada de CDN. Isso recupera todos os dados de catálogo ocultos anteriormente (incluindo variantes de produtos, especificações técnicas e detalhes de recursos) sem tocar no catálogo do Commerce ou na interface visível humana da loja.
+A correção é aplicada usando [Otimizar no Edge](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) — o recurso de implantação em borda da Adobe que fornece um instantâneo do HTML totalmente pré-renderizado e amigável para IA a agentes de usuário do LLM na camada de CDN. Isso recupera todos os dados de catálogo ocultos anteriormente (incluindo variantes de produtos, especificações técnicas e detalhes de recursos) sem tocar no catálogo do Commerce ou na interface visível humana da loja.
 
 ![URLs com tabela de sugestões](/help/dashboards/opportunities/assets/enrich-product-detail-pages-suggestions.png)
 
@@ -74,7 +66,7 @@ A otimização é entregue exclusivamente aos agentes de usuário de IA por meio
 
 Se a sua instância do Commerce ainda não estiver conectada ao Adobe Brand Visibility, você será direcionado para a configuração da conexão antes que os enriquecimentos possam ser aplicados.
 
-Se ainda não tiver integrado, clique em **Implantar otimizações** para direcioná-lo para o processo de integração. Para obter detalhes completos sobre como a Otimização na borda funciona, provedores de CDN compatíveis e o processo de integração, consulte a página [Otimizar na borda](https://experienceleague.adobe.com/pt-br/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
+Se ainda não tiver integrado, clique em **Implantar otimizações** para direcioná-lo para o processo de integração. Para obter detalhes completos sobre como a Otimização na borda funciona, provedores de CDN compatíveis e o processo de integração, consulte a página [Otimizar na borda](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
 
 ![Caixa de diálogo Implantar na borda](/help/dashboards/opportunities/assets/enrich-product-detail-pages-deploy.png)
 

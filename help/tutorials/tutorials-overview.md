@@ -3,22 +3,14 @@ title: Visão geral do Adobe Brand Visibility
 description: Saiba mais sobre como o Adobe Brand Visibility impulsiona a visibilidade da marca na pesquisa orientada por IA. Rastreie menções, citações e insights. Comece a otimizar hoje para melhor engajamento e influência.
 autotag-review: '2026-07-15T18:01:55.084Z'
 TQID: 'https://experienceleague.adobe.com/CLacB5dkUfEGpogS6f79CflqoSXpUtJmYLHmj53M2bs'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 397
-ht-degree: 57%
+source-wordcount: 512
+ht-degree: 67%
 
 ---
 
@@ -66,11 +58,11 @@ A GEO é multifuncional por natureza. O Adobe Brand Visibility foi projetado com
 
 Com o Adobe Brand Visibility, você pode:
 
-**Visibilidade da marca de Medida** - rastreie quando, onde e com que frequência sua marca é mencionada nos resultados da pesquisa habilitada por IA. Vá além das suposições com uma pontuação de visibilidade clara que você pode comparar ao longo do tempo.
-**Concorrentes de Benchmark** - Veja como sua marca se compara aos concorrentes em mecanismos geradores. Identificar lacunas de participação de voz e descobrir vantagens competitivas.
-**Descubra Oportunidades Acionáveis** - Identifique oportunidades de conteúdo (por exemplo, perguntas frequentes, resumos, esquema) e oportunidades técnicas (rastreabilidade, problemas de indexação) que aumentam diretamente as menções e citações.
-**Rastrear o impacto do tráfego da IA** - Monitore o tráfego direto (dos assistentes de IA) e o tráfego de referência (cliques do usuário nas citações) para suas propriedades. Vincule a visibilidade da GEO a um engajamento real.
-**Habilitar o Team Collaboration** - Compartilhe painéis, atribua proprietários para prompts ou categorias e garanta que as metas de visibilidade sejam rastreadas em todas as funções de marketing, SEO e comunicações.
+**Medir a visibilidade da marca**: monitore quando, onde e com que frequência sua marca é mencionada nos resultados de pesquisa viabilizados por IA. Vá além das suposições com uma pontuação de visibilidade clara que você pode comparar ao longo do tempo.
+**Concorrentes de Benchmark** - Veja como sua marca se compara aos concorrentes em mecanismos geradores. Identifique as lacunas de participação de voz e descubra vantagens competitivas.
+**Descobrir oportunidades acionáveis**: identifique oportunidades de conteúdo (por exemplo, perguntas frequentes, resumos, esquemas) e oportunidades técnicas (rastreabilidade, problemas de indexação) que aumentam diretamente as menções e citações.
+**Acompanhar o impacto do tráfego da IA**: monitore o tráfego agêntico (de Assistentes de IA) e o tráfego de referência (cliques de usuários em citações) em suas propriedades. Vincule a visibilidade geográfica ao engajamento real.
+**Habilitar a colaboração de equipes**: compartilhe painéis, atribua proprietários a prompts ou categorias e garanta que as metas de visibilidade sejam rastreadas nas funções de marketing, SEO e comunicações.
 
 
 
