@@ -21,10 +21,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: c23d1a55ec58a9285d12d39d362610c2a13e72d3
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 822
-ht-degree: 80%
+source-wordcount: 843
+ht-degree: 84%
 
 ---
 
@@ -37,9 +37,9 @@ Essa configuração roteia o tráfego agêntico (solicitações de bots de IA e 
 
 Para acessar esse recurso:
 
-- Os clientes pagos devem ter acesso ao **Perfil de produto IMS dos usuários do Adobe LLM Optimizer**. Entre em contato com o administrador da organização para solicitar acesso.
+- Os clientes pagos devem ter acesso ao Perfil de produto IMS dos **Usuários do Adobe LLM Optimizer**. Entre em contato com o administrador da organização para solicitar acesso.
   ![Adicionar usuário a um perfil de produto](/help/assets/optimize-at-edge/cs-fastly-user-product-profiles.png)
-- Clientes de avaliação devem fazer parte do grupo IMS **LLMO Admin**. Se o grupo não existir, o administrador da organização poderá criá-lo e adicionar você.
+- Clientes de avaliação devem fazer parte do grupo IMS do **Administrador de LLMO**. Se o grupo não existir, o administrador da organização pode criá-lo e adicionar você.
   ![Criar grupo IMS do Administrador de LLMO](/help/assets/optimize-at-edge/cs-fastly-create-ims-group.png)
 
 >[!NOTE]
