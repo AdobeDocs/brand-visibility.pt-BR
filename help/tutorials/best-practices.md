@@ -20,7 +20,7 @@ topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
 workflow-type: tm+mt
 source-wordcount: 1725
 ht-degree: 87%
@@ -179,7 +179,7 @@ Estas são as etapas que você pode seguir para monitorar o progresso:
    * Analise os prompts onde sua marca aparece e onde ela não aparece.
    * Compare a visibilidade com a de outras marcas, incluindo concorrentes (em **Rastreamento de outras marcas** no painel [Configuração de cliente](/help/dashboards/customer-configuration.md)).
    * Avalie a visibilidade em plataformas com conteúdo gerado por usuários, como Reddit, Quora e Wikipedia. Segmentar por plataforma (ChatGPT, Google AI Mode e assim por diante)
-   * Monitore o tráfego agêntico para entender quais páginas os LLMs visitam. O tráfego agêntico geralmente **não** vai para a página inicial, mas sim para outras páginas mais abaixo na hierarquia. Consulte o painel [Tráfego agêntico](/help/assets/overview/agentic-traffic-card.png).
+   * Monitore o tráfego agêntico para entender quais páginas os LLMs visitam. O tráfego agêntico geralmente **não** vai para a página inicial, mas sim para outras páginas mais abaixo na hierarquia. Consulte o painel [Tráfego agêntico](/help/assets/overview/agentic-traffic-card0.png).
 1. Monitore as alterações ao longo do tempo.
    * Use filtros de tempo para rastrear turnos semanais e mensais.
    * Fique atento a picos ou quedas na pontuação de visibilidade.
