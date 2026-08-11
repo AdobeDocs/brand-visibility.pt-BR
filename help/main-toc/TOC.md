@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Aumente sua marca com o Adobe Brand Visibility. Acompanhe menções, descubra insights e domine a pesquisa orientada por IA. Comece a otimizar agora mesmo para assumir o controle de sua visualização
 nudge: purple
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: '211'
-ht-degree: 68%
+source-wordcount: '215'
+ht-degree: 79%
 
 ---
 
@@ -37,10 +37,10 @@ ht-degree: 68%
     + [Erros de tráfego agêntico](/help/dashboards/opportunities/agentic-traffic-errors.md)
     + [Tráfego bloqueado pelo robots.txt](/help/dashboards/opportunities/traffic-blocked-by-robots.md)
     + [Recuperar visibilidade do conteúdo](/help/dashboards/opportunities/recover-content-visibility.md)
-    + [Adicionar resumos amigáveis ao LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
+    + [Adicionar resumos adequados para LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
     + [Adicionar perguntas frequentes relevantes](/help/dashboards/opportunities/add-relevant-faqs.md)
-    + [Adicionar Resumos de Transcrição de Multimídia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
-    + [Adicionar sumário](/help/dashboards/opportunities/add-table-of-contents.md)
+    + [Adicionar resumos de transcrições de multimídia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
+    + [Adicionar Índice](/help/dashboards/opportunities/add-table-of-contents.md)
     + [Simplificar conteúdo complexo](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Análise da Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [Análise de sentimentos do YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
@@ -69,12 +69,13 @@ ht-degree: 68%
     + [Akamai (BYOCDN)](/help/dashboards/optimize-at-edge/akamai-byocdn.md)
     + [Cloudflare (BYOCDN)](/help/dashboards/optimize-at-edge/cloudflare-byocdn.md)
     + [CloudFront (BYOCDN)](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md)
-    + [Porta frontal do Azure (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
+    + [Azure Front Door (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
     + [Apache HTTP Server](/help/dashboards/optimize-at-edge/apache-http-server.md)
   + [Mecanismo de medição de impacto](/help/dashboards/opportunities/impact-measurement-engine.md)
   + [Controle de acesso](/help/dashboards/access-control.md)
   + [Integração do Adobe Analytics](/help/dashboards/adobe-analytics-integration.md)
   + [Integração do Google Analytics](/help/dashboards/google-analytics-integration.md)
+  + [Integração do Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md)
   + [Sugestões do Semrush](/help/dashboards/semrush-suggestions.md)
   + [Tentativas de citação](/help/dashboards/citation-attempt.md)
   + [Personas sintéticas](/help/dashboards/synthetic-personas.md)
