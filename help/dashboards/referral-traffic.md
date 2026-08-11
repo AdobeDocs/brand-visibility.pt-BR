@@ -4,22 +4,15 @@ description: Saiba como usar o painel Tráfego de referência para ver como visi
 feature: Referral Traffic
 autotag-review: '2026-07-15T18:05:26.973Z'
 TQID: 'https://experienceleague.adobe.com/L1Aqqdbs-aPaX0Qj0ekHaQHjx0713gZfY740wIwAtRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: 711
-ht-degree: 83%
+source-wordcount: 741
+ht-degree: 92%
 
 ---
 
@@ -28,12 +21,17 @@ ht-degree: 83%
 
 O Tráfego de referência mostra como os visitantes chegam ao site a partir de plataformas externas, citações de IA e links de referência. Ele rastreia e analisa fontes de tráfego, padrões de referência e métricas de conversão de plataformas e sites externos. Isso ajudará você a entender quais fontes, regiões e páginas direcionam o tráfego mais engajado. <!--Data is sourced from the CDN logs, a privacy-preserving source that does not capture personal user data.--> Também há filtros personalizáveis para ajudar você a refinar os dados exibidos.
 
-Navegue até **Tráfego de referência** e selecione o site para o qual deseja exibir os insights do Tráfego de referência do LLM.
+Navegue até **Tráfego de referência** e selecione o site para o qual deseja visualizar os insights do Tráfego de referência de LLM.
 
 ![Tráfego de referência: seletor de sites (Experiência centrada na marca)](/help/assets/brand-centric-experience/referral-traffic-dashboard.png)
 
 >[!NOTE]
->Por padrão, este painel cria insights de tráfego dos **logs da CDN**. Se sua organização possui uma oferta paga, você pode conectar o **Adobe Analytics** ou o **Google Analytics 4**(GA4) para adicionar dados que medem a descoberta orientada por IA e o envolvimento do site. Estes dados estão disponíveis na guia **Impacto nos negócios**. Observe que sem a integração ao Adobe Analytics ou GA4, a guia não é preenchida. Dessa forma, consulte [Integração do Adobe Analytics](/help/dashboards/adobe-analytics-integration.md) ou [Integração do Google Analytics](/help/dashboards/google-analytics-integration.md) para obter mais detalhes.
+>Por padrão, este painel cria insights de tráfego dos **logs da CDN**. Se sua organização estiver em uma oferta paga, você poderá conectar o **Adobe Analytics** ou o **Google Analytics 4**(GA4) para adicionar dados que medem a descoberta orientada por IA e o engajamento no site. Estes dados estão disponíveis na guia **Impacto nos negócios**. Observe que, sem a integração com o Adobe Analytics ou o GA4, a guia não é preenchida. Nesse sentido, consulte [Integração com o Adobe Analytics](/help/dashboards/adobe-analytics-integration.md) ou [Integração com o Google Analytics](/help/dashboards/google-analytics-integration.md) para obter mais detalhes.
+
+<!-- -->
+
+>[!NOTE]
+>Você também pode conectar o **Customer Journey Analytics** (CJA) para preencher a guia **Impacto nos negócios** depois que o CJA for habilitado para a sua organização. Consulte [Integração do Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md) para obter mais detalhes.
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
@@ -49,7 +47,7 @@ Esta página detalha o seguinte:
 
 No primeiro logon, o painel Tráfego de referência pode aparecer em branco. Para exibir os dados, você deve configurar o Encaminhamento de logs da CDN.
 
-Você pode adicionar informações de encaminhamento de log CDN navegando até **Brands Management** e clicando no rótulo **CDN**.
+Você pode adicionar informações de encaminhamento de logs da CDN acessando **Gerenciamento de marcas** e clicando no rótulo **CDN**.
 
 <!-- **Customer Configuration (classic experience):** Configure [CDN log forwarding](/help/dashboards/customer-configuration.md#cdn-configuration) by selecting **Go To Configuration**.-->
 
