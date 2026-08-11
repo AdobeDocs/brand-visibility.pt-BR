@@ -2,9 +2,9 @@
 title: Integração do Customer Journey Analytics
 description: Saiba como conectar o Customer Journey Analytics (CJA) ao Adobe Brand Visibility para medir a descoberta orientada por IA, o envolvimento do site e os resultados comerciais no painel do Tráfego de referência.
 feature: Referral Traffic
-source-git-commit: 5ea9619702cb802a84c74e990990fa03b545e9d9
+source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
 workflow-type: tm+mt
-source-wordcount: '1525'
+source-wordcount: '1534'
 ht-degree: 9%
 
 ---
@@ -53,6 +53,8 @@ O fluxo de conexão começa no painel [Tráfego de referência](/help/dashboards
    ![Seletor de provedor do Analytics no Gerenciamento de marcas, com Adobe Analytics, Google Analytics 4 e Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
 1. Se solicitado, selecione **Fazer logon** e autentique com a Adobe ID que tem acesso ao CJA na organização IMS do site e selecione **Conectar**. O Adobe Brand Visibility descobre as visualizações de dados do CJA disponíveis por meio do acesso existente ao Adobe e as agrupa por conexão do CJA quando essas informações estão disponíveis.
+
+   ![Etapa de conexão do Customer Journey Analytics com o botão Conectar](/help/dashboards/assets/brands-management-cja-connect.png)
 
 1. Revise a **Visualização de Dados** sugerida. O Adobe Brand Visibility pré-seleciona uma visualização de dados recomendada quando possível; você pode selecionar uma diferente.
 
