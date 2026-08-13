@@ -1,5 +1,5 @@
 ---
-source-git-commit: c3a7d248d37a6ce4b2c7e4c5ae99dac8f557884e
+source-git-commit: 66f8e4ab4959905042692ca9a89a2e223e52f6b8
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -62,3 +62,4 @@ No repositório público, os rótulos automatizados são atribuídos a solicita�
 
 * **Alteração enviada ao autor**: o autor foi notificado sobre a solicitação de pull pendente.
 * **pronto para mesclar**: pronto para ser revisado pela equipe de revisão da solicitação de pull.
+

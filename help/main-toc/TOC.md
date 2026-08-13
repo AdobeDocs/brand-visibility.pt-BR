@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Aumente sua marca com o Adobe Brand Visibility. Acompanhe menções, descubra insights e domine a pesquisa orientada por IA. Comece a otimizar agora mesmo para assumir o controle de sua visualização
 nudge: purple
-source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
+source-git-commit: 6f72440ff8c4c8773e9e5fb7e9af044f63e898eb
 workflow-type: tm+mt
-source-wordcount: '215'
-ht-degree: 79%
+source-wordcount: '221'
+ht-degree: 77%
 
 ---
 
@@ -79,3 +79,5 @@ ht-degree: 79%
   + [Sugestões do Semrush](/help/dashboards/semrush-suggestions.md)
   + [Tentativas de citação](/help/dashboards/citation-attempt.md)
   + [Personas sintéticas](/help/dashboards/synthetic-personas.md)
++ {hide-from-toc}[Uso oculto v1](hidden-use-v1.md)
++ {hide-from-toc}[Uso oculto v2](hidden-use-v2.md)
