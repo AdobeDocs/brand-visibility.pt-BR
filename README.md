@@ -1,5 +1,5 @@
 ---
-source-git-commit: 66f8e4ab4959905042692ca9a89a2e223e52f6b8
+source-git-commit: 8f1c777d176e7d30de2dbcb81773c45842e29bed
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -11,7 +11,7 @@ Agradecemos as contribuições de nossa comunidade e de funcionários da Adobe d
 
 ## Código de conduta do Adobe Open Source
 
-Este projeto adotou o [Código de Conduta do Adobe Open Source](code-of-conduct.md) ou o [&#x200B; Código de Conduta do .NET Foundation](https://dotnetfoundation.org/code-of-conduct). Para obter mais informações, consulte o artigo [Contribuição](contributing.md).
+Este projeto adotou o [Código de Conduta do Adobe Open Source](code-of-conduct.md) ou o [ Código de Conduta do .NET Foundation](https://dotnetfoundation.org/code-of-conduct). Para obter mais informações, consulte o artigo [Contribuição](contributing.md).
 
 ## Como contribuir para o conteúdo do Adobe
 
@@ -62,4 +62,3 @@ No repositório público, os rótulos automatizados são atribuídos a solicita�
 
 * **Alteração enviada ao autor**: o autor foi notificado sobre a solicitação de pull pendente.
 * **pronto para mesclar**: pronto para ser revisado pela equipe de revisão da solicitação de pull.
-
