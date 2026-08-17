@@ -24,10 +24,10 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 90799fe9dc000b598a3949822cb4fe7581950bfc
 workflow-type: tm+mt
-source-wordcount: 3167
-ht-degree: 58%
+source-wordcount: 3288
+ht-degree: 86%
 
 ---
 
@@ -98,7 +98,7 @@ Para orientar o processo de configuração, selecione seu provedor de CDN abaixo
 | Akamai (BYOCDN) | Traga sua própria CDN | [Exibir guia de configuração](/help/dashboards/optimize-at-edge/akamai-byocdn.md) |
 | Cloudflare (BYOCDN) | Traga sua própria CDN | [Exibir guia de configuração](/help/dashboards/optimize-at-edge/cloudflare-byocdn.md) |
 | CloudFront (BYOCDN) | Traga sua própria CDN | [Exibir guia de configuração](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md) |
-| Porta frontal do Azure (BYOCDN) | Traga sua própria CDN | [Exibir guia de configuração](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md) |
+| Azure Front Door (BYOCDN) | Traga sua própria CDN | [Exibir guia de configuração](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md) |
 | Apache HTTP Server | Traga sua própria CDN | [Exibir guia de configuração](/help/dashboards/optimize-at-edge/apache-http-server.md) |
 
 >[!NOTE]
@@ -114,12 +114,12 @@ A tabela a seguir apresenta oportunidades que podem melhorar a experiência agê
 | Oportunidade | Tipo | Identificação automática | Sugestão automática | Otimizar automaticamente |
 |---------|----------|----------|----------|----------|
 | [Recuperar visibilidade do conteúdo](/help/dashboards/opportunities/recover-content-visibility.md) | GEO técnico | Detecta páginas em que o conteúdo crítico não está visível para agentes de IA. Mostra os URLs afetados e o conteúdo esperado que pode ser recuperado. | Realça o conteúdo que pode ser disponibilizado para agentes de IA e recomenda habilitar a pré-renderização para essas páginas. | Disponibiliza um instantâneo do HTML totalmente renderizado e compatível com IA para tráfego agêntico que recupera o conteúdo oculto anteriormente. |
-| [Enriquecer Páginas De Detalhes Do Produto](/help/dashboards/opportunities/enrich-product-detail-pages.md) | GEO técnico | Para as vitrines do Adobe Commerce, compara os dados completos do catálogo ao que os agentes de IA podem acessar em cada página de detalhes do produto; mostra PDPs em que as variantes, as especificações, os atributos e os campos de catálogo relacionados estão ausentes no HTML visível para agentes, priorizados pelo tráfego de agente. | Destaca as informações recuperáveis do catálogo que estão faltando na visualização do agente e por que isso é importante para a detecção de produtos orientada por LLM. | Disponibiliza um instantâneo do HTML totalmente pré-renderizado e compatível com IA para tráfego de agente na borda da CDN, para que os agentes recebam um contexto de produto avançado do seu catálogo sem alterações no CMS ou catálogo. |
-| [Adicionar Resumos Amigáveis a LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md) | Otimização de conteúdo | O código identifica páginas de alto tráfego que não têm resumos concisos e pontos-chave estruturados no nível da página ou da seção, dificultando a digitalização e a interpretação pelos agentes de IA. | Recomenda resumos curtos gerados por IA e pontos-chave com base no conteúdo existente. | Insere resumos e pontos principais nas seções relevantes do HTML, melhorando a forma como os modelos interpretam e descrevem o conteúdo da página. |
-| [Adicionar perguntas frequentes relevantes](/help/dashboards/opportunities/add-relevant-faqs.md) | Otimização de conteúdo | O código identifica páginas de alto tráfego que não têm conteúdo estruturado de perguntas e respostas alinhado ao seu conjunto de prompts, dificultando aos agentes de IA corresponder as perguntas do usuário à sua página. | Sugere conteúdo de perguntas frequentes gerado por IA alinhado à intenção do usuário e aos tópicos da página existentes. | Injeta conteúdo de perguntas frequentes no HTML, tornando as páginas mais visíveis e relevantes em respostas orientadas por IA. |
-| [Simplificar conteúdo complexo](/help/dashboards/opportunities/simplify-complex-content.md) | Otimização de conteúdo | Sinaliza páginas com texto complexo que pode atrapalhar a compreensão da IA. | Fornece versões simplificadas geradas por IA de texto complexo, preservando o significado original. | Reescreve seções complexas na página, melhorando a legibilidade da IA. |
-| [Adicionar Sumário](/help/dashboards/opportunities/add-table-of-contents.md) | GEO técnico | Detecta páginas que não têm organização estrutural clara ou cabeçalhos de navegação, dificultando a análise e o mapeamento do conteúdo para consultas do usuário pelos agentes de IA. | A sugere um Sumário estruturado com cabeçalhos vinculados por âncora que reflitam as seções principais da página. | Injeta um índice no HTML, melhorando a estrutura da página para que os modelos de IA possam extrair, mapear e citar seções relevantes com mais facilidade. |
-| [Adicionar Resumos de Transcrição de Multimídia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md) | Otimização de conteúdo | Identifica páginas em que as informações principais são incorporadas em vídeo ou outras mídias sem transcrições ou resumos legíveis por máquina, tornando esse conteúdo difícil de ser usado pelos agentes de IA. Mostra URLs afetados e texto recomendado. | Recomenda resumos de transcrição gerados por IA com base na mídia e na página. | Insere resumos de transcrição no HTML para que o tráfego agêntrico receba texto legível por máquina (por exemplo, próximo ao vídeo relevante). |
+| [Enriquecer páginas de detalhes do produto](/help/dashboards/opportunities/enrich-product-detail-pages.md) | GEO técnico | Para as vitrines do Adobe Commerce, compara os dados completos do catálogo ao que os agentes de IA podem acessar em cada página de detalhes do produto; mostra PDPs em que as variantes, as especificações, os atributos e os campos de catálogo relacionados estão ausentes no HTML visível para agentes, priorizados pelo tráfego agêntico. | Destaca as informações recuperáveis do catálogo que não constam na visualização do agente e explica por que isso é importante para a descoberta de produtos orientada por LLM. | Fornece um instantâneo em HTML totalmente pré-renderizado e otimizado para IA ao tráfego agêntico na borda da CDN, de modo que os agentes recebam um contexto abrangente do produto a partir do seu catálogo, sem a necessidade de alterações no CMS ou no catálogo. |
+| [Adicionar resumos compatíveis com LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md) | Otimização de conteúdo | Identifica páginas com alto tráfego que não possuem resumos concisos e pontos-chave estruturados no nível da página ou da seção, o que dificulta a análise e a interpretação por parte dos agentes de IA. | Recomenda resumos curtos gerados por IA e pontos-chave baseados no conteúdo existente. | Insere resumos e pontos-chave nas seções relevantes do HTML, melhorando a forma como os modelos interpretam e descrevem o conteúdo da página. |
+| [Adiciona perguntas frequentes relevantes](/help/dashboards/opportunities/add-relevant-faqs.md) | Otimização de conteúdo | Identifica páginas com alto tráfego que não possuem conteúdo estruturado de perguntas e respostas alinhado ao seu conjunto de prompts, o que dificulta que os agentes de IA associem as perguntas dos usuários à sua página. | Sugere conteúdo para a seção de perguntas frequentes gerado por IA, alinhado à intenção do usuário e aos tópicos das páginas existentes. | Injeta conteúdo de perguntas frequentes no HTML, tornando as páginas mais visíveis e relevantes em respostas orientadas por IA. |
+| [Simplificar conteúdos complexos](/help/dashboards/opportunities/simplify-complex-content.md) | Otimização de conteúdo | Sinaliza páginas com texto complexo que pode atrapalhar a compreensão da IA. | Fornece versões simplificadas geradas por IA de texto complexo, preservando o significado original. | Reescreve seções complexas na página, melhorando a legibilidade da IA. |
+| [Adicionar Índice](/help/dashboards/opportunities/add-table-of-contents.md) | GEO técnico | Detecta páginas que não possuem uma organização estrutural clara ou títulos de navegação, o que dificulta que os agentes de IA analisem e mapeiem o conteúdo para as consultas dos usuários. | Sugere um Índice estruturado com títulos vinculados por âncoras que refletem as principais seções da página. | Insere um índice no HTML, melhorando a estrutura da página para que os modelos de IA possam extrair, mapear e citar seções relevantes com mais facilidade. |
+| [Adicionar resumos de transcrição de multimídia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md) | Otimização de conteúdo | Identifica páginas em que as informações principais são incorporadas em vídeo ou outras mídias sem transcrições ou resumos legíveis por máquina, tornando esse conteúdo difícil de ser usado pelos agentes de IA. Mostra URLs afetados e texto recomendado. | Recomenda resumos de transcrição gerados por IA com base na mídia e na página. | Insere resumos de transcrição no HTML para que o tráfego agêntico receba texto legível por máquina (por exemplo, próximo ao vídeo relevante). |
 
 ### Ferramentas adicionais
 
@@ -143,39 +143,39 @@ Consulte [Recuperar a visibilidade do conteúdo](/help/dashboards/opportunities/
 
 ### Enriquecer páginas de detalhes do produto
 
-Essa oportunidade se destina às páginas de detalhes do produto do Adobe Commerce, em que os compradores veem o contexto completo do produto por meio de experiências interativas da loja, mas os agentes de IA recebem apenas um instantâneo superficial do HTML. O Catalog Agent compara seu catálogo Commerce autorizado ao PDP visível ao agente, lista cada lacuna significativa (por exemplo, variantes ou especificações que nunca aparecem no HTML estático) e permite implantar uma resposta de borda somente de bot que restaura a paridade para rastreadores LLM sem alterar registros de catálogo ou interface humana.
+Essa oportunidade tem como alvo as páginas de detalhes de produtos do Adobe Commerce, nas quais os compradores têm acesso ao contexto completo do produto por meio de experiências interativas na vitrine, mas os agentes de IA recebem apenas um instantâneo superficial em HTML. O Catalog Agent compara seu catálogo Commerce autorizado ao PDP visível ao agente, lista cada lacuna significativa (por exemplo, variantes ou especificações que nunca aparecem no HTML estático) e permite implantar uma resposta de borda somente de bot que restaura a paridade para rastreadores LLM sem alterar registros de catálogo ou interface humana.
 
-Consulte [Enriquecer páginas de detalhes do produto](/help/dashboards/opportunities/enrich-product-detail-pages.md) para obter uma apresentação, etapas de implantação e perguntas frequentes do painel.
+Consulte [Enriquecer páginas de detalhes de produtos](/help/dashboards/opportunities/enrich-product-detail-pages.md) para ver um passo a passo do painel, as etapas de implantação e as perguntas frequentes.
 
 ### Adicionar resumos compatíveis com LLM
 
-Esta oportunidade identifica páginas de alto tráfego que podem se beneficiar de resumos concisos e pontos principais estruturados para que os LLMs possam entender rapidamente as solicitações na página. Para cada página, ele detecta onde um resumo é mais necessário e propõe resumos gerados por IA (e pontos-chave quando relevante) no nível da página ou da seção, com base no conteúdo existente. Ao implantar com a opção Otimizar no Edge, esse conteúdo é inserido na HTML que os agentes de IA recuperam, melhorando a precisão com que sua marca é representada nas respostas de IA.
+Esta oportunidade identifica páginas com alto tráfego que podem se beneficiar de resumos concisos e pontos principais estruturados para que os LLMs possam entender rapidamente as solicitações na página. Para cada página, ele detecta onde um resumo é mais necessário e propõe resumos gerados por IA (e pontos-chave quando relevante) no nível da página ou da seção, com base no conteúdo existente. Quando você implanta com o Otimizar na borda, esse conteúdo é inserido no HTML recuperado pelos agentes de IA, melhorando a precisão com que sua marca é representada nas respostas de IA.
 
-Consulte [Adicionar Resumos amigáveis a LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md) para obter mais detalhes sobre esta oportunidade.
+Consulte [Adicionar resumos compatíveis com LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md) para obter mais detalhes sobre essa oportunidade.
 
 ### Adicionar perguntas frequentes relevantes
 
-Essa oportunidade sinaliza páginas de alto tráfego nas quais o conteúdo adicional de perguntas e respostas pode corresponder melhor à intenção do usuário e às solicitações de detecção orientadas por IA. Para cada página, ela propõe blocos de perguntas frequentes gerados por IA vinculados ao seu conjunto de prompts e conteúdo na página. Com a opção Otimizar no Edge, essas Perguntas frequentes são inseridas no HTML, tornando sua página mais amigável para IA e aumentando a probabilidade de as respostas de IA refletirem diretamente suas orientações.
+Essa oportunidade sinaliza páginas com alto tráfego nas quais conteúdo adicional de perguntas e respostas poderia atender melhor à intenção do usuário e às sugestões na descoberta orientada por IA. Para cada página, ela propõe blocos de perguntas frequentes gerados por IA, vinculados ao seu conjunto de prompts e ao conteúdo da página. Com a Otimização na borda, essas perguntas frequentes são inseridas no HTML, tornando sua página mais compatível com IA e aumentando a probabilidade de que as respostas de IA reflitam diretamente suas orientações.
 
-Consulte [Adicionar perguntas frequentes relevantes](/help/dashboards/opportunities/add-relevant-faqs.md) para obter uma apresentação do painel, etapas de implantação e perguntas frequentes.
+Consulte [Adicionar perguntas frequentes relevantes](/help/dashboards/opportunities/add-relevant-faqs.md) para ver um passo a passo do painel, as etapas de implantação e as perguntas frequentes.
 
 ### Simplificar conteúdo complexo
 
 Essa oportunidade encontra páginas com parágrafos longos e complexos que podem reduzir a compreensão da IA. Para cada página que excede os limites de legibilidade, ela cria conteúdo gerado por IA que é mais simples e fácil de digitalizar, preservando o significado original. Quando implantado na borda, o conteúdo simplificado entregue ao tráfego agêntico ajuda os LLMs a interpretar e resumir o conteúdo com mais fidelidade.
 
-Consulte [Simplificar conteúdo complexo](/help/dashboards/opportunities/simplify-complex-content.md) para obter uma apresentação do painel, etapas de implantação e perguntas frequentes.
+Consulte [Simplificar conteúdos complexos](/help/dashboards/opportunities/simplify-complex-content.md) para obter um passo a passo do painel, as etapas de implantação e as perguntas frequentes.
 
-### Adicionar sumário
+### Adicionar Índice
 
-Esta oportunidade detecta páginas que são difíceis de serem navegadas pelos agentes de IA, pois os cabeçalhos e a estrutura da seção não são claros ou estão ausentes. Para cada página afetada, ele propõe um índice estruturado com entradas vinculadas por âncora alinhadas às seções principais. Ao implantar com a opção Otimizar na Edge, esse índice é inserido no HTML para que os modelos possam mapear as consultas do usuário de forma mais confiável para as partes certas da página e citá-las.
+Esta oportunidade detecta páginas que são difíceis de serem navegadas pelos agentes de IA, pois os títulos e a estrutura das seções são pouco claros ou estão ausentes. Para cada página afetada, ela propõe um Índice estruturado com entradas vinculadas por âncoras, alinhadas às seções principais. Ao fazer a implantação com a Otimização na borda, esse Índice é inserido no HTML para que os modelos possam mapear com mais confiabilidade as consultas dos usuários para as partes corretas da página e citá-las.
 
-Consulte [Adicionar sumário](/help/dashboards/opportunities/add-table-of-contents.md) para obter uma apresentação do painel, etapas de implantação e orientação sobre acesso antecipado.
+Consulte [Adicionar Índice](/help/dashboards/opportunities/add-table-of-contents.md) para obter um passo a passo do painel, etapas de implantação e orientações sobre o Acesso antecipado.
 
-### Adicionar Resumos de Transcrição de Multimídia
+### Adicionar resumos de transcrições de multimídia
 
-Essa oportunidade direciona as páginas em que informações importantes estão somente dentro da reprodução de vídeo, sem transcrições ou resumos de texto que os agentes de IA podem ler. Para cada página, ele recomenda transcrições geradas por IA e resumos curtos dos pontos principais da mídia. Com a opção Otimizar no Edge, esses resumos são adicionados à HTML como texto legível por máquina para que os agentes possam usar a mesma substância que os visitantes humanos recebem ao assistir ao vídeo.
+Esta oportunidade identifica páginas em que informações importantes estão disponíveis apenas na reprodução de vídeos, sem transcrições ou resumos em texto que os agentes de IA possam ler. Para cada página, ela recomenda transcrições geradas por IA e resumos curtos dos pontos principais da mídia. Com a Otimização na borda, esses resumos são adicionados ao HTML como texto legível por máquina, permitindo que os agentes utilizem o mesmo conteúdo que os visitantes humanos obtêm ao assistir ao vídeo.
 
-Consulte [Adicionar resumos da transcrição de multimídia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md) para obter uma apresentação do painel, etapas de implantação e perguntas frequentes.
+Consulte [Adicionar resumos de transcrições de multimídia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md) para obter um passo a passo do painel, etapas de implantação e perguntas frequentes.
 
 ## Otimização automática na borda
 
@@ -243,8 +243,12 @@ Se você clicar em **Implantar otimizações** antes de concluir a instalação 
 
 P: O que acontece quando o conteúdo é atualizado na origem?
 
-Exibimos a versão otimizada da sua página a partir do cache, desde que a página de origem subjacente não tenha sido alterada. No entanto, quando a origem é alterada para **Recuperar visibilidade do conteúdo**, nosso sistema é atualizado automaticamente para que os agentes de IA recebam sempre o conteúdo mais atualizado. Isso ocorre porque usamos configurações de tempo de vida (TTL) de cache curto (na ordem de minutos), de forma que qualquer atualização de conteúdo no site aciona uma nova otimização dentro desse período. Para oportunidades de conteúdo como **Adicionar Resumos Amigáveis a LLM**, o Adobe Brand Visibility monitora as alterações na página de origem. Se for detectada uma alteração, suspendemos a otimização e a sinalizamos para revisão humana, a fim de evitar divergências de conteúdo entre a página visível para o agente e a página visível para o usuário.
+Exibimos a versão otimizada da sua página a partir do cache, desde que a página de origem subjacente não tenha sido alterada. No entanto, quando a origem é alterada para **Recuperar visibilidade do conteúdo**, nosso sistema é atualizado automaticamente para que os agentes de IA recebam sempre o conteúdo mais atualizado. Isso ocorre porque usamos configurações de tempo de vida (TTL) de cache curto (na ordem de minutos), de forma que qualquer atualização de conteúdo no site aciona uma nova otimização dentro desse período. Para oportunidades de conteúdo como **Adicionar Resumos Amigáveis a LLM**, o Adobe Brand Visibility monitora as alterações na página de origem. Se for detectada uma alteração, suspendemos a otimização e a sinalizamos para revisão humana, a fim de evitar divergências de conteúdo entre a página visível para o agente e a página visível para o usuário. Para detectar atualizações, o Adobe Brand Visibility depende do cabeçalho de resposta HTTP `Last-Modified` da página de origem. Cada vez que uma otimização é disponibilizada para uma página, esse cabeçalho é verificado para determinar se o conteúdo original foi alterado desde a implantação da sugestão. Se o cabeçalho `Last-Modified` estiver ausente, a otimização será ignorada, pois não há sinal confiável para detectar se a página foi atualizada.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
+
+P: Preciso limpar meu cache de CDN para permitir otimizações?
+
+Em geral, não. A limpeza só será necessária se uma política de cache no seu nível de CDN estiver forçando o fornecimento de conteúdo obsoleto, ignorando o serviço Otimize at Edge. Nesse caso, depois que a sugestão for implantada, limpe o cache do CDN somente para o tráfego do LLM.
 
 P. O recurso Otimização na borda é somente para sites que usam o Adobe Edge Delivery Service (EDS)?
 
@@ -254,13 +258,13 @@ P: Como a pré-renderização do recurso Otimização na borda se diferencia da 
 
 Ambas resolvem problemas diferentes e podem trabalhar juntas. A SSR tradicional renderiza o conteúdo do lado do servidor, mas não inclui conteúdo carregado posteriormente no navegador. A pré-renderização do recurso Otimização na borda captura a página depois que o JavaScript e os dados do lado do cliente são carregados, produzindo a versão completa na borda da CDN. A SSR se concentra em melhorar a experiência humana, e o recurso Otimização na borda melhora a experiência da web para LLMs.
 
-P. O Recover Visibilidade do conteúdo (ou seja, pré-renderização) está com cloaking? Parece que uma versão diferente da página está sendo disponibilizada para os agentes de IA.
+P. O Recuperar visibilidade do conteúdo (ou seja, a pré-renderização) é cloaking? Parece que uma versão diferente da página está sendo disponibilizada para os agentes de IA.
 
 Não. A pré-renderização garante que os agentes de IA possam ver o mesmo conteúdo que os visitantes humanos e os bots de SEO já veem. Muitos sites carregam conteúdo significativo com o JavaScript, que os agentes de IA típicos não executam, portanto, os agentes podem perder grandes partes da página. A pré-renderização produz um instantâneo estático que captura o texto completo para que os agentes recebam as mesmas informações que os humanos e mecanismos de pesquisa. Ele **restaura** a paridade de conteúdo para LLMs; não adiciona nem altera o conteúdo fatual.
 
-P. E quanto a outras oportunidades de conteúdo, como Adicionar resumos amigáveis a LLM, em que uma nova cópia é exibida na página entregue aos agentes? Isso é camuflagem?
+P. E quanto a outras oportunidades de conteúdo, como Adicionar resumos compatíveis com LLMs, em que um novo texto aparece na página disponibilizada aos agentes? Isso é cloaking?
 
-Não. Otimizar no Edge não apresenta informações que usuários humanos e rastreadores de SEO não podem acessar. O serviço reorganiza ou resume o conteúdo que já existe na página para que os agentes de IA possam interpretá-lo mais facilmente. Quando alguém segue um link de uma resposta do AI para o seu site, ainda é possível encontrar as mesmas informações subjacentes na página ativa.
+Não. A Otimização na borda não introduz informações que usuários humanos e rastreadores de SEO não possam acessar. O serviço reorganiza ou resume o conteúdo que já existe na página para que os agentes de IA possam interpretá-lo mais facilmente. Quando alguém clica em um link de uma resposta gerada por IA que leva ao seu site, ainda é possível encontrar as mesmas informações na página original.
 
 P. O que acontece se eu implantar otimizações para alguns URLs em meu domínio, mas não todos?
 
