@@ -13,10 +13,10 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-source-git-commit: 6fc2735b94b4240b5e797fb5b154a55d7b1b2a67
+source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
-source-wordcount: 553
-ht-degree: 0%
+source-wordcount: 459
+ht-degree: 1%
 
 ---
 
@@ -55,9 +55,11 @@ Sim. O Adobe Brand Visibility agora rastreia a métrica Visibilidade do Source, 
 
 Sim, provavelmente diferente. A participação de voz agora reflete sua visibilidade ponderada pela demanda de pesquisa e posição de classificação - uma medida mais orientada para o tráfego do que uma simples participação de menção.
 
-### Minhas menções ou contagens de citações parecem diferentes?
+<!--
+### Do my mentions or citation counts look different?
 
-Sim, e provavelmente mais alto. A experiência aprimorada introduz duas novas métricas - Menções e citações - que contam todas as ocorrências da marca ou do site em uma resposta gerada por IA, não apenas se elas apareceram. Suas Menções de marca e métricas de Citações existentes foram renomeadas para Respostas com menções e Respostas com citações e continuam a usar a mesma metodologia de antes. Cada resposta é contada uma vez. Para obter a comparação mais próxima de seus dados históricos, use essas métricas renomeadas e concentre-se nas tendências gerais em vez de comparações diretas.
+No. Your existing Brand Mentions metric is now called Mentions, and your existing Citations metric keeps its name. Both continue to use the same methodology as before - each response is counted once if your brand is mentioned or your website is cited.
+-->
 
 ### Alguma coisa muda nas minhas oportunidades existentes?
 

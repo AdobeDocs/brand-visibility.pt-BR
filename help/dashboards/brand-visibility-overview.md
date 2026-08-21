@@ -1,9 +1,9 @@
 ---
 title: Visão geral do Brand Visibility
 description: Saiba como o Brand Visibility mede a visibilidade da IA de sua organização em relação à estratégia de prompt configurada.
-source-git-commit: 5fb5d2d783b8cab0ba25846f10f35d42c8c312e7
+source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
-source-wordcount: '801'
+source-wordcount: '771'
 ht-degree: 1%
 
 ---
@@ -75,10 +75,8 @@ A tabela a seguir resume como as métricas do Presença da marca foram alteradas
 | Avaliação | Aprimorado | Notas |
 |---|---|---|
 | **Pontuação de visibilidade** | **Visibilidade da marca** | Renomeado. O Brand Visibility mede a porcentagem de prompts em que sua marca é mencionada. |
-| **Menções de marca** | **Respostas com Menções** | Renomeado. Calculado usando a mesma metodologia que a experiência de avaliação - cada resposta é contada uma vez se a sua marca for mencionada. |
-| **Citações** | **Respostas com Citações** | Renomeado. Calculado usando a mesma metodologia que a experiência de avaliação, cada resposta é contada uma vez se o site for citado. |
-| - | **Menções** | **Novo.** Conta cada ocorrência da sua marca nas respostas geradas por IA. |
-| - | **Citações** | **Novo.** Conta cada ocorrência de citação em respostas geradas por IA. |
+| **Menções de marca** | **Menções** | Renomeado. Calculado usando a mesma metodologia que a experiência de avaliação - cada resposta é contada uma vez se a sua marca for mencionada. |
+| **Citações** | **Citações** | Renomeado. Calculado usando a mesma metodologia que a experiência de avaliação, cada resposta é contada uma vez se o site for citado. |
 | - | **Visibilidade do Source** | **Novo.** Mede a frequência com que seu site é usado como uma fonte de respostas geradas por IA. |
 | **Popularidade** | **Volume do Tópico** | Substituído pelo volume de pesquisa real de um tópico, em vez de uma classificação Alta, Medium ou Baixa. |
 | **Participação de voz** | **Participação de voz** | Metodologia atualizada que incorpora a demanda de pesquisa e a posição na classificação para fornecer uma medida mais representativa da visibilidade da sua marca. |
@@ -95,4 +93,4 @@ A organização de prompts também foi atualizada na experiência aprimorada.
 
 >[!NOTE]
 >
->Algumas métricas na experiência aprimorada do usam metodologias atualizadas e fontes de dados adicionais. Como resultado, os valores podem ser diferentes daqueles mostrados durante a experiência de avaliação. Ao comparar o desempenho histórico, use **Respostas com Menções** e **Respostas com Citações** para obter a comparação mais próxima das métricas de avaliação, e concentre-se nas tendências gerais em vez de comparações diretas de uma para uma.
+>Algumas métricas na experiência aprimorada do usam metodologias atualizadas e fontes de dados adicionais. Como resultado, os valores podem ser diferentes daqueles mostrados durante a experiência de avaliação. Ao comparar o desempenho histórico, use **Menções** e **Citações** para obter a comparação mais próxima das métricas de avaliação, e concentre-se nas tendências gerais em vez de fazer comparações diretas de uma para uma.
