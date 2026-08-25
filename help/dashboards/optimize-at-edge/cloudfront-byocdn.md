@@ -4,25 +4,15 @@ description: Saiba como configurar o CloudFront BYOCDN para Otimizar no Edge no 
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 2557
-ht-degree: 78%
+ht-degree: 87%
 
 ---
 
@@ -61,7 +51,7 @@ Há duas maneiras de configurar o CloudFront para Otimizar no Edge:
 
 >[!NOTE]
 >
->A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opção 2: configuração manual
 
@@ -85,7 +75,7 @@ Use as etapas a seguir para configurar o CloudFront manualmente.
    |--------|-------|
    | `x-edgeoptimize-api-key` | Sua chave de API |
    | `x-forwarded-host` | `www.example.com` |
-   | `x-edgeoptimize-fetcher-key` | Sua chave de busca (necessária somente no caso de WAF do incluir na lista de permissões) |
+   | `x-edgeoptimize-fetcher-key` | Sua chave do Fetcher (obrigatória apenas no caso de inclusão na lista de permissões do WAF) |
 
    Substitua `www.example.com` pelo domínio real do seu site e `Your API key` pela chave de API da Otimização na borda fornecida pelo seu representante da Adobe.
 
@@ -281,14 +271,14 @@ Por padrão, o atalho **Exibir logs do CloudWatch** no console Lambda vincula-se
 
 3. Defina o nome do grupo de logs personalizado como `/aws/lambda/us-east-1.edgeoptimize-origin`.
 
-4. Em **Permissões**, deixe a caixa de seleção **Adicionar permissões necessárias** desmarcada **.**
+4. Em **Permissões**, deixe a caixa de seleção **Adicionar permissões necessárias** **desmarcada**.
 
    ![Configuração de grupo de log personalizado lambda](/help/assets/optimize-at-edge/cloudfront-lambda-custom-log-group.png)
 
 5. Clique em **Salvar**.
 
 >[!NOTE]
->Mesmo após essa correção, o link **Exibir logs do CloudWatch** abre o nome correto do grupo de logs, mas poderá não mostrar dados se você estiver na região errada. Os logs Lambda@Edge são gravados na região de borda que atendeu à solicitação (por exemplo, `eu-west-1`, `ap-south-1`), não `us-east-1`. Você ainda precisa alternar para a região correta no CloudWatch para ver os logs.
+>Mesmo após essa correção, o link **Exibir logs do CloudWatch** abre o nome correto do grupo de logs, mas poderá não mostrar dados se você estiver na região errada. Os logs do Lambda@Edge são gravados na região de borda que atendeu à solicitação (por exemplo, `eu-west-1`, `ap-south-1`), e não em `us-east-1`. Você ainda precisa alternar para a região correta no CloudWatch para ver os logs.
 
 #### Publicar uma versão
 
@@ -321,7 +311,7 @@ Por padrão, o atalho **Exibir logs do CloudWatch** no console Lambda vincula-se
 
 4. Clique em **Salvar alterações**.
 
-### Permitir otimização no Edge por meio de regras de firewall (opcional)
+### Permitir o Otimizar na borda nas regras do firewall (opcional)
 
 {{waf-allowlist-setup}}
 
