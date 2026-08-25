@@ -17,7 +17,7 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 334
 ht-degree: 85%
@@ -50,7 +50,7 @@ Antes de configurar o CDN, recupere as chaves da API Otimizada do Edge na interf
    >[!NOTE]
    >A caixa de diálogo pode indicar que a configuração não foi concluída. Isso é esperado até que o roteamento seja verificado — você ainda pode copiar a chave da API para que sua equipe de TI ou de CDN possa concluir a configuração.
 
-Se você precisar de ajuda com as etapas acima, entre em contato com a equipe de contas da Adobe ou com `llmo-at-edge@adobe.com`.
+Se você precisar de ajuda com as etapas acima, entre em contato com a equipe de contas da Adobe ou com `abv-at-edge@adobe.com`.
 
 ## Chave de API de preparo (opcional)
 
@@ -72,7 +72,7 @@ Para validar o roteamento em um ambiente inferior antes de habilitar o roteament
 
 Implante as mesmas regras de roteamento em seu ambiente de preparo usando a chave de API de preparo.
 
-Se precisar de ajuda, entre em contato com `llmo-at-edge@adobe.com`.
+Se precisar de ajuda, entre em contato com `abv-at-edge@adobe.com`.
 
 ## Próximas etapas
 

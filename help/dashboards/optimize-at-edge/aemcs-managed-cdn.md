@@ -21,7 +21,7 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
 ht-degree: 84%
@@ -71,7 +71,7 @@ Para iniciar o roteamento do tráfego agêntico para a otimização na borda:
 
    Para desabilitar o roteamento a qualquer momento, retorne à seção **Implantar otimizações em agentes de IA** na guia **Configuração de CDN** e clique em **Desabilitar**.
 
-Além disso, se você precisar de ajuda com as etapas acima, entre em contato com a equipe de contas da Adobe ou com `llmo-at-edge@adobe.com`.
+Além disso, se você precisar de ajuda com as etapas acima, entre em contato com a equipe de contas da Adobe ou com `abv-at-edge@adobe.com`.
 
 ## Solução de problemas
 
@@ -117,7 +117,7 @@ Use a lista abaixo para identificar o erro e siga as instruções.
 
    **Recomendação:** Faça logout do Adobe Brand Visibility, entre novamente e tente habilitar o roteamento novamente.
 
-Se o problema persistir, entre em contato com a equipe de contas da Adobe ou `llmo-at-edge@adobe.com`.
+Se o problema persistir, entre em contato com a equipe de contas da Adobe ou `abv-at-edge@adobe.com`.
 
 ## (Opcional) Verificar a configuração
 

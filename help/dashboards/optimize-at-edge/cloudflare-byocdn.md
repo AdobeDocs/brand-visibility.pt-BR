@@ -20,10 +20,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 1706
-ht-degree: 75%
+ht-degree: 79%
 
 ---
 
@@ -34,7 +34,7 @@ Essa configuração roteia o tráfego agêntico (solicitações de bots de IA e 
 
 **Pré-requisitos**
 
-Antes de configurar as regras de roteamento do Cloud Worker, verifique se você:
+Antes de configurar as regras de roteamento do Cloudflare Worker, certifique-se de ter:
 
 * Uma conta da Cloudflare com o Workers habilitado no seu domínio.
 * Acesse as configurações de DNS do seu domínio no Cloudflare.
@@ -90,7 +90,7 @@ Para a configuração manual, você deve vincular manualmente o Worker ao seu do
 
 >[!NOTE]
 >
->A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opção 2: configuração manual
 
@@ -108,9 +108,9 @@ Siga estas etapas para criar e configurar o worker manualmente.
 
 ### Etapa 2: adicionar o código do Trabalhador
 
-Depois de criar o trabalhador, clique em **Editar código** e substitua o código padrão pelo código de [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js). Se você já tiver um Cloud Worker existente, mescle o código ao seu código de trabalhador existente, em vez de substituí-lo totalmente.
+Após criar o worker, clique em **Editar código** e substitua o código padrão pelo código do arquivo [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js). Se você já tiver um Cloudflare Worker, mescle o código com o código do seu worker atual, em vez de substituí-lo por completo.
 
-Clique em **Salvar e implantar** para publicar o trabalhador.
+Clique em **Salvar e implantar** para publicar o worker.
 
 ### Etapa 3: configurar variáveis e segredos do ambiente
 
@@ -261,7 +261,7 @@ const FAILOVER_ON_5XX = false;
 | Solicitações com falha devido a host inválido | `EDGE_OPTIMIZE_TARGET_HOST` inclui o protocolo (por exemplo, `https://`). | Use apenas o nome de domínio sem protocolo (por exemplo, `example.com`, não `https://example.com`). |
 | Erro 530 durante failover | O Cloudflare não pode se conectar à origem ou a solicitação de failover tem cabeçalhos inválidos. | Certifique-se de que a função de failover remova os cabeçalhos do Edge Otimize. Verifique se a origem está acessível e se o DNS está configurado corretamente. |
 
-## Permitir otimização no Edge por meio de regras de firewall (opcional)
+## Permitir o Otimizar na borda nas regras do firewall (opcional)
 
 {{waf-allowlist-setup}}
 

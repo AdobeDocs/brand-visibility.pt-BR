@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
-source-wordcount: 1170
-ht-degree: 46%
+source-wordcount: 1218
+ht-degree: 61%
 
 ---
 
@@ -32,7 +32,7 @@ Essa configuração roteia o tráfego agêntico (solicitações de bots de IA e 
 
 **Pré-requisitos**
 
-Antes de configurar as regras do Akamai Property Manager, verifique se você tem:
+Antes de configurar as regras do Akamai Property Manager, certifique-se de que você tenha:
 
 * Acesso ao Akamai Property Manager para o seu domínio.
 * Uma chave de API de otimização do Edge recuperada da interface do usuário do Adobe Brand Visibility. Para obter as etapas, consulte [Recuperar suas chaves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
@@ -78,7 +78,7 @@ Se você ainda não tiver um cliente de API adequado, crie um no Centro de contr
 
 >[!NOTE]
 >
->A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opção 2: configuração manual
 
@@ -139,7 +139,7 @@ Defina os seguintes cabeçalhos de solicitação recebida:
 
 ![Modificar cabeçalhos de solicitação de entrada](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-### Permitir otimização no Edge por meio de regras de firewall (opcional)
+### Permitir o Otimizar na borda nas regras do firewall (opcional)
 
 {{waf-allowlist-setup}}
 
@@ -165,44 +165,64 @@ Definir cabeçalho `x-forwarded-host` como `{{builtin.AK_HOST}}`
 
 ### &#x200B;9. Failover do site
 
-A configuração de failover do site tem duas partes: um comportamento de failover dentro da regra de roteamento principal Otimizar no Edge e uma regra irmã que adiciona um cabeçalho de resposta quando ocorre fallback.
+A configuração de failover do site tem duas partes: o comportamento de failover (configurado dentro da regra principal de roteamento da otimização-na-borda) e uma regra separada de cabeçalho de teste de failover.
 
-#### 9-A. Configurar o comportamento de failover do site
+#### 9-A. Comportamento de failover do site (dentro da regra de roteamento principal otimizar na borda)
 
-Dentro da regra de roteamento principal Otimizar no Edge, crie uma regra filho chamada **Comportamento de Failover do Site**. Defina-o como **Corresponder a qualquer** e adicione estes critérios:
+Dentro da regra de roteamento principal de Otimização na borda, crie uma regra secundária chamada **Comportamento de failover do site**. Defina-a como **Corresponder a todos** e adicione estes critérios:
 
-* **Código de Status da Resposta** está no intervalo de `400` a `599`.
-* **Tempo limite de origem** é `Yes`.
+* O **Código de status da resposta** está no intervalo de `400` a `599`.
+* O **Tempo limite da origem** é `Yes`.
+
+Adicione o comportamento Failover do site e o trecho XML avançado a essa regra secundária.
+
+>[!IMPORTANT]
+>
+>O trecho XML nesta etapa requer comportamento **Avançado**. Em alguns ambientes do Akamai, esse comportamento não está disponível para edição no autoatendimento. Se você não vir a opção **Avançado**, entre em contato com a equipe de conta do Akamai ou com o suporte do Akamai para habilitar a configuração necessária.
 
 ![Failover de site](/help/assets/optimize-at-edge/akamai-step9-failover.png)
 
-![Configurar o comportamento de failover do site](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
+Adicione o cabeçalho da solicitação `x-edgeoptimize-request` com o valor `fo` por meio de XML avançado:
 
-#### 9-B. Configurar a regra de cabeçalho de resposta de failover
+```
+<forward:availability.fail-action2>
+<add-header>
+<status>on</status>
+<name>x-edgeoptimize-request</name>
+<value>fo</value>
+</add-header>
+</forward:availability.fail-action2>
+```
+
+![Comportamentos de failover](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
+
+#### 9-B. Regra de Cabeçalho de Teste de Failover (regra irmã)
 
 >[!IMPORTANT]
 >
 >Crie a regra **EdgeOtimize Failover – Cabeçalho de Teste** como uma **irmã** (no mesmo nível) das regras de roteamento — **não** aninhadas dentro delas. Na árvore de regras do Akamai Property Manager, a hierarquia deve ser semelhante a:
 >
 >```
->▼ Optimize at Edge                         ← parent rule group
->   ▼ Optimize at Edge Routing               ← routing child
->       Site Failover Behavior                 ← nested child
->   EdgeOptimize Failover - Test Header      ← sibling of routing child
+>▼ Optimize at Edge                          ← parent rule
+>   ▼ Optimize at Edge Routing                ← routing rule
+>           Site Failover Behavior                ← child of the routing rule
+>   EdgeOptimize Failover - Test Header       ← sibling of the routing rule
 >```
 >
->A regra irmã é avaliada quando o Akamai recria a solicitação com falha para o nome de host original. O critério da chave de API na regra de roteamento impede que essa solicitação seja enviada novamente para o Edge Otimize.
+>Isso garante que a regra de cabeçalho de teste de failover seja avaliada para **todas** as regras de roteamento, e não apenas para uma.
 >
 >Além disso, certifique-se de que a regra **Roteamento de otimização na borda** não seja substituída por nenhuma regra correspondente posterior que altere a origem, o comportamento de armazenamento em cache ou a ID de cache para as mesmas solicitações. Se outra regra correspondente redefinir esses comportamentos, o roteamento ou o armazenamento em cache da Otimização na borda poderá não funcionar como esperado.
 
-![Configurar a regra de cabeçalho de resposta de failover](/help/assets/optimize-at-edge/akamai-step9-failover-header.png)
+Se o valor `x-edgeoptimize-request` do cabeçalho da solicitação for `fo`, defina o cabeçalho de resposta de saída `x-edgeoptimize-fo` como `true`.
 
-O failover do site garante que, se o Edge Otimize retornar um erro ou atingir o tempo limite, o Akamai recriará a solicitação para o nome de host original, de modo que o visitante ainda receba a resposta normal do site.
+![Regras de failover](/help/assets/optimize-at-edge/akamai-step9-failover-rules.png)
+
+O failover do site garante que, se o Edge Optimize retornar um erro `4XX` ou `5XX`, a solicitação será automaticamente direcionada de volta para sua origem padrão para que o usuário final ainda receba uma resposta.
 
 | Cenário | Comportamento |
 | --- | --- |
-| O Edge Otimize retorna `2XX` ou `3XX` | A resposta otimizada é fornecida. `x-edgeoptimize-request-id` está presente. |
-| O Edge Otimize retorna `4XX`-`5XX` ou a origem expira | A solicitação é recriada para o nome de host original. A resposta inclui `x-edgeoptimize-fo: true`. |
+| O Edge Otimize retorna `2XX` | A resposta otimizada é fornecida ao cliente. |
+| O Edge Otimize retorna `4XX` ou `5XX` | A solicitação é roteada de volta para a origem padrão. |
 
 ## Verificar a configuração
 
