@@ -17,9 +17,9 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
-source-wordcount: 334
+source-wordcount: 332
 ht-degree: 85%
 
 ---
@@ -35,9 +35,9 @@ Antes de configurar o CDN, recupere as chaves da API Otimizada do Edge na interf
 
    ![Gerenciamento de marcas: encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
-2. Localize a seção **Implantar otimizações em agentes de IA**. Marque a caixa de seleção **Habilitar mecanismo de otimização**.
+2. Localize a seção **Implantar otimizações em agentes de IA**. Clique no botão **Habilitar**.
 
-   ![Implantar otimizações nos agentes de IA — pendente](/help/assets/optimize-at-edge/byocdn-deploy-optimizations-pending.png)
+   ![Implantar otimizações em agentes de IA: pendente](/help/assets/optimize-at-edge/cs-fastly-enable-button.png)
 
 3. Na caixa de diálogo de confirmação, selecione **Habilitar**.
 

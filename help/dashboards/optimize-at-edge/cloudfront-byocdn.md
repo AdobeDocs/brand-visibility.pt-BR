@@ -19,10 +19,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 45119f7d209b692de80a24c7865654658acfe7f3
+source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
-source-wordcount: 2557
-ht-degree: 87%
+source-wordcount: 2589
+ht-degree: 86%
 
 ---
 
@@ -365,7 +365,9 @@ A resposta **não** deve conter o cabeçalho `x-edgeoptimize-request-id`. O cont
 | `x-edgeoptimize-request-id` | Presente — contém uma ID de solicitação exclusiva | Ausente |
 | `x-edgeoptimize-fo` | Presente somente se houver um failover (valor: `1`) | Ausente |
 
-{{verify-routing-status-in-ui}}
+O status do roteamento de tráfego também pode ser verificado na interface do usuário do Adobe Brand Visibility. Navegue até **Configuração do cliente** e selecione a guia **Configuração de CDN**.
+
+![Implantar otimizações em agentes de IA: concluído](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudfront.png)
 
 **4. Verificar se os logs estão fluindo corretamente**
 
