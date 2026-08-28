@@ -52,7 +52,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Melhorias do Modo de Visualização** - [oportunidades](/help/dashboards/opportunities-overview.md) bloqueadas exibem visualizações de experiência em todos os tipos de oportunidade.
 * **Expansão de Exportação do PDF** - A exportação do PDF agora está disponível para as oportunidades [Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md), [YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md) e [Análise Citada](/help/dashboards/opportunities/cited-sentiment-analysis.md).
 * **Lista de Verificação de Estratégia de Solicitação** - Uma configuração guiada de cinco etapas que abrange CDN, Console de Pesquisa do Google, análise da Web, carregamento de prompt manual e sugestões de prompt. Consulte [Início Rápido](/help/overview/quick-start.md).
-* **[Melhorias na ](/help/dashboards/customer-configuration.md) Configuração do cliente** - Adição automática ao mercado da marca durante o carregamento do CSV, uma nova etapa de visualização do CSV e seleção da região do AWS para [Encaminhamento de log BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
+* **[Melhorias na &#x200B;](/help/dashboards/customer-configuration.md) Configuração do cliente** - Adição automática ao mercado da marca durante o carregamento do CSV, uma nova etapa de visualização do CSV e seleção da região do AWS para [Encaminhamento de log BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 
 ## 2026-05-09
 
