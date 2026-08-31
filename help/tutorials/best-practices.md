@@ -1,40 +1,29 @@
 ---
-title: Práticas recomendadas do Adobe Brand Visibility
+title: Práticas recomendadas para o Adobe Brand Visibility
 description: Descubra as práticas recomendadas da otimização de LLM para aumentar a visibilidade da marca em pesquisas com IA. Insights para avaliação de desempenho e otimização de conteúdo.
 feature: Best Practices, Agentic Traffic, Brand Presence
 autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: c898dfb2-0885-42fb-b2af-b2d756752646
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1725
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
 
-# Práticas recomendadas do Adobe Brand Visibility
+# Práticas recomendadas para o Adobe Brand Visibility
 
 A Otimização de LLM, também chamada de Otimização do Mecanismo Generativo (GEO), ou Otimização do Mecanismo de Resposta (AEO), ou Otimização de IA (AIO), é a forma como você torna sua marca e conteúdo visíveis, confiáveis e recuperáveis nas respostas geradas por IA a partir do ChatGPT, Perplexity, Copilot, Gemini e outros assistentes orientados por LLM.
 
-Se a SEO tradicional ajudou você a ganhar classificações de primeira página, a otimização de LLM ajuda a ganhar citações de IA e visibilidade dentro dos mecanismos de resposta. O Adobe Brand Visibility permite medir e melhorar a visibilidade da sua marca nos mecanismos de resposta.
+Se a SEO tradicional ajudou você a ganhar classificações de primeira página, a otimização de LLM ajuda a ganhar citações de IA e visibilidade dentro dos mecanismos de resposta. O Adobe Brand Visibility permite medir e melhorar a visibilidade da marca nos mecanismos de resposta.
 
-Este artigo descreve as práticas recomendadas para medir e aprimorar sua visibilidade e influência em ambientes de pesquisa orientados por IA usando o Adobe Brand Visibility.
+Este artigo descreve as práticas recomendadas para medir e aprimorar sua visibilidade e influência em ambientes de pesquisa orientados por IA com o Adobe Brand Visibility.
 
 * [LLM vs. SEO: principais diferenças](#key-differences)
 * [Planejamento estratégico de campanha](#strategic-campaign-planning)
@@ -104,7 +93,7 @@ A otimização no site aprimora o conteúdo próprio para visibilidade em LLM. E
 
 >[!TIP]
 >
->A Adobe Brand Visibility sugere oportunidades de otimização no site e fora dele no painel [Oportunidades](/help/dashboards/opportunities-overview.md) para você. Essas oportunidades são específicas para o seu site. Muitas dessas sugestões podem ser implantadas diretamente em seu site usando o Adobe Brand Visibility.
+>O Adobe Brand Visibility sugere oportunidades de otimização no próprio site e fora dele no painel [Oportunidades](/help/dashboards/opportunities-overview.md) para você. Essas oportunidades são específicas para o seu site. Muitas dessas sugestões podem ser implantadas diretamente no site com o Adobe Brand Visibility.
 
 Estas são algumas das práticas recomendadas de otimização:
 
@@ -136,7 +125,7 @@ A Otimização externa se concentra em melhorar a visibilidade da marca em respo
 
 >[!TIP]
 >
->A Adobe Brand Visibility sugere oportunidades de otimização no site e fora dele no painel [Oportunidades](/help/dashboards/opportunities-overview.md) para você. Essas oportunidades são específicas para o seu site. Muitas dessas sugestões podem ser implantadas diretamente em seu site usando o Adobe Brand Visibility.
+>O Adobe Brand Visibility sugere oportunidades de otimização no próprio site e fora dele por meio do painel [Oportunidades](/help/dashboards/opportunities-overview.md). Essas oportunidades são específicas para o seu site. Muitas dessas sugestões podem ser implantadas diretamente no site com o Adobe Brand Visibility.
 
 
 Principais canais externos:
@@ -150,7 +139,7 @@ Principais canais externos:
 Práticas recomendadas:
 
 * Diversifique sua presença externa.
-* Monitorar citações usando o Adobe Brand Visibility. Consulte [exibição do Brand Visibility](/help/dashboards/brand-visibility-overview.md).
+* Monitorar citações usando o Adobe Brand Visibility. Consulte [Visualização do Brand Visibility](/help/dashboards/brand-visibility-overview.md).
 * Atualize o conteúdo obsoleto e procure novas oportunidades de inclusão.
 * Coordene com as equipes de relações públicas e redes sociais.
 * Garanta que as contribuições sejam imparciais e informativas.
@@ -159,7 +148,7 @@ A execução consistente dessas etapas pode aprimorar significativamente a prese
 
 ## Medir as alterações na visibilidade e no monitoramento de LLM
 
-Entender como sua marca aparece em respostas geradas por IA é essencial para otimizar para LLMs. O Adobe Brand Visibility fornece uma maneira estruturada de medir a visibilidade, avaliar o desempenho e rastrear as melhorias ao longo do tempo
+Entender como sua marca aparece em respostas geradas por IA é essencial para otimizar para LLMs. O Adobe Brand Visibility oferece uma maneira estruturada de medir a visibilidade, comparar o desempenho e acompanhar as melhorias ao longo do tempo
 
 Acompanhe estas métricas principais:
 
@@ -168,14 +157,14 @@ Acompanhe estas métricas principais:
 * **Sentimento:** se a menção da sua marca é positiva, neutra ou negativa.
 * **Posição:** onde sua marca é mencionada na resposta (por exemplo, no começo, meio ou fim).
 
-Essas métricas se combinam em uma pontuação de **visibilidade**, que indica a intensidade da presença da sua marca nas respostas do LLM. Consulte a [exibição de Visibilidade da marca](/help/dashboards/brand-visibility-overview.md).
+Essas métricas se combinam em uma pontuação de **visibilidade**, que indica a intensidade da presença da sua marca nas respostas do LLM. Ver a [exibição da Visibilidade da marca](/help/dashboards/brand-visibility-overview.md).
 
 ### Estratégia de rastreamento
 
 Estas são as etapas que você pode seguir para monitorar o progresso:
 
 1. Faça um benchmark da sua visibilidade atual.
-   * Identifique com que frequência e onde sua marca é mencionada e citada, e qual é o sentimento no Adobe Brand Visibility. Consulte a [exibição de Visibilidade da marca](/help/dashboards/brand-visibility-overview.md).
+   * Identifique com que frequência e onde sua marca é mencionada e citada, e qual é o sentimento no Adobe Brand Visibility. Consulte [Visualização do Brand Visibility](/help/dashboards/brand-visibility-overview.md).
    * Analise os prompts onde sua marca aparece e onde ela não aparece.
    * Compare a visibilidade com a de outras marcas, incluindo concorrentes (em **Rastreamento de outras marcas** no painel [Configuração de cliente](/help/dashboards/customer-configuration.md)).
    * Avalie a visibilidade em plataformas com conteúdo gerado por usuários, como Reddit, Quora e Wikipedia. Segmentar por plataforma (ChatGPT, Google AI Mode e assim por diante)
@@ -185,10 +174,10 @@ Estas são as etapas que você pode seguir para monitorar o progresso:
    * Fique atento a picos ou quedas na pontuação de visibilidade.
    * Analise as tendências de sentimento para compreender a percepção da marca.
 1. Correlacione a visibilidade com o tráfego, o engajamento e as conversões.
-   * Use recursos de atribuição para vincular melhorias de visibilidade ao tráfego, ao engajamento e às conversões. Os recursos de atribuição no Adobe Brand Visibility ajudam a conectar melhorias nas métricas de visibilidade (menções, citações, sentimento) aos resultados reais de negócios, como tráfego do site, envolvimento do usuário e conversões. Isso comprova o ROI das iniciativas de otimização.
+   * Use recursos de atribuição para vincular melhorias de visibilidade ao tráfego, ao engajamento e às conversões. Os recursos de atribuição no Adobe Brand Visibility ajudam a conectar as melhorias nas métricas de visibilidade (menções, citações, sentimento) a resultados reais de negócios, como tráfego no site, engajamento do usuário e conversões. Isso comprova o ROI das iniciativas de otimização.
    * Acompanhe as mudanças no tráfego agêntico e de referência para validar o ROI da otimização.
 1. Melhore o conteúdo
-   * Use o [Painel de oportunidades](/help/dashboards/opportunities-overview.md) da Adobe Brand Visibility para identificar e fazer alterações imediatas e especificamente recomendadas para o seu site. Consulte [Oportunidades](/help/dashboards/opportunities-overview.md) (em seguida, meça os resultados). Consulte regularmente a seção de oportunidades e tome medidas de acordo com as recomendações apresentadas.
+   * Use o [painel Oportunidades](/help/dashboards/opportunities-overview.md) do Adobe Brand Visibility para identificar e fazer alterações imediatas e especificamente recomendadas para o seu site. Consulte [Oportunidades](/help/dashboards/opportunities-overview.md) (em seguida, meça os resultados). Consulte regularmente a seção de oportunidades e tome medidas de acordo com as recomendações apresentadas.
    * Priorize as páginas com visibilidade decrescente.
    * Atualize seu site e outros conteúdos para torná-los mais relevantes para os públicos-alvo que você deseja atingir.
    * Adicione perguntas frequentes às suas páginas que respondam a perguntas comuns que as pessoas possam fazer.

@@ -4,30 +4,23 @@ description: Este artigo descreve cada um dos painéis no Adobe Brand Visibility
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 715
-ht-degree: 76%
+ht-degree: 100%
 
 ---
 
 
 # Visão geral dos painéis
 
-Boas-vindas à visão geral dos painéis. Os painéis no Adobe Brand Visibility ajudam os profissionais de marketing a rastrear a visibilidade da marca e o sentimento nas plataformas de Pesquisas com IA, identificar oportunidades de otimização e implementar alterações prescritivas para melhorar as citações e o desempenho.
+Boas-vindas à visão geral dos painéis. Os painéis do Adobe Brand Visibility ajudam profissionais de marketing a monitorar a visibilidade da marca e o sentimento em plataformas de pesquisas com IA, identificar oportunidades de otimização e implementar alterações que buscam melhorar as citações e o desempenho.
 
-As principais visualizações incluem Visibilidade de IA, Gerenciamento de prompts, Visibilidade da marca, Agente e Tráfego de referência, Inspetor de URL, Oportunidades, Gerenciamento de marcas e Collaboration.
+As principais exibições incluem Visibilidade de IA, Gerenciamento de prompts, Visibilidade da marca, Tráfego de referência e agêntico, Inspetor de URL, Oportunidades, Gerenciamento de marcas e Colaboração.
 
 <!--
 CARDS
@@ -116,8 +109,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./prompt-management.md" title="Painéis de Gerenciamento de Prompt" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-prompt-strategy.png" alt="Painéis de Gerenciamento de Prompt"
+                    <a href="./prompt-management.md" title="Painéis de gerenciamento de prompts" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-prompt-strategy.png" alt="Painéis de gerenciamento de prompts"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -125,9 +118,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="Painéis de Gerenciamento de Prompt">Painéis de Gerenciamento de Prompt</a>
+                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="Painéis de gerenciamento de prompts">Painéis de gerenciamento de prompts</a>
                     </p>
-                    <p class="is-size-6">O painel Estratégia de solicitação recomenda solicitações, e o painel Biblioteca de solicitações permite gerenciar suas solicitações.</p>
+                    <p class="is-size-6">O painel Estratégia de prompts recomenda prompts, e o painel Biblioteca de prompts permite gerenciar seus prompts.</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Saiba mais</span>
@@ -139,8 +132,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./brand-visibility-overview.md" title="Visibilidade da marca painéis" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Visibilidade da marca painéis"
+                    <a href="./brand-visibility-overview.md" title="Painéis de visibilidade da marca" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Painéis de visibilidade da marca"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -148,7 +141,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="Visibilidade da marca painéis">Visibilidade da marca painéis</a>
+                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="Painéis de visibilidade da marca">Painéis de visibilidade da marca</a>
                     </p>
                     <p class="is-size-6">Monitora como sua marca aparece nas plataformas de pesquisa LLM, incluindo a análise de sentimentos e a análise referencial de outras marcas.</p>
                 </div>

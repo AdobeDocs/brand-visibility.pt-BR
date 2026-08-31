@@ -4,52 +4,35 @@ description: Otimize os insights do LLM ao configurar categorias, tópicos, prom
 feature: Best Practices, Customer Configuration
 autotag-review: '2026-07-15T17:42:20.391Z'
 TQID: 'https://experienceleague.adobe.com/nnLohajbU-fogbmBfGE5PUzdsoTJ5fjwW-ruVTjOWtM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: c898dfb2-0885-42fb-b2af-b2d756752646
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: addf009e-030a-4310-8534-776a3e62ed48
-  - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
-  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-  - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: e69d5a42-0217-4ca5-9396-a9a826a170da
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: addf009e-030a-4310-8534-776a3e62ed48id: b5520579-b31f-4df7-9281-f0d9f91e2edcid: bce87dde-a4ab-44c9-8a18-ad66e4ddb377id: c1579802-ddd4-4214-8a91-97b2066abe11id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: d00e9f03-e50b-4162-b143-0c0817c937c2id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1488
-ht-degree: 68%
+ht-degree: 100%
 
 ---
 
-# Práticas recomendadas para configurar categorias, tópicos, prompts e outras marcas para rastrear
+# Práticas recomendadas para configurar categorias, tópicos, prompts e outras marcas a serem monitoradas
 
-Esta seção descreve as práticas recomendadas para decidir como você deseja configurar suas categorias, tópicos, prompts e outras marcas para rastrear. Além disso, inclui informações sobre a biblioteca de prompts do setor, desenvolvida pela Adobe através de extensa pesquisa junto a especialistas do setor.
+Esta seção descreve as práticas recomendadas para a configuração de categorias, tópicos, prompts e outras marcas a serem monitoradas. Além disso, ela inclui informações sobre a biblioteca de prompts do setor, desenvolvida pela Adobe através de extensa pesquisa junto a especialistas do setor.
 
-Essa configuração é um primeiro passo essencial. O que é decidido agora determina como as informações serão adaptadas ao seu contexto de negócios. Qualquer alteração futura nas categorias redefine os dados históricos.
+Essa configuração é uma etapa de introdução essencial. O que é decidido agora determina como as informações serão adaptadas ao seu contexto de negócios. Qualquer alteração futura nas categorias redefine os dados históricos.
 
-O painel [[!UICONTROL Gerenciamento de marcas]](/help/dashboards/customer-configuration.md) é onde você define como sua marca é monitorada e analisada na plataforma do otimizador do LLM.
+O painel [[!UICONTROL Gerenciamento de marcas]](/help/dashboards/customer-configuration.md) é onde você define como sua marca é monitorada e analisada na plataforma do LLM Optimizer.
 
-Aqui você pode personalizar categorias (como unidades de negócios ou linhas de produtos), rastrear outras marcas e adicionar aliases de menção de marca para capturar todas as variações da sua marca em prompts. Essa configuração garante que a plataforma personalize insights para o contexto empresarial, permitindo visibilidade, tráfego e análise de oportunidades precisos.
+Aqui você pode personalizar categorias (como unidades de negócios ou linhas de produtos), acompanhar outras marcas e adicionar aliases para menções à marca, a fim de capturar todas as variações da sua marca nos prompts. Essa configuração garante que a plataforma personalize insights para o contexto empresarial, permitindo visibilidade, tráfego e análise de oportunidades precisos.
 
 Por padrão, cada organização começa com uma marca ativa e outras marcas sugeridas para escolha.
 
-![Gerenciamento de marcas - navegação pelo aplicativo (experiência centrada na marca)](/help/assets/brand-centric-experience/llmo-app-shell.png)
+![Gerenciamento de marcas - Navegação pelo aplicativo (experiência centrada na marca](/help/assets/brand-centric-experience/llmo-app-shell.png))
 
-![Gerenciamento de marcas - visão geral da configuração](/help/assets/brand-centric-experience/brands-management-configuration.png)
+![Gerenciamento de marcas — visão geral da configuração](/help/assets/brand-centric-experience/brands-management-configuration.png)
 
-Para configurar tópicos e solicitações para uma marca específica, use o painel da **Biblioteca de Solicitações**.
+Para configurar tópicos e prompts para uma marca específica, use o painel **Biblioteca de prompts**.
 
 <!-- Add link to Prompt Library page when available-->
 
@@ -61,17 +44,17 @@ Para ajudar na introdução a prompts e tópicos, a Adobe criou uma biblioteca d
 
 Para usar a biblioteca de prompts do setor:
 
-1. Navegue até o painel **Biblioteca de Prompts**.
-1. Selecione **Baixar biblioteca de prompts** para baixar o arquivo de biblioteca do Adobe Brand Visibility.
+1. Navegue até o painel **Biblioteca de prompts**.
+1. Selecione **Baixar biblioteca de prompts** para baixar o arquivo da biblioteca do Adobe Brand Visibility.
 1. Revise os **Tópicos** e **Prompts** sugeridos para o setor da marca na respectiva guia e escolha as opções mais relevantes.
 1. Revise a **coluna Estágio da jornada do cliente** para visualizar as opções de prompt no ciclo de vida do cliente (por exemplo: descoberta para conversão e para retenção). Os prompts de estágio inicial/topo do funil têm alta prioridade, mas também considere opções de estágio posterior para promover a retenção, habilitar o suporte ao cliente e assim por diante.
-1. Modifique tópicos ou prompts, conforme necessário, para melhor suportar suas metas e objetivos, antes de fazer upload de seus tópicos e prompts para a Adobe Brand Visibility (por exemplo, adicione o nome da sua marca/produto, adicione a terminologia na marca). Os prompts podem ser adicionados ao Adobe Brand Visibility manualmente ou por meio de upload em massa usando o modelo *.csv* fornecido.
+1. Modifique os tópicos ou prompts conforme necessário para melhor atender às suas metas e objetivos, antes de fazer upload deles para o Adobe Brand Visibility (por exemplo: adicione o nome da marca ou produto e uma terminologia consistente com a marca). Os prompts podem ser adicionados ao Adobe Brand Visibility manualmente ou por meio de upload em massa, usando o modelo *.csv* fornecido.
 
 <!--![Industry prompt library download](/help/assets/best-practices/download-prompts.png) - add screenshot to steps-->
 
 >[!TIP]
 >
-> Use uma combinação de prompts específicos do domínio recomendados pela Adobe Brand Visibility durante a configuração inicial e a Biblioteca de prompts do setor para preparar sua estratégia de prompt.
+> Use uma combinação de prompts específicos do domínio recomendados pelo Adobe Brand Visibility para a configuração inicial e pela biblioteca de prompts do setor, a fim de criar sua estratégia de prompts.
 
 ### Fundação da pesquisa da biblioteca de prompts
 
@@ -83,11 +66,11 @@ A biblioteca de prompts do setor foi desenvolvida por meio de uma iniciativa de 
 
 Principais tópicos pesquisados por clientes nos setores:
 
-* **Automático:** solução de problemas automáticos, comparação de veículos e financiamento/leasing
+* **Automotivo:** solução de problemas automotivos, comparação de veículos e financiamento/arrendamento
 * **Serviços financeiros:** pesquisa de produtos financeiros
-* **Assistência médica:** procura sintomas ou problemas de saúde, compara opções de tratamento e compreende resultados de laboratório ou termos médicos
-* **Telecom:** comparação de planos, termos e promoções de contrato e verificação de serviço na área local
-* **Viagem de avião:** Preparando-se para uma viagem e pesquisando e reservando viagens
+* **Saúde:** busca de sintomas ou problemas de saúde, comparação de opções de tratamento, compreensão de resultados de laboratório ou termos médicos
+* **Telecomunicações:** comparação de planos, termos contratuais e promoções e verificação da cobertura na região
+* **Turismo: preparação, pesquisa e reserva de viagens**
 
 Tendências do cliente em pesquisas com IA e comportamento de prompt nas ferramentas LLM:
 
@@ -121,7 +104,7 @@ A decisão sobre como configurar categorias se baseia em uma pergunta: **Quem pr
 
 <!--How do you pick a region? Or is that handled differently?-->
 
-![Adicionando categorias no Adobe Brand Visibility](/help/assets/best-practices/create-category1.png)
+![Adição de categorias no Adobe Brand Visibility](/help/assets/best-practices/create-category1.png)
 
 >[!IMPORTANT]
 >
@@ -158,11 +141,11 @@ Ao decidir sobre os tópicos, crie uma lista simples e curta (máximo de 6 a 12)
 * Contato com o suporte
 * Corporativo/notícias (se realmente precisar disso)
 
-![Adicionando tópicos no Adobe Brand Visibility](/help/assets/best-practices/add-new-topic1.png)
+![Adição de tópicos no Adobe Brand Visibility](/help/assets/best-practices/add-new-topic1.png)
 
 Ao criar a lista, considere o seguinte:
 
-* Alguém consegue entender o tópico em 5 segundos a partir do texto do prompt? Caso contrário, renomeie e simplifique.
+* Alguém consegue entender o tópico em cinco segundos a partir do texto do prompt? Caso contrário, renomeie e simplifique.
 * Uma equipe diferente será responsável pela correção de tópicos diferentes? Em caso afirmativo, você escolheu tópicos úteis.
 
 <!-- Last bullet point does not make sense. Clarification needed. Also not sure what is meant by "editor"?-->
@@ -175,7 +158,7 @@ Algumas dicas úteis adicionais:
 >[!IMPORTANT]
 >
 > * Mantenha os tópicos baseados na intenção e não na organização.
-> * Não adicione categorias/filtros para marca/não marca/geográfico, pois você pode filtrar especificamente no painel **[!UICONTROL Presença da marca]**.
+> * Não adicione categorias/filtros para marca/não marca/geográfico, pois você pode aplicar filtros especificamente para isso no painel **[!UICONTROL Presença da marca]**.
 > * Os tópicos estão distribuídos em várias categorias. **Não é possível** definir tópicos únicos para cada categoria.
 > * Um único prompt **pode** existir em vários tópicos ou categorias.
 
@@ -193,16 +176,16 @@ Práticas recomendadas para prompts:
 
 >[!TIP]
 >
->* Você pode usar ferramentas como o Adobe Brand Visibility e o Google Search Console com filtros de regex para identificar estruturas de perguntas comuns (por exemplo, &quot;como&quot;, &quot;o que&quot;, &quot;quando&quot;, &quot;onde&quot;) e descobrir quais prompts as pessoas estão usando para visitar seu site.
+>* É possível usar ferramentas como o Adobe Brand Visibility e o Google Search Console com filtros de regex para identificar estruturas de perguntas comuns (por exemplo: “como”, “o que”, “quando”, “onde”) e descobrir quais prompts as pessoas estão usando para visitar o site.
 >* Para descobrir quais prompts são relevantes para o site ou marca, é possível usar dados de pesquisa no site, perguntas frequentes nas páginas de resultados do mecanismo de pesquisa ou até mesmo perguntar aos chatbots do LLM diretamente quais perguntas os clientes podem fazer sobre a marca.
 
 ## Práticas recomendadas para monitorar outras marcas
 
-O rastreamento de outras marcas permite monitorar a visibilidade e as menções em respostas LLM para solicitações e tópicos importantes para sua empresa.
+Rastrear outras marcas permite monitorar a visibilidade e as menções em respostas do LLM com respeito a prompts e tópicos importantes para sua empresa.
 
-[!UICONTROL **Outras marcas a serem rastreadas**] está disponível em **Gerenciamento de Marcas** > **Rastreamento de mercado** e permite que você adicione outras marcas, inclusive concorrentes, para rastrear sua visibilidade de prompts e tópicos específicos.
+[!UICONTROL **Outras marcas a serem rastreadas**] está disponível em **Gerenciamento de marcas** > **Rastreamento de mercado** e permitem adicionar outras marcas, incluindo concorrentes, para rastrear a visibilidade delas em prompts e tópicos específicos.
 
-Com outras marcas para rastrear, você pode ver com que frequência outras marcas são mencionadas ao lado da sua marca em diferentes regiões e categorias e comparar sua visibilidade com a sua.
+Com a guia Monitorar outras marcas, é possível ver com que frequência outras marcas são mencionadas junto à sua marca em diferentes regiões e categorias e comparar a visibilidade delas com a sua.
 
 >[!TIP]
 >
@@ -210,7 +193,7 @@ Com outras marcas para rastrear, você pode ver com que frequência outras marca
 
 ## Saiba mais
 
-* O [Gerenciamento de Marcas](/help/dashboards/customer-configuration.md) é onde você configura as suas categorias e outras marcas para acompanhar.
-* A [Biblioteca de Solicitações](/help/dashboards/customer-configuration.md) é onde você configura seus tópicos e solicitações.
-* [Práticas recomendadas da Adobe Brand Visibility](/help/tutorials/best-practices.md) descreve as práticas recomendadas para a otimização de LLM
+* [Gerenciamento de marcas](/help/dashboards/customer-configuration.md) é onde você configura suas categorias e outras marcas a serem rastreadas.
+* [Biblioteca de prompts](/help/dashboards/customer-configuration.md) é onde você configura seus tópicos e prompts.
+* As [Práticas recomendadas do Adobe Brand Visibility](/help/tutorials/best-practices.md) descrevem as práticas recomendadas para otimização de LLM
 

@@ -1,27 +1,18 @@
 ---
 title: Otimizar na borda – Fastly (BYOCDN)
-description: Saiba como configurar o Fastly BYOCDN para Otimizar no Edge no Adobe Brand Visibility.
+description: Saiba como configurar o Fastly BYOCDN para a Otimização na borda no Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:43.991Z'
 TQID: 'https://experienceleague.adobe.com/Ueis3UcuGZz19FUJavq44dF3q3Irz2Ri4s7JTCB-H80'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 352
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -32,21 +23,21 @@ Essa configuração roteia o tráfego agêntico (solicitações de bots de IA e 
 
 **Pré-requisitos**
 
-Antes de configurar as regras de VCL do Fastly, verifique se você tem:
+Antes de configurar as regras VCL do Fastly, verifique se você tem:
 
 * Acesso ao Fastly para o seu domínio.
-* Uma chave de API de otimização do Edge recuperada da interface do usuário do Adobe Brand Visibility. Para obter as etapas, consulte [Recuperar suas chaves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Uma chave de API da otimização na borda foi recuperada da interface do Adobe Brand Visibility. Para obter as etapas, consulte [Recuperar suas chaves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Opcional) Para testar o roteamento de preparo, consulte [Chave de API de preparo](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Configuração
 
 Adicione os três trechos de VCL a seguir ao serviço Fastly. Esses trechos lidam com solicitações agênticas de roteamento para o Edge Otimize, separação de chaves de cache e failover para a sua origem padrão.
 
-![Configuração de back-end rápida](/help/assets/optimize-at-edge/fastly-backend-config.png)
+![Configuração de back-end do Fastly](/help/assets/optimize-at-edge/fastly-backend-config.png)
 
 ![Adicionar snippets de VCL](/help/assets/optimize-at-edge/add-vcl-snippets.png)
 
-### trecho vcl_recv
+### Snippet vcl_recv
 
 ```
 unset req.http.x-edgeoptimize-url;
@@ -66,7 +57,7 @@ if (!req.http.x-edgeoptimize-request
 }
 ```
 
-### trecho vcl_hash
+### Snippet vcl_hash
 
 ```
 if (req.http.x-edgeoptimize-config) {
@@ -75,7 +66,7 @@ if (req.http.x-edgeoptimize-config) {
 }
 ```
 
-### vcl_deliver snippet
+### Snippet vcl_deliver
 
 ```
 if (req.http.x-edgeoptimize-config && resp.status >= 400) {
@@ -102,7 +93,7 @@ O trecho `vcl_deliver` trata o failover automaticamente. Se o Edge Otimize retor
 | O Edge Otimize retorna `4XX` ou `5XX` | A solicitação é reiniciada e veiculada a partir da origem padrão. |
 | Resposta de failover | Inclui o cabeçalho `x-edgeoptimize-fo: 1`. |
 
-## Permitir otimização no Edge por meio de regras de firewall (opcional)
+## Permitir Otimização na borda por meio de regras de firewall (opcional)
 
 {{waf-allowlist-setup}}
 

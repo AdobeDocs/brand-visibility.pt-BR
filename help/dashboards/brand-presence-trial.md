@@ -1,25 +1,18 @@
 ---
-title: Presença da marca (versão de avaliação)
-description: Saiba como usar a experiência de avaliação do painel de Presenças da marca para entender como sua marca é percebida no nível de respostas geradas por IA.
+title: Presença da marca (avaliação)
+description: Saiba como usar a experiência de avaliação do painel Presença da marca para entender como sua marca é percebida no nível das respostas geradas por IA.
 feature: Brand Presence
 autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
-subfeature_v2:
-  - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+subfeature_v2: id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1364
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -30,9 +23,9 @@ O painel Presença da marca fornece uma visão geral detalhada sobre como sua ma
 
 ![Visão geral da Presença da marca (avaliação) com filtros, métricas principais, rastreamento de mercado, análise de sentimentos e insights de dados](/help/dashboards/assets/brand-presence-trial-overview.png)
 
-Se você estiver passando desta experiência de avaliação para a experiência aprimorada fornecida pela Semrush, consulte [Transição de Avaliação para Aprimorado](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
+Se você estiver migrando desta experiência de avaliação para a experiência aprimorada e viabilizada pelo Semrush, consulte [Transição da avaliação para a experiência aprimorada](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
 
-Navegue até **Presença da marca**. Na lista suspensa de marcas, selecione a marca que deseja analisar ou escolha **Todas as marcas** para revisar a visibilidade em todo o conjunto de marcas.
+Navegue até **Presença da marca**. Na lista suspensa de marcas, selecione a marca que deseja analisar ou escolha **Todas as marcas** para analisar a visibilidade em todo o conjunto de marcas.
 
 <!-- ![Brand Presence overview](/help/dashboards/assets/brand-main.png)-->
 
@@ -51,7 +44,7 @@ Na parte superior da página, é possível aplicar filtros para refinar a visual
 * **Intervalo de datas**: selecione o intervalo de tempo dos dados exibidos. Por exemplo, as últimas 4 semanas. Também é possível personalizar o período selecionando a opção **Semanas personalizadas**.
 * **Categoria**: filtre os resultados exibidos por categorias predefinidas ou personalizadas.
 * **Tópico**: filtre por tópico para analisar temas de conteúdo e áreas específicas nas quais sua marca aparece nas respostas da IA.
-* **Plataforma**: escolha qual mecanismo de IA analisar. Atualmente, o Adobe Brand Visibility é compatível com ChatGPT, Visões gerais da IA do Google, Modo de IA do Google, Copiloto do Microsoft, Google Gemini e Perplexity.
+* **Plataforma**: escolha qual mecanismo de IA analisar. Atualmente, o Adobe Brand Visibility é compatível com ChatGPT, Google AI Overviews, Google AI Mode, Microsoft Copilot, Google Gemini e Perplexity.
 * **Origem dos prompts**: escolha a origem dos prompts. A origem pode ser inserida pelo usuário ou gerada pela IA.
 * **Prompt Branding**: filtre os resultados por prompts com marca ou sem marca.
 * **Região**: filtre os resultados por região. Nem todas as regiões estarão disponíveis no lançamento.
@@ -80,15 +73,15 @@ Os indicadores de tendência de cada métrica principal mostram como esses valor
 
 ## Rastreamento do mercado {#market-tracking}
 
-Na seção Rastreamento de mercado, é possível selecionar até cinco outras marcas e comparar suas menções e citações com a sua marca. Dessa forma, você pode visualizar e comparar seu desempenho em relação a outras marcas.
+Na seção Rastreamento de mercado, é possível selecionar até cinco outras marcas e comparar as menções e citações delas com as da sua marca. Dessa forma, você pode visualizar e comparar seu desempenho em relação a outras marcas.
 
-![Acompanhamento de Mercado](/help/dashboards/assets/other-comparison.png)
+![Rastreamento de mercado](/help/dashboards/assets/other-comparison.png)
 
 As outras marcas são selecionadas na lista suspensa e os gráficos são atualizados ao clicar em **Aplicar filtros**. Os gráficos exibem menções de marca semanais e citações de marca semanais lado a lado. Você também pode passar o mouse ao longo do gráfico para ver a evolução dos dados ao longo do intervalo de tempo semanal.
 
 ## Análise de sentimentos {#sentiment-analysis}
 
-Na seção Análise de Sentimentos, você pode acompanhar como sua marca é percebida nas respostas da IA de amostra. A métrica do sentimento pode ser positiva, neutra ou negativa. Por exemplo, ela pode ser positiva se as respostas destacarem a qualidade do produto ou negativa se falarem sobre um atendimento ruim. O gráfico de tendências mostra as mudanças na percepção da marca a cada semana. Esta seção é preenchida somente depois que sua marca é mencionada.
+Na seção Análise de sentimento, é possível acompanhar como sua marca é percebida nas respostas de amostra da IA. A métrica de sentimento pode ser positiva, neutra ou negativa. Por exemplo, ela pode ser positiva se as respostas destacarem a qualidade do produto ou negativa se falarem sobre um atendimento ruim. O gráfico de tendências mostra as mudanças na percepção da marca a cada semana. Esta seção é preenchida somente depois que sua marca é mencionada.
 
 ![Análise de sentimentos](/help/dashboards/assets/sentiment-trend.png)
 

@@ -1,23 +1,18 @@
 ---
 title: Análise de sentimentos do Reddit
-description: Saiba como o Adobe Brand Visibility analisa os threads do Reddit para exibir recomendações que melhoram a percepção e a visibilidade de sua marca nos resultados de Pesquisas com IA.
+description: Saiba como o Adobe Brand Visibility analisa as threads do Reddit para exibir recomendações que melhoram a percepção e a visibilidade da sua marca nos resultados de pesquisa com IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1165
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +37,7 @@ Ela analisa sua marca em quatro dimensões:
 
 ## Como funciona
 
-O Adobe Brand Visibility monitora as threads do Reddit citadas pelos sistemas de IA para prompts no conjunto de prompts do painel do Presença da marca. Quando threads citadas são detectadas, o sistema analisa essas threads e seus comentários em busca de menções à marca, sentimento, participação de voz e citações de IA. Ele compara o desempenho da sua marca com os concorrentes do mercado, identifica tópicos recorrentes que determinam o sentimento e gera recomendações para resolver a falta de percepção.
+O Adobe Brand Visibility monitora as threads do Reddit citadas por sistemas de IA para prompts no conjunto de prompts do painel de Presença da marca. Quando threads citadas são detectadas, o sistema analisa essas threads e seus comentários em busca de menções à marca, sentimento, participação de voz e citações de IA. Ele compara o desempenho da sua marca com os concorrentes do mercado, identifica tópicos recorrentes que determinam o sentimento e gera recomendações para resolver a falta de percepção.
 
 Se nenhuma thread do Reddit for citada em seu conjunto de prompts, esta oportunidade não aparece no painel.
 

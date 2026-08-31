@@ -4,22 +4,15 @@ description: Saiba como usar o painel Tráfego de referência para ver como visi
 feature: Referral Traffic
 autotag-review: '2026-07-15T18:05:26.973Z'
 TQID: 'https://experienceleague.adobe.com/L1Aqqdbs-aPaX0Qj0ekHaQHjx0713gZfY740wIwAtRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 741
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -30,7 +23,7 @@ O Tráfego de referência mostra como os visitantes chegam ao site a partir de p
 
 Navegue até **Tráfego de referência** e selecione o site para o qual deseja visualizar os insights do Tráfego de referência de LLM.
 
-![Tráfego de referência: seletor de sites (Experiência centrada na marca)](/help/assets/brand-centric-experience/referral-traffic-dashboard.png)
+![Tráfego de referência: seletor de sites (experiência centrada na marca)](/help/assets/brand-centric-experience/referral-traffic-dashboard.png)
 
 >[!NOTE]
 >Por padrão, este painel cria insights de tráfego dos **logs da CDN**. Se sua organização estiver em uma oferta paga, você poderá conectar o **Adobe Analytics** ou o **Google Analytics 4**(GA4) para adicionar dados que medem a descoberta orientada por IA e o engajamento no site. Estes dados estão disponíveis na guia **Impacto nos negócios**. Observe que, sem a integração com o Adobe Analytics ou o GA4, a guia não é preenchida. Nesse sentido, consulte [Integração com o Adobe Analytics](/help/dashboards/adobe-analytics-integration.md) ou [Integração com o Google Analytics](/help/dashboards/google-analytics-integration.md) para obter mais detalhes.
@@ -85,7 +78,7 @@ Após selecionar o filtro desejado, clique em **Aplicar filtros** para aplicar a
 
 O painel destaca o desempenho geral da referência ao exibir as métricas principais, incluindo:
 
-* **Tráfego de referência de LLM** - O tráfego total de usuários humanos que clicaram em links de citação em respostas geradas por IA.
+* **Tráfego de referência de LLM** - O tráfego total de usuários humanos que clicaram em links de citação nas respostas geradas por IA.
 * **Taxa de consentimento**: a porcentagem de visitantes que aceitam um prompt de consentimento.
 * **Taxa de rejeição**: a porcentagem de sessões de fontes de referência que não tiveram eventos de engajamento.
 

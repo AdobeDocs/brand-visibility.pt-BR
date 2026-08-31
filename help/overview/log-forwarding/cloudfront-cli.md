@@ -4,47 +4,36 @@ description: Encaminhe os logs de CDN do CloudFront para o bloco do Adobe S3 usa
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:46:48.888Z'
 TQID: 'https://experienceleague.adobe.com/g3et1xycA6wCBl6hZ8CPVG9i0IppDN-SashlekY6pNM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e69d5a42-0217-4ca5-9396-a9a826a170daid: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d095671a-1355-40aa-8b5f-06c33c68080bid: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 381
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # Encaminhamento de log: CloudFront (AWS CLI) {#log-forwarding-cloudfront-cli}
 
-Esta página detalha como encaminhar logs de CDN do CloudFront para o bloco S3 do Adobe para a coleção de dados de tráfego agêntico. Você usará a página de configuração do Adobe Brand Visibility CDN para integrar-se ao Adobe Brand Visibility. Após a conclusão do processo de integração, siga as etapas fornecidas nesta página para configurar o encaminhamento de log usando a [Interface de linha de comando do AWS](https://aws.amazon.com/pt/cli/) na [Etapa 2](#step-2-cli).
+Esta página detalha como encaminhar logs de CDN do CloudFront para o bloco S3 do Adobe para a coleção de dados de tráfego agêntico. Você utilizará a página de configuração da CDN do Adobe Brand Visibility para realizar a integração com o Adobe Brand Visibility. Após a conclusão do processo de integração, siga as etapas fornecidas nesta página para configurar o encaminhamento de logs usando a [Interface de linha de comando do AWS](https://aws.amazon.com/pt/cli/) na [Etapa 2](#step-2-cli).
 
 >[!NOTE]
 >
 > Este guia explica como configurar o encaminhamento de logs usando a [Interface de linha de comando do AWS](https://aws.amazon.com/pt/cli/). Se você quiser configurar o encaminhamento de logs usando a **Interface de usuário do CloudFront**, consulte [Encaminhamento de logs: CloudFront](/help/overview/log-forwarding/cloudfront.md).
 
-## Etapa 1: integrar no Adobe Brand Visibility {#step-1}
+## Etapa 1: integração no Adobe Brand Visibility {#step-1}
 
 Na página do Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vá para **Gerenciamento de Marcas**.
+1. Acesse **Gerenciamento de marcas**.
 
 1. Clique no rótulo **CDN**.
 
-   ![Gerenciamento de marcas: encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gerenciamento de marcas: encaminhamento de logs da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Clique em **Começar**.
 
@@ -156,4 +145,4 @@ aws logs create-delivery \
   --record-fields 'date' 'time' 'x-edge-location' 'cs-method' 'cs(Host)' 'cs-uri-stem' 'sc-status' 'cs(Referer)' 'cs(User-Agent)' 'time-to-first-byte' 'sc-content-type' 'x-host-header'
 ```
 
-&lt;!—Alinhe `--record-fields` e `--s3-delivery-configuration` com a lista de campos e o sufixo de caminho mostrados na página de configuração do Adobe Brand Visibility CDN se a documentação ou os valores do produto forem alterados.—>
+&lt;!--Alinhe `--record-fields` e `--s3-delivery-configuration` com a lista de campos e o sufixo de caminho mostrados na página de configuração da CDN do Adobe Brand Visibility se os valores da documentação ou do produto forem alterados.-->

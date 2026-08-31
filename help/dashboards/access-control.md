@@ -1,32 +1,25 @@
 ---
 title: Controle de acesso
-description: Saiba como os usuários atribuídos ao produto e organizacionais diferem no Adobe Brand Visibility, o que os usuários somente leitura veem na interface do usuário e como os administradores atribuem acesso no Adobe Admin Console.
+description: Saiba como usuários organizacionais e atribuídos ao produto diferem no Adobe Brand Visibility, o que os usuários somente leitura veem na interface e como admins atribuem acesso no Adobe Admin Console.
 feature: Customer Configuration
 autotag-review: '2026-07-15T16:44:26.227Z'
 TQID: 'https://experienceleague.adobe.com/km1BB-gqTl1U92LhHxbXtoH4MTA2tLXS3mPx5u9rEoQ'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d622681e-b12a-44e4-b49f-91c12f18b52b
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d622681e-b12a-44e4-b49f-91c12f18b52b
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 619
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # Controle de acesso
 
-O Adobe Brand Visibility oferece suporte ao controle de acesso básico, com base nas personas do usuário. Este recurso está disponível somente para **clientes pagantes** e é habilitado mediante solicitação. Não está disponível para clientes em período de avaliação.
+O Adobe Brand Visibility oferece controle de acesso básico, com base nas personas do usuário. Este recurso está disponível somente para **clientes pagantes** e é habilitado mediante solicitação. Não está disponível para clientes em período de avaliação.
 
 >[!IMPORTANT]
 >
@@ -44,7 +37,7 @@ Se estiver atribuído ao produto, você terá os mesmos recursos que um usuário
 
 ## Usuários organizacionais {#organizational-users}
 
-Usuários organizacionais são usuários padrão que **não** estão atribuídos ao produto. Se você for um usuário organizacional, terá acesso de **somente leitura** aos [painéis do Adobe Brand Visibility](/help/dashboards/dashboards-overview.md) e aos modos de exibição relacionados. As restrições a seguir se aplicam.
+Usuários organizacionais são usuários padrão que **não** estão atribuídos ao produto. Se você for um usuário organizacional, terá acesso **somente leitura** aos [painéis do Adobe Brand Visibility](/help/dashboards/dashboards-overview.md) e às visualizações relacionadas. As restrições a seguir se aplicam.
 
 ### Configuração do cliente {#customer-configuration-restrictions}
 
@@ -115,12 +108,12 @@ Para estas páginas:
 
 ## Atribuir o produto a um usuário ou grupo {#assign-product}
 
-Um **administrador do sistema** da sua organização pode usar o [Adobe Admin Console](https://adminconsole.adobe.com/) para atribuir o Adobe Brand Visibility a um usuário ou grupo.
+Um(a) **admin de sistemas** da sua organização pode usar o [Adobe Admin Console](https://adminconsole.adobe.com/) para atribuir o Adobe Brand Visibility a um usuário ou grupo.
 
-1. Faça logon no [Adobe Admin Console](https://adminconsole.adobe.com/) com uma conta que tenha direito de administrador da organização.
-1. Atribua o perfil de produto da Adobe Brand Visibility (ou o direito de produto equivalente da sua organização) ao usuário ou grupo que deve receber recursos atribuídos ao produto.
+1. Faça logon no [Adobe Admin Console](https://adminconsole.adobe.com/) com uma conta que tenha direito de admin na organização.
+1. Atribua o perfil de produto do Adobe Brand Visibility (ou o direito de produto equivalente da organização) ao usuário ou grupo que deve receber recursos atribuídos ao produto.
 
-Para obter instruções detalhadas, consulte [Gerenciar produtos no Admin Console](https://helpx.adobe.com/br/enterprise/using/manage-products.html) e[Gerenciar grupos de usuários](https://helpx.adobe.com/br/enterprise/using/user-groups.html).
+Para obter instruções detalhadas, consulte [Gerenciar produtos no Admin Console](https://helpx.adobe.com/br/enterprise/using/manage-products.html) e [Gerenciar grupos de usuários](https://helpx.adobe.com/br/enterprise/using/user-groups.html).
 
 >[!NOTE]
 >
