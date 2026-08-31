@@ -1,6 +1,6 @@
 ---
-title: Adicionar resumos amigáveis ao LLM
-description: Saiba como o Adobe Brand Visibility identifica páginas de alto tráfego que não têm resumos concisos e pontos-chave para agentes de IA e como analisá-las e implantá-las com a opção Otimizar no Edge.
+title: Adicionar resumos adequados para LLM
+description: Saiba como o Adobe Brand Visibility identifica páginas de alto tráfego que não têm resumos concisos e pontos-chave para agentes de IA e como analisá-las e implantá-las com a opção Otimizar na borda.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:03.003Z'
 TQID: 'https://experienceleague.adobe.com/InOzeT7WlDaACpB-WT0F-JqI1nopOJewihCP9eUQnNY'
@@ -17,57 +17,57 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 797
-ht-degree: 9%
+ht-degree: 100%
 
 ---
 
 
-# Adicionar resumos amigáveis ao LLM
+# Adicionar resumos adequados para LLM
 
-A oportunidade Adicionar resumos intuitivos identifica páginas de alto tráfego que não têm resumos estruturados concisos, o que dificulta que os agentes de IA entendam rapidamente as principais informações na página. Ele apresenta resumos claros e pontos-chave com base no conteúdo existente da página. Isso ajuda os agentes a interpretar e capturar reivindicações de marca importantes com mais eficiência e aumenta a probabilidade de seu conteúdo ser incluído com precisão nas respostas de IA.
+A oportunidade Adicionar resumos compatíveis com LLM identifica páginas com alto tráfego que não têm resumos estruturados e concisos, o que dificulta que os agentes de IA compreendam rapidamente as principais informações da página. Ela apresenta resumos claros e pontos-chave com base no conteúdo da página. Isso ajuda os agentes a interpretar e capturar reivindicações de marca importantes com mais eficiência e aumenta a probabilidade de seu conteúdo ser incluído com precisão nas respostas de IA.
 
-Para cada URL afetado, você pode revisar as sugestões geradas pela IA e implantá-las com [Otimizar no Edge](/help/dashboards/optimize-at-edge/overview.md) para que o tráfego de agente fique mais claro e possa ser digitalizado sem a necessidade de alterações no CMS (Content Management System).
+Para cada URL afetado, você pode revisar as sugestões geradas pela IA e implantá-las com a [Otimização na borda](/help/dashboards/optimize-at-edge/overview.md) para que o tráfego agêntico tenha um contexto mais claro e fácil de analisar, sem a necessidade de alterações no Sistema de gerenciamento de conteúdo (CMS).
 
-## Como ele corrige o problema
+## Como ela corrige problemas
 
-As correções são aplicadas usando [Otimizar em Edge](/help/dashboards/optimize-at-edge/overview.md), que:
+As correções são aplicadas usando [Otimização na borda](/help/dashboards/optimize-at-edge/overview.md), que:
 
 - Disponibiliza um instantâneo pré-renderizado do HTML para agentes de IA.
-- Enriquece a página com resumos e/ou pontos-chave na HTML que eles recuperam.
+- Enriquece a página com resumos e/ou pontos-chave no código HTML que recuperam.
 - Funciona na camada CDN (sem alterações no CMS).
-- É somente IA - sem impacto para visitantes humanos ou bots de SEO.
-- Implanta em minutos e é **totalmente reversível** da interface do Adobe Brand Visibility.
+- É somente IA: sem impacto para visitantes humanos ou bots de SEO.
+- É implantada em minutos, além de ser **totalmente reversível** a partir da interface do Adobe Brand Visibility.
 
 ## Como funciona
 
-O Adobe Brand Visibility identifica páginas de alto tráfego em que os **resumos** e os **pontos-chave**, no nível de página ou seção, ajudariam na compreensão da IA. As URLs afetadas aparecem na tabela **URLs com sugestões** na guia **Sugestões Atuais**, onde você pode expandir uma linha para inspecionar cada recomendação.
+O Adobe Brand Visibility identifica páginas com alto tráfego nas quais **resumos** e **pontos-chave**, tanto no nível da página quanto da seção, ajudariam na compreensão da IA. Os URLs afetados aparecem na tabela **URLs com sugestões**, na guia **Sugestões atuais**, onde é possível expandir uma linha para examinar cada recomendação.
 
-![URLs com sugestões sobre Sugestões Atuais, linha expandida com sugestões de resumo de página e seção](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-expand.png)
+![URLs com sugestões na seção Sugestões atuais, linha expandida com sugestões de resumo da página e da seção](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-expand.png)
 
-A tabela **URLs com sugestões** lista páginas em que os resumos ajudariam na descoberta de agentes. As sugestões estão organizadas em **Sugestões Atuais**, **Sugestões Fixas** e **Sugestões Ignoradas**. Para cada URL é possível:
+A tabela **URLs com sugestões** lista páginas em que os resumos ajudariam na descoberta agêntica. As sugestões estão organizadas em **Sugestões atuais**, **Sugestões corrigidas** e **Sugestões ignoradas**. Para cada URL é possível:
 
-- **Expanda a linha** para exibir a análise e o texto de resumo proposto (e pontos-chave quando incluídos).
-- **Visualize** a comparação anterior e posterior para tráfego de agente.
-- **Marque como Corrigido** se você abordou a oportunidade fora da Adobe Brand Visibility.
+- **Expandir a linha** para exibir a análise e o texto de resumo proposto (e pontos-chave quando incluídos).
+- **Visualizar** a comparação entre o antes e o depois do tráfego agêntico.
+- **Marcar como Corrigido** se você abordou a oportunidade fora do Adobe Brand Visibility.
 - **Ignorar** sugestões que não são relevantes.
 
-Cada entrada expandida mostra instruções de resumo no nível da página e da seção, **cópia gerada por IA**, controles de edição e contexto vinculados à página ativa.
+Cada entrada expandida exibe instruções resumidas no nível da página e da seção, **texto gerado por IA**, controles de edição e contexto vinculado à página ativa.
 
-Clique em **Visualizar** na coluna **Ações** para abrir a visualização de otimização. Ele compara como a sua página procura tráfego de agente agora com o modo de exibição pós-otimização (por exemplo, inseriu conteúdo de **resumo** e **ponto-chave** alinhado aos posicionamentos sugeridos). Você pode abrir ou fechar essa visualização a qualquer momento antes de implantar.
+Clique em **Visualizar** na coluna **Ações** para abrir a visualização da otimização. Ele compara a aparência atual da página para tráfego agêntico com a visualização pós-otimização (por exemplo, conteúdo de **resumo** e **pontos principais** inserido, alinhado aos posicionamentos sugeridos). Você pode abrir ou fechar essa visualização a qualquer momento antes de implantar.
 
-Quando estiver pronto para publicar, marque o resumo e os itens de linha de ponto principal usando as caixas de seleção. O rodapé mostra quantos estão selecionados e fornece **Marcar como Fixo**, **Ignorar Sugestões** e **Implantar otimizações**.
+Quando estiver pronto para publicar, selecione os itens de resumo e pontos principais usando as caixas de seleção. O rodapé mostra quantos estão selecionados e fornece **Marcar como corrigido**, **Ignorar sugestões** e **Implantar otimizações**.
 
-![Sugestões atuais com itens de linha de resumo selecionados e Implantar otimizações no rodapé](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-select-url.png)
+![Sugestões atuais com itens de linha do resumo selecionados e Implantar otimizações no rodapé](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-select-url.png)
 
 ### Implantação da otimização
 
-Quando estiver pronto para publicar na borda, clique em **Implantar otimizações**. Uma caixa de diálogo **Implantar no Edge** lista as URLs selecionadas e os detalhes de otimização. Revise a lista e escolha **Implantar** ou **Cancelar**.
+Quando estiver pronto para publicar na borda, clique em **Implantar otimizações**. Uma caixa de diálogo **Implantar na borda** lista os URLs selecionados e os detalhes de otimização. Revise a lista e escolha **Implantar** ou **Cancelar**.
 
 ![Caixa de diálogo Implantar na borda](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-deploy-dialog.png)
 
-Após uma implantação bem-sucedida, a **Implantação concluída** confirma quantas otimizações entraram em funcionamento e observa que os agentes de IA podem levar tempo para indexar a atualização. Feche a caixa de diálogo e abra **Sugestões Corrigidas** para verificar o status.
+Após uma implantação bem-sucedida, **Implantação concluída** confirma quantas otimizações entraram em produção e informa que os agentes de IA podem levar algum tempo para indexar a atualização. Feche a caixa de diálogo e abra **Sugestões corrigidas** para verificar o status.
 
 ![Confirmação de conclusão da implantação](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-deploy-confirm.png)
 
@@ -75,28 +75,28 @@ Após uma implantação bem-sucedida, a **Implantação concluída** confirma qu
 >
 >A implantação de otimizações exige a conclusão do processo de integração da Otimização na borda. Se ainda não tiver integrado, clique em **Implantar otimizações** para direcioná-lo para o processo de integração. Para obter detalhes completos sobre como a Otimização na borda funciona, provedores de CDN compatíveis e o processo de integração, consulte a página [Otimizar na borda](/help/dashboards/optimize-at-edge/overview.md).
 
-### Sugestões Fixas e Visualização em Tempo Real
+### Sugestões corrigidas e Visualizar em tempo real
 
-Em **Sugestões Corrigidas**, as URLs implantadas mostram **Otimizado** na coluna de status. Expanda uma linha para analisar a cópia resumida e as instruções implantadas.
+Em **Sugestões corrigidas**, os URLs implantados exibem **Otimizado** na coluna de status. Expanda uma linha para revisar o texto resumido e as instruções implantadas.
 
-![Guia Sugestões Corrigidas com status Otimizado, resumos implantados expandidos, Exibição em Tempo Real e Detalhes](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-fixed.png)
+![Guia Sugestões corrigidas com status Otimizado, resumos implantados expandidos, Visualização em tempo real e Detalhes](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-fixed.png)
 
-Clique em **Exibir em tempo real** na linha para abrir uma exibição somente leitura do **conteúdo da página atual** conforme fornecido para verificação (incluindo blocos de **resumo** e **ponto de chave** inseridos, onde aplicados). Use **Detalhes** para análise. Quando for necessário reverter alterações de borda em massa, marque as linhas otimizadas usando as caixas de seleção e use **Reversão** no cabeçalho.
+Clique em **Visualização em tempo real** na linha para abrir uma exibição somente leitura do **conteúdo da página atual** conforme fornecido para verificação (incluindo blocos de **resumo** e **pontos principais** inseridos, quando aplicável). Use **Detalhes** para análise. Quando for necessário reverter alterações de borda em massa, marque as linhas otimizadas usando as caixas de seleção e use **Reversão** no cabeçalho.
 
-![Sugestões Corrigidas com caixas de seleção para seleção em massa antes da Reversão](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-select-in-fixed.png)
+![Sugestões corrigidas com caixas de seleção para seleção em massa antes da Reversão](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-select-in-fixed.png)
 
 ## Reversão
 
-Se você mudar de ideia, poderá reverter qualquer otimização implantada. Na exibição **Sugestões Corrigidas**, selecione as linhas otimizadas que deseja reverter e clique em **Reversão** no cabeçalho.
+Se você mudar de ideia, poderá reverter qualquer otimização implantada. Na exibição **Sugestões corrigidas**, selecione as linhas otimizadas que deseja reverter e clique em **Reversão** no cabeçalho.
 
 A caixa de diálogo **Reversão** lista as sugestões que serão revertidas, com um breve aviso de que as otimizações implantadas serão revertidas. Confirme a lista e clique em **Reversão** ou **Cancelar**.
 
 ![Caixa de diálogo de reversão listando sugestões para reverter](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-rollback-dialog.png)
 
-Quando a operação for concluída, um resumo **Revertido com Êxito** será exibido; feche-o para retornar ao painel.
+Quando a operação for concluída, um resumo **Revertido com êxito** será exibido; feche-o para retornar ao painel.
 
 ![Reversão concluída — Reversão realizada com êxito](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-rollback-confirm.png)
 
 ## Experimente na demonstração
 
-Explore o fluxo de trabalho Adicionar Resumos amigáveis para LLM na [Demonstração do Frescopa](https://play.bv.now/org/demo-org).
+Explore o fluxo de trabalho Adicionar resumos compatíveis com LLM na [demonstração do Frescopa](https://play.bv.now/org/demo-org).

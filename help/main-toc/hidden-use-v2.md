@@ -1,18 +1,18 @@
 ---
-title: Tags v2 de teste ocultas
-description: Teste oculto para UGP-15919
+title: Tags ocultas de teste v2
+description: Teste oculto para o UGP-15919
 solution: Target
 usetq: true
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
 source-git-commit: dc9eadc156a3ae44ebba2680fbeb5bb8846524c6
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 21
-ht-degree: 0%
+ht-degree: 100%
 
 ---
 
-# Tags v2 de teste ocultas
+# Tags ocultas de teste v2
 
 Neste artigo, usamos os seguintes metadados:
 

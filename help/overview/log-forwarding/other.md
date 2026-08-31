@@ -1,6 +1,6 @@
 ---
-title: Encaminhamento de logs – Outros (upload manual)
-description: Saiba como fazer upload manual de logs CDN no bucket do S3 da Adobe para coleta de dados de tráfego agenciados no Adobe Brand Visibility ao usar um provedor CDN não compatível.
+title: Encaminhamento de logs - Outros (upload manual)
+description: Saiba como fazer upload manual de logs da CDN para o bloco S3 da Adobe para fins de coleta de dados de tráfego agêntico no Adobe Brand Visibility ao usar um provedor de CDN incompatível.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
@@ -21,16 +21,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 674
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
 
-# Encaminhamento de logs: outros (upload manual) {#log-forwarding-other}
+# Encaminhamento de logs - Outros (upload manual) {#log-forwarding-other}
 
-O método de provisionamento **Outro BYOCDN** é uma opção abrangente para clientes que desejam fornecer logs de CDN à Adobe Brand Visibility quando:
+O método de provisionamento **Outro: BYOCDN** é uma opção abrangente para clientes que desejam fornecer logs da CDN ao Adobe Brand Visibility quando:
 
 - **Uploads manuais** são preferíveis, por exemplo, as equipes operacionais exportam logs e fazem upload deles periodicamente.
 - São utilizados **processos automatizados ad-hoc**: scripts pontuais, exportações programadas, trabalhos sem servidor.
@@ -38,15 +38,15 @@ O método de provisionamento **Outro BYOCDN** é uma opção abrangente para cli
 
 Este método imita o modelo de “encaminhamento contínuo”: os registros são produzidos e enviados como upload no local esperado do S3 e, eventualmente, sendo posteriormente processados automaticamente pelos pipelines de ingestão.
 
-## Etapa 1: integrar no Adobe Brand Visibility {#step-1}
+## Etapa 1: integração no Adobe Brand Visibility {#step-1}
 
 No [Adobe Brand Visibility](https://abv.adobe.com/):
 
-1. Vá para **Gerenciamento de Marcas**.
+1. Acesse **Gerenciamento de marcas**.
 
 1. Clique no rótulo **CDN**.
 
-   ![Gerenciamento de marcas: encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gerenciamento de marcas - encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Clique em **Começar**.
 

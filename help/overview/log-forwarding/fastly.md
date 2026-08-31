@@ -1,6 +1,6 @@
 ---
-title: Encaminhamento de logs – Fastly
-description: Saiba como encaminhar logs de CDN do Fastly para o bucket do S3 do Adobe para coleta de dados de tráfego agênticos no Adobe Brand Visibility.
+title: Encaminhamento de logs - Fastly
+description: Saiba como encaminhar logs da CDN do Fastly para o bloco S3 da Adobe para fins de coleta de dados de tráfego agêntico no Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:51:11.580Z'
 TQID: 'https://experienceleague.adobe.com/HPUxzfbvA4DtdNmjgTMvVVv-WqtjPcAUeZmg8JdvL-s'
@@ -19,26 +19,26 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 390
-ht-degree: 72%
+ht-degree: 100%
 
 ---
 
 
 # Encaminhamento de logs: Fastly {#log-forwarding-fastly}
 
-Esta página explica como encaminhar logs de CDN do Fastly para o bloco S3 da Adobe para coleção de dados de tráfego agêntico. Você usará a página de configuração do Adobe Brand Visibility CDN para integrar-se ao Adobe Brand Visibility. Após a conclusão do processo de integração, siga as etapas fornecidas nesta página para configurar o encaminhamento de logs no console da Web do Fastly.
+Esta página explica como encaminhar logs de CDN do Fastly para o bloco S3 da Adobe para coleção de dados de tráfego agêntico. Você utilizará a página de configuração da CDN do Adobe Brand Visibility para realizar a integração com o Adobe Brand Visibility. Após a conclusão do processo de integração, siga as etapas fornecidas nesta página para configurar o encaminhamento de logs no console web do Fastly.
 
-## Etapa 1: integrar no Adobe Brand Visibility {#step-1}
+## Etapa 1: integração no Adobe Brand Visibility {#step-1}
 
 Na página do Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vá para **Gerenciamento de Marcas**.
+1. Vá para **Gerenciamento de marcas**.
 
 1. Clique no rótulo **CDN**.
 
-   ![Gerenciamento de marcas: encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gerenciamento de marcas: encaminhamento de logs da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Clique em **Começar**.
 1. Ao lado de **Ativar insights de tráfego com IA**, clique em **Configurar**.
@@ -63,10 +63,10 @@ Para criar um ponto de acesso S3, no **Painel de controle do Fastly**:
 | **Posicionamento** | Padrão |
 | **Formato do log** | Use a string de formato de log mostrada na seção **String de formato de log** abaixo. |
 | **Formato de carimbo de data e hora** | `%Y-%m-%dT%H:%M:%S.000` |
-| **Nome do bloco** | Copie o **Nome do bucket** da página de configuração do Adobe Brand Visibility. ![Nome do bloco](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
-| **Domínio** | Copie o **Nome do Domínio** da página de configuração do Adobe Brand Visibility. ![Nome do domínio](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
+| **Nome do bloco** | Copie o **Nome do bloco** da página de configuração do Adobe Brand Visibility. ![Nome do bloco](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
+| **Domínio** | Copie o **Nome do domínio** da página de configuração do Adobe Brand Visibility. ![Nome do domínio](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
 | **Método de acesso** | **Credenciais do usuário** |
-| **Credenciais do usuário** | Copie a **Chave de Acesso** e a **Chave Secreta** da página de configuração do Adobe Brand Visibility. ![Chaves de acesso](/help/overview/assets/log-forwarding/common/access-keys.png) |
+| **Credenciais do usuário** | Copie a **Chave de acesso** e a **Chave secreta** da página de configuração do Adobe Brand Visibility. ![Chaves de acesso](/help/overview/assets/log-forwarding/common/access-keys.png) |
 | **Ponto** | `300` |
 
 **String de formato de log:**
@@ -83,7 +83,7 @@ Após concluir as etapas acima, clique em **Opções avançadas** e defina:
 
 | Texto | Descrição |
 | --- | --- |
-| **Caminho** | Copie **Path** da página de configuração do Adobe Brand Visibility. ![Caminho](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
+| **Caminho** | Copie o **Caminho** da página de configuração do Adobe Brand Visibility. ![Caminho](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
 | **Selecionar um formato de linha de log** | Em branco |
 | **Compactação** | Gzip |
 | **Nível de redundância** | Padrão |

@@ -16,18 +16,18 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1253
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
 
 # Tráfego agêntico {#agentic-traffic}
 
-O painel Tráfego agêntico mostra como os agentes de IA (rastreadores e chatbots) interagem com o site. Ao usar essa visualização, é possível monitorar o número total de solicitações e as métricas gerais relacionadas ao desempenho. Também é possível visualizar a distribuição do tráfego em mercados, categorias, páginas e agentes. Os dados usados por esse painel são provenientes dos logs da CDN, portanto, é necessário configurar o **encaminhamento de log da CDN** para exibir as métricas. Também há filtros personalizáveis para ajudar você a refinar os dados exibidos. Navegue até **Tráfego de agente** e selecione o site para o qual deseja exibir os insights de tráfego de agente.
+O painel Tráfego agêntico mostra como os agentes de IA (rastreadores e chatbots) interagem com o site. Ao usar essa visualização, é possível monitorar o número total de solicitações e as métricas gerais relacionadas ao desempenho. Também é possível visualizar a distribuição do tráfego em mercados, categorias, páginas e agentes. Os dados usados por esse painel são provenientes dos logs da CDN, portanto, é necessário configurar o **encaminhamento de log da CDN** para exibir as métricas. Também há filtros personalizáveis para ajudar você a refinar os dados exibidos. Acesse **Tráfego agêntico** e selecione o site para o qual deseja visualizar os insights sobre o Tráfego agêntico.
 
-![Tráfego agêntico: seletor de sites (Experiência centrada na marca)](/help/assets/brand-centric-experience/agentic-traffic-dashboard.png)
+![Tráfego agêntico: seletor de sites (experiência centrada na marca)](/help/assets/brand-centric-experience/agentic-traffic-dashboard.png)
 
 Esta página detalha o seguinte:
 
@@ -42,13 +42,13 @@ Esta página detalha o seguinte:
 
 Sem o **encaminhamento de logs da CDN**, o painel Tráfego agêntico fica em branco. Para exibir interações agênticas, é necessário configurar o **encaminhamento de logs da CDN**.
 
-Você pode adicionar informações de encaminhamento de log CDN navegando até **Brands Management** e clicando no rótulo **CDN**.
+Você pode adicionar informações de encaminhamento de logs de CDN acessando **Gerenciamento de marcas** e clicando no rótulo **CDN**.
 
-![Gerenciamento de marcas: encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+![Gerenciamento de marcas - Encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 Para obter detalhes sobre o encaminhamento de logs ao usar uma CDN gerenciada pelo cliente (BYOCDN), consulte [Visão geral do encaminhamento de logs BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md)
 
-O Adobe Brand Visibility processa um subconjunto de campos dos logs CDN. Embora os nomes de campo brutos de logs variem de acordo com o provedor da CDN, eles são normalizados e apresentados como:
+O Adobe Brand Visibility processa um subconjunto de campos dos logs da CDN. Embora os nomes de campo brutos de logs variem de acordo com o provedor da CDN, eles são normalizados e apresentados como:
 
 * URL (Caminho e parâmetros de consulta)
 * Agente do usuário

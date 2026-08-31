@@ -1,6 +1,6 @@
 ---
 title: Tráfego bloqueado pelo robots.txt
-description: Saiba como o Adobe Brand Visibility detecta quando seu arquivo robots.txt está bloqueando o acesso de agentes de IA ao seu conteúdo e como corrigi-lo.
+description: Aprenda como o Adobe Brand Visibility detecta quando o arquivo robots.txt está bloqueando o acesso de agentes de IA ao seu conteúdo e como corrigir isso.
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:23.113Z'
 TQID: 'https://experienceleague.adobe.com/rk82xEtvYBr47tTNzhC6ZbFw1Bim3Otr-D2ncBWPmwM'
@@ -19,9 +19,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 824
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
@@ -32,7 +32,7 @@ Seu arquivo `robots.txt` controla quais rastreadores podem acessar seu site. Qua
 
 A oportunidade “Tráfego bloqueado por robots.txt” analisa seu arquivo `robots.txt` em relação às suas páginas principais e identifica regras que estão impedindo os agentes de IA de acessar conteúdo que deveriam ser capazes de acessar. Ela exibe as descobertas no nível da linha individual `robots.txt` para que você possa revisar e atualizar diretivas específicas em vez de auditar o arquivo inteiro manualmente.
 
-Ela apresenta rapidamente duas métricas principais:
+Ele apresenta rapidamente duas métricas principais:
 
 - **Total de URLs** — Número de URLs afetados por regras de bloqueio em seu `robots.txt`.
 - **Agentes bloqueados** — Número de agentes de IA impedidos de acessar esses URLs.
@@ -41,7 +41,7 @@ Ela apresenta rapidamente duas métricas principais:
 
 ## Como funciona
 
-A Adobe Brand Visibility busca o arquivo `robots.txt` e verifica as páginas principais em relação a seis agentes de usuário principais do agente de IA:
+O Adobe Brand Visibility busca seu arquivo `robots.txt` e verifica suas páginas mais acessadas em relação a seis dos principais agentes de usuário de IA:
 
 - ClaudeBot
 - GPTBot
@@ -86,7 +86,7 @@ User-agent: GPTBot
 Disallow: /blog/cold-brewing-101
 ```
 
-Assim que o arquivo `robots.txt` for atualizado e republicado, o Adobe Brand Visibility detectará a alteração na próxima execução de auditoria e marcará a sugestão como resolvida.
+Assim que seu arquivo `robots.txt` é atualizado e republicado, o Adobe Brand Visibility detecta a alteração na próxima execução da auditoria e marca a sugestão como resolvida.
 
 ## Experimente na demonstração
 
@@ -106,15 +106,15 @@ O bloqueio total significa que todos os rastreadores — incluindo os rastreador
 
 **Quais agentes de IA o Adobe Brand Visibility verifica?**
 
-O Adobe Brand Visibility verifica ClaudeBot, GPTBot, OAI-SearchBot, OAI-User, PerplexityBot e Perplexity-User.
+O Adobe Brand Visibility realiza verificações em relação ao ClaudeBot, GPTBot, OAI-SearchBot, OAI-User, PerplexityBot e Perplexity-User.
 
 **E se eu quiser bloquear intencionalmente certos agentes de IA?**
 
 Você pode revisar cada diretiva sinalizada e optar por manter o bloqueio intencionalmente. As sugestões rejeitadas são preservadas entre as execuções de auditoria e não serão reapresentadas a menos que o arquivo `robots.txt` seja alterado e a regra reapareça.
 
-**Como o Adobe Brand Visibility rastreia as alterações no meu arquivo robots.txt ao longo do tempo?**
+**Como o Adobe Brand Visibility monitora as alterações do meu arquivo robots.txt ao longo do tempo?**
 
-O Adobe Brand Visibility usa hash para rastrear o conteúdo do `robots.txt` em execuções. Se uma regra de bloqueio previamente resolvida reaparecer — por exemplo, após uma atualização `robots.txt` — ela será reapresentada como uma nova sugestão.
+O Adobe Brand Visibility utiliza hash para monitorar o conteúdo de `robots.txt` ao longo das execuções. Se uma regra de bloqueio previamente resolvida reaparecer — por exemplo, após uma atualização `robots.txt` — ela será reapresentada como uma nova sugestão.
 
 **Como são determinadas as páginas principais?**
 

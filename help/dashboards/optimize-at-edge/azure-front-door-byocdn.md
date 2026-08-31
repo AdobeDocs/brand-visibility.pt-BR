@@ -1,6 +1,6 @@
 ---
-title: Otimizar no Edge - Azure Front Door (BYOCDN)
-description: Saiba como configurar o Azure Front Door BYOCDN para otimizar no Edge no Adobe Brand Visibility.
+title: Otimizar na borda – Azure Front Door (BYOCDN)
+description: Saiba como configurar o Azure Front Door BYOCDN para a Otimização na borda no Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:54.797Z'
 TQID: 'https://experienceleague.adobe.com/fe-kultqzWQdRdcUjzfNs21UpL6m5zcoAmaQyMMv5kk'
@@ -19,35 +19,35 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 770
-ht-degree: 23%
+ht-degree: 100%
 
 ---
 
 
-# Porta frontal do Azure (BYOCDN)
+# Azure Front Door (BYOCDN)
 
 Essa configuração roteia o tráfego agêntico (solicitações de bots de IA e agentes de usuário LLM) para o serviço de back-end do Edge Optimize (`live.edgeoptimize.net`). Visitantes humanos e bots de SEO continuam sendo atendidos a partir da sua origem normalmente. Para testar a configuração, após sua conclusão, procure o cabeçalho `x-edgeoptimize-request-id` na resposta.
 
-O Azure Front Door não executa código personalizado na borda. O roteamento está configurado usando um **Conjunto de Regras** juntamente com um **grupo de origem** dedicado para Otimização do Edge. O failover é realizado pelas investigações de integridade do grupo de origem com base em prioridades do Azure Front Door.
+O Azure Front Door não executa código personalizado na borda. O roteamento está configurado usando um **Conjunto de regras** juntamente com um **grupo de origem** dedicado para Otimização na borda. O failover é realizado pelas investigações de integridade do grupo de origem com base em prioridades do Azure Front Door.
 
 **Pré-requisitos**
 
 Antes de configurar as regras de roteamento do Azure Front Door, verifique se você tem:
 
 * Acesso ao perfil do Azure Front Door.
-* Uma chave de API de otimização do Edge recuperada da interface do usuário do Adobe Brand Visibility. Para obter as etapas, consulte [Recuperar suas chaves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Uma chave de API da otimização na borda foi recuperada da interface do Adobe Brand Visibility. Para obter as etapas, consulte [Recuperar suas chaves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Opcional) Para testar o roteamento de preparo, consulte [Chave de API de preparo](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
-## Etapa 1: criar um grupo de origem para o Edge Otimize
+## Etapa 1: criar um grupo de origem para Otimização na borda
 
-Seu perfil do Azure Front Door já tem um grupo de origem padrão que aponta para sua origem. Criar um grupo de origem **novo** para Otimização de Edge:
+Seu perfil do Azure Front Door já tem um grupo de origem padrão que aponta para sua origem. Criar um grupo de origem **novo** para Otimização na borda:
 
-* **Nome** `edge-optimize-origin-group`
+* **Nome:** `edge-optimize-origin-group`
 * **Origens (failover baseado em prioridade):**
-  * **Prioridade 1** — `live.edgeoptimize.net` (Cabeçalho de host de origem: `live.edgeoptimize.net`)
-  * **Prioridade 2** — seu ponto de extremidade de domínio (por exemplo, `www.example.com`). Isso é para failover: se o Edge Otimize não estiver íntegro, as solicitações serão roteadas para seu domínio, que entra novamente no Azure Front Door e é distribuído a partir de sua origem padrão.
+  * **Prioridade 1** — `live.edgeoptimize.net` (Cabeçalho do host de origem: `live.edgeoptimize.net`)
+  * **Prioridade 2** — seu ponto de acesso de domínio (por exemplo, `www.example.com`). Isso é para failover: se a Otimização na borda não estiver íntegra, as solicitações serão roteadas para seu domínio, que entra novamente no Azure Front Door e é distribuído a partir de sua origem padrão.
 * **Sondagens de integridade:** **Habilitadas**
   * Caminho: `/health/<your-domain>` (por exemplo, `/health/www.example.com`)
   * Protocolo: HTTPS
@@ -55,7 +55,7 @@ Seu perfil do Azure Front Door já tem um grupo de origem padrão que aponta par
 * **Afinidade da sessão:** **Desabilitada**
 * **Validação do nome da entidade do certificado:** **Habilitada**
 
-![Edge Otimizar grupo de origem com duas origens baseadas em prioridade e investigações de integridade](/help/assets/optimize-at-edge/azure-front-door-origin-group.png)
+![Otimização na borda do grupo de origem com duas origens baseadas em prioridade e investigações de integridade](/help/assets/optimize-at-edge/azure-front-door-origin-group.png)
 
 >[!NOTE]
 >
@@ -63,19 +63,19 @@ Seu perfil do Azure Front Door já tem um grupo de origem padrão que aponta par
 
 ## Etapa 2: configurar sua rota
 
-Normalmente, uma rota padrão é criada com o perfil Azure Front Door. O Conjunto de regras (Etapa 3) substitui o grupo de origem para tráfego agêntico, portanto, nenhuma rota separada é necessária para o Edge Otimize.
+Normalmente, uma rota padrão é criada com o perfil Azure Front Door. O Conjunto de regras (Etapa 3) substitui o grupo de origem para tráfego agêntico, portanto, nenhuma rota separada é necessária para a Otimização na borda.
 
 ## Etapa 3: criar o conjunto de regras
 
 Vá para **Conjuntos de regras** > **Adicionar um conjunto de regras** e nomeie-o como `EORouting`. Adicione três regras nessa ordem.
 
-![Conjunto de regras de roteamento mostrando as regras de remoção de cabeçalho e de roteamento de bot](/help/assets/optimize-at-edge/azure-front-door-ruleset-routing.png)
+![Conjunto de regras EORouting mostrando as regras de remoção de cabeçalhos e roteamento de bots](/help/assets/optimize-at-edge/azure-front-door-ruleset-routing.png)
 
 ### Regra 1: StripIncomingEOHeaders01
 
-Remove os cabeçalhos de otimização de Edge de entrada para evitar falsificação. Nenhuma condição — aplica-se a todas as solicitações. Parar avaliação: **Desativado**.
+Remove os cabeçalhos de entrada da Otimização na borda para evitar falsificação. Nenhuma condição — aplica-se a todas as solicitações. Parar avaliação: **Desativado**.
 
-**Ações** — Excluir cabeçalho de solicitação para cada um de:
+**Ações** — Excluir o cabeçalho da solicitação para cada um dos seguintes:
 
 * `x-edgeoptimize-url`
 * `x-edgeoptimize-config`
@@ -84,15 +84,15 @@ Remove os cabeçalhos de otimização de Edge de entrada para evitar falsificaç
 
 ### Regra 2: EOGPTBotRootGET03
 
-Rastreia solicitações de bot em caminhos de página do HTML para o Edge Otimize. Parar avaliação: **Em**.
+Rastreia solicitações de bot em caminhos de página do HTML para a Otimização na borda. Parar avaliação: **Ativado**.
 
 **Condições** (todas devem corresponder):
 
 * Método de solicitação: **Igual** `GET`
 * Caminho da solicitação: **RegEx** `(^$|^.*/$|(^|.*/)[^./]+$|^.*\.html$)` (corresponde à raiz do site, caminhos que terminam em `/`, caminhos de página sem extensão e caminhos de `.html`)
-* User-Agent: **Contém qualquer um de** `chatgpt-user`, `gptbot`, `oai-searchbot`, `adobeedgeoptimize-ai`, `perplexitybot`, `perplexity-user`, `claudebot`, `claude-user`, `claude-searchbot`. Definir transformação de Cadeia de Caracteres para **Minúsculas**.
+* User-Agent: **Contém qualquer um dos seguintes** `chatgpt-user`, `gptbot`, `oai-searchbot`, `adobeedgeoptimize-ai`, `perplexitybot`, `perplexity-user`, `claudebot`, `claude-user`, `claude-searchbot`. Definir Transformação de string como **Converter para minúsculas**.
 * `x-edgeoptimize-monitor`: **Não contém** `1`
-* `x-edgeoptimize-request`: **Não contém qualquer um de** `failover`, `1`
+* `x-edgeoptimize-request`: **Não contém nenhum dos seguintes** `failover`, `1`
 
 **Ações**:
 
@@ -100,31 +100,31 @@ Rastreia solicitações de bot em caminhos de página do HTML para o Edge Otimiz
 * Substituição do cabeçalho da solicitação `x-edgeoptimize-config` = `LLMCLIENT=TRUE;`
 * Substituição do cabeçalho da solicitação `x-edgeoptimize-api-key` = `YOUR_API_KEY`
 * Substituição do cabeçalho da solicitação `x-edgeoptimize-monitor` = `1`
-* Substituição de configuração de rota: Grupo de origem → `edge-optimize-origin-group`, Protocolo de encaminhamento → Corresponder solicitação recebida, Armazenamento em cache → **Desabilitado**
+* Substituição da configuração de roteamento: Grupo de origens → `edge-optimize-origin-group`, Protocolo de encaminhamento → Corresponder à solicitação recebida, Armazenamento em cache → **Desabilitado**
 
 ### Regra 3: HealthProbeRewrite03
 
-Substitui as solicitações de investigação de integridade do Azure Front Door para que elas atinjam sua origem como `/` em vez de `/health/<domain>`. Isso permite que o Edge do monitor Azure Front Door otimize a disponibilidade sem exigir um terminal de integridade dedicado na sua origem. Parar avaliação: **Em**.
+Substitui as solicitações de investigação de integridade do Azure Front Door para que elas atinjam sua origem como `/` em vez de `/health/<domain>`. Isso permite que o Azure Front Door monitore a disponibilidade da Otimização na borda sem exigir um ponto de acesso de integridade dedicado na origem. Parar avaliação: **Ativado**.
 
 ![Regra de reescrita de investigação de integridade](/help/assets/optimize-at-edge/azure-front-door-ruleset-healthprobe.png)
 
 **Condições** (todas devem corresponder):
 
-* Caminho da URL de solicitação: **Começa com** `/health/`
+* Caminho do URL de solicitação: **Começa com** `/health/`
 * `x-fd-healthprobe`: **Contém** `1`
 
 **Ações**:
 
 * Regravação de URL — Padrão Source: `/health/`, Destino: `/`
 * Substituição do cabeçalho de resposta `custom-origin-health` = `routed` (diagnóstico — pode ser removido após a verificação)
-* Cabeçalho de solicitação anexado `user-agent` = ` AdobeEdgeOptimize/1.0` (adicione um espaço à esquerda — o Azure Front Door anexa o o valor como está)
+* Acrescentar cabeçalho da solicitação `user-agent` = ` AdobeEdgeOptimize/1.0` (adicione um espaço no início — o Azure Front Door acrescenta o valor exatamente como fornecido)
 * Substituição de configuração de rota: Grupo de origem → `default-origin-group`, Protocolo de encaminhamento → Corresponder solicitação recebida, Armazenamento em cache → **Desabilitado**
 
 ## Etapa 4: associar o conjunto de regras à rota
 
-Abra a rota, role até a seção **Regras** na parte inferior e selecione o conjunto de regras `EORouting` na lista suspensa. Se você tiver conjuntos de regras existentes, use **Mover para o início** para posicionar `EORouting` em **#1**. As regras de Otimizar no Edge só interceptam tráfego agêntrico e as solicitações de loop-back de Otimizar do Edge — todo o tráfego restante passa sem ser afetado pelas outras regras. Salvar e aguardar propagação (aproximadamente 20 minutos).
+Abra a rota, role até a seção **Regras** na parte inferior e selecione o conjunto de regras `EORouting` na lista suspensa. Se você tiver conjuntos de regras existentes, use **Mover para o início** para posicionar `EORouting` em **#1**. As regras de Otimizar na borda interceptam apenas o tráfego agêntico e as solicitações de loopback da Otimização na borda. Todo o restante do tráfego passa sem alterações para as outras regras. Salvar e aguardar propagação (aproximadamente 20 minutos).
 
-## Permitir otimização no Edge por meio de regras de firewall (opcional)
+## Permitir Otimização na borda por meio de regras de firewall (opcional)
 
 {{waf-allowlist-setup}}
 

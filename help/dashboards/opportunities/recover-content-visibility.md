@@ -1,6 +1,6 @@
 ---
 title: Recuperar visibilidade do conteúdo
-description: Saiba como o Adobe Brand Visibility identifica páginas em que o conteúdo crítico está oculto dos agentes de IA e como recuperar essa visibilidade usando otimização baseada em borda.
+description: Saiba como o Adobe Brand Visibility identifica páginas em que o conteúdo crítico está oculto dos agentes de IA e como recuperar essa visibilidade usando a otimização baseada em borda.
 feature: Opportunities
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
@@ -18,9 +18,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 933
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
@@ -99,11 +99,11 @@ Não. Otimizar na borda direciona apenas agentes de usuário de IA. Os visitante
 
 **Preciso alterar minha CMS ou envolver desenvolvedores?**
 
-Não. A otimização é aplicada na borda da CDN e não requer alterações de criação, implantações de código ou engajamento de desenvolvedores. Depois de integrado ao Otimize at Edge, você pode implantar e reverter as alterações em minutos diretamente da interface do Adobe Brand Visibility.
+Não. A otimização é aplicada na borda da CDN e não requer alterações de criação, implantações de código ou engajamento de desenvolvedores. Depois da integração à Otimização na borda, você pode implantar e reverter as alterações em minutos diretamente da interface do Adobe Brand Visibility.
 
 **O que acontece se o conteúdo da minha página for alterado após a implantação?**
 
-Para a Visibilidade do conteúdo de recuperação, o Adobe Brand Visibility usa configurações de TTL de cache baixo para que qualquer atualização de conteúdo no site acione uma atualização em minutos. Os agentes de IA sempre receberão a versão mais atualizada do seu conteúdo.
+Na recuperação de visibilidade do conteúdo, o Adobe Brand Visibility usa configurações de cache com TTL baixo para que qualquer atualização de conteúdo no site acione uma atualização em minutos. Os agentes de IA sempre receberão a versão mais atualizada do seu conteúdo.
 
 **Como começar a Otimização na borda?**
 

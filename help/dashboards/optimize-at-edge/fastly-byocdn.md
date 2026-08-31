@@ -1,6 +1,6 @@
 ---
 title: Otimizar na borda – Fastly (BYOCDN)
-description: Saiba como configurar o Fastly BYOCDN para Otimizar no Edge no Adobe Brand Visibility.
+description: Saiba como configurar o Fastly BYOCDN para a Otimização na borda no Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:43.991Z'
 TQID: 'https://experienceleague.adobe.com/Ueis3UcuGZz19FUJavq44dF3q3Irz2Ri4s7JTCB-H80'
@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 352
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -32,21 +32,21 @@ Essa configuração roteia o tráfego agêntico (solicitações de bots de IA e 
 
 **Pré-requisitos**
 
-Antes de configurar as regras de VCL do Fastly, verifique se você tem:
+Antes de configurar as regras VCL do Fastly, verifique se você tem:
 
 * Acesso ao Fastly para o seu domínio.
-* Uma chave de API de otimização do Edge recuperada da interface do usuário do Adobe Brand Visibility. Para obter as etapas, consulte [Recuperar suas chaves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Uma chave de API da otimização na borda foi recuperada da interface do Adobe Brand Visibility. Para obter as etapas, consulte [Recuperar suas chaves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Opcional) Para testar o roteamento de preparo, consulte [Chave de API de preparo](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Configuração
 
 Adicione os três trechos de VCL a seguir ao serviço Fastly. Esses trechos lidam com solicitações agênticas de roteamento para o Edge Otimize, separação de chaves de cache e failover para a sua origem padrão.
 
-![Configuração de back-end rápida](/help/assets/optimize-at-edge/fastly-backend-config.png)
+![Configuração de back-end do Fastly](/help/assets/optimize-at-edge/fastly-backend-config.png)
 
 ![Adicionar snippets de VCL](/help/assets/optimize-at-edge/add-vcl-snippets.png)
 
-### trecho vcl_recv
+### Snippet vcl_recv
 
 ```
 unset req.http.x-edgeoptimize-url;
@@ -66,7 +66,7 @@ if (!req.http.x-edgeoptimize-request
 }
 ```
 
-### trecho vcl_hash
+### Snippet vcl_hash
 
 ```
 if (req.http.x-edgeoptimize-config) {
@@ -75,7 +75,7 @@ if (req.http.x-edgeoptimize-config) {
 }
 ```
 
-### vcl_deliver snippet
+### Snippet vcl_deliver
 
 ```
 if (req.http.x-edgeoptimize-config && resp.status >= 400) {
@@ -102,7 +102,7 @@ O trecho `vcl_deliver` trata o failover automaticamente. Se o Edge Otimize retor
 | O Edge Otimize retorna `4XX` ou `5XX` | A solicitação é reiniciada e veiculada a partir da origem padrão. |
 | Resposta de failover | Inclui o cabeçalho `x-edgeoptimize-fo: 1`. |
 
-## Permitir otimização no Edge por meio de regras de firewall (opcional)
+## Permitir Otimização na borda por meio de regras de firewall (opcional)
 
 {{waf-allowlist-setup}}
 

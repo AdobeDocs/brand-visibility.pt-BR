@@ -1,6 +1,6 @@
 ---
 title: Análise de sentimentos do YouTube
-description: Saiba como o Adobe Brand Visibility analisa vídeos e comentários do YouTube para exibir recomendações que melhoram a percepção e a visibilidade de sua marca nos resultados de Pesquisas com IA.
+description: Saiba como o Adobe Brand Visibility analisa vídeos e comentários do YouTube para exibir recomendações que melhoram a percepção e a visibilidade de sua marca nos resultados de pesquisa com IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
@@ -16,9 +16,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1257
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -45,7 +45,7 @@ Ela analisa sua marca em seis dimensões:
 
 ## Como funciona
 
-O Adobe Brand Visibility monitora os vídeos do YouTube citados pelos sistemas de IA para prompts no conjunto de prompts do painel do Presença da marca. Quando os vídeos citados são detectados, ele analisa esses vídeos e seus comentários quanto a menções de marca, sentimentos, participações de voz e citações de IA. Ele compara o desempenho de sua marca com os concorrentes do mercado e marcas associadas, identifica tópicos recorrentes que impulsionam o sentimento e gera recomendações para resolver lacunas de percepção.
+O Adobe Brand Visibility monitora vídeos do YouTube citados por sistemas de IA para prompts incluídos no conjunto de prompts do painel Presença da marca. Quando os vídeos citados são detectados, ele analisa esses vídeos e seus comentários quanto a menções de marca, sentimentos, participações de voz e citações de IA. Ele compara o desempenho de sua marca com os concorrentes do mercado e marcas associadas, identifica tópicos recorrentes que impulsionam o sentimento e gera recomendações para resolver lacunas de percepção.
 
 Se nenhum vídeo do YouTube for citado nos prompts do seu conjunto de prompts, esta oportunidade não aparecerá em seu painel.
 

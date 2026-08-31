@@ -1,6 +1,6 @@
 ---
 title: 'Encaminhamento de logs: Imperva'
-description: Saiba como encaminhar logs de CDN de Imperva para o bucket do S3 da Adobe para coleção de dados de tráfego direto no Adobe Brand Visibility.
+description: Saiba como encaminhar logs da CDN da Imperva para o bloco S3 da Adobe para fins de coleta de dados de tráfego agêntico no Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:57:30.264Z'
 TQID: 'https://experienceleague.adobe.com/l-DYz7pXzFDqZn1rnZWUOG9PpRqosq00LmGrlsOMqNk'
@@ -21,26 +21,26 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 360
-ht-degree: 72%
+ht-degree: 100%
 
 ---
 
 
 # Encaminhamento de logs: Imperva {#log-forwarding-imperva}
 
-Este guia explica como encaminhar logs da CDN da Imperva para o bloco S3 do Adobe para coleção de dados de tráfego agêntico. Você usará a página de configuração do Adobe Brand Visibility CDN para integrar-se ao Adobe Brand Visibility. Depois que o processo de integração estiver concluído, siga as etapas fornecidas nesta página para configurar o encaminhamento de logs a partir do console da web da Imperva.
+Este guia explica como encaminhar logs da CDN da Imperva para o bloco S3 do Adobe para coleção de dados de tráfego agêntico. Você utilizará a página de configuração da CDN do Adobe Brand Visibility para realizar a integração com o Adobe Brand Visibility. Depois que o processo de integração estiver concluído, siga as etapas fornecidas nesta página para configurar o encaminhamento de logs a partir do console web da Imperva.
 
-## Etapa 1: integrar no Adobe Brand Visibility {#step-1}
+## Etapa 1: integração no Adobe Brand Visibility {#step-1}
 
 Na página do Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vá para **Gerenciamento de Marcas**.
+1. Vá para **Gerenciamento de marcas**.
 
 1. Clique no rótulo **CDN**.
 
-   ![Gerenciamento de marcas: encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gerenciamento de marcas: encaminhamento de logs da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Clique em **Começar**.
 1. Ao lado de **Ativar insights de tráfego com IA**, clique em **Configurar**.
@@ -70,7 +70,7 @@ No [console da Imperva](https://my.imperva.com):
    | Texto | Descrição | Nota |
    |---|---|---|
    | **Nome da conexão** | Um nome descritivo para a conexão (por exemplo, registros de produção S3). É possível renomear o padrão. | |
-   | **Caminho** | Localização da pasta onde os arquivos de log são armazenados. Use o formato `<Amazon S3 bucket name>/<log folder>`. Por exemplo: `MyBucket/MyImpervaLogFolder`. | `Amazon S3 bucket name` é o **Nome do bloco** da página de configuração do Adobe Brand Visibility. ![Nome do bucket](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) A pasta de log é **Caminho** da página de configuração do Adobe Brand Visibility. ![Caminho](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
+   | **Caminho** | Localização da pasta onde os arquivos de log são armazenados. Use o formato `<Amazon S3 bucket name>/<log folder>`. Por exemplo: `MyBucket/MyImpervaLogFolder`. | `Amazon S3 bucket name` é o **Nome do bloco** na página de configuração do Adobe Brand Visibility. ![Nome do bloco](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) A pasta de logs é o **Caminho** da página de configuração do Adobe Brand Visibility. ![Caminho](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
 
 5. Clique em **Testar conexão**. A Imperva executa um teste completo no qual um arquivo de teste (sem dados reais) é enviado para a pasta designada e, em seguida, removido quando a transferência é concluída.
 
@@ -79,7 +79,7 @@ No [console da Imperva](https://my.imperva.com):
 
 6. Clique em **Salvar** para armazenar a configuração.
 
-7. Configure as opções de log (tipos de log, nível de log, formato, compactação) e **Níveis de log**. Você pode obter os valores da página de configuração do Adobe Brand Visibility.
+7. Configure as opções de log (tipos de log, nível de log, formato, compactação) e **Níveis de log**. Você pode obter os valores na página de configuração do Adobe Brand Visibility.
 
    | Texto | Nota |
    |---|---|

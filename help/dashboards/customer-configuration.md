@@ -21,9 +21,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 3966
-ht-degree: 50%
+ht-degree: 100%
 
 ---
 
@@ -32,7 +32,7 @@ ht-degree: 50%
 
 >[!WARNING]
 >
->Esta página é retida somente para referência herdada. A configuração foi movida para o painel [Gerenciamento de Marcas](/help/dashboards/brands-management.md).
+>Esta página é retida somente para referência legada. A configuração foi transferida para o painel [Gerenciamento de marcas](/help/dashboards/brands-management.md).
 
 O painel Configuração do cliente é uma ferramenta poderosa que fornece insights sobre a visibilidade da marca em LLMs. Ao configurar corretamente categorias, tópicos e prompts é possível garantir que a marca esteja bem posicionada para aparecer em respostas geradas pelo LLM. Essa configuração garante que a plataforma personalize insights para o contexto empresarial, permitindo visibilidade, tráfego e análise de oportunidades precisos.
 
@@ -40,7 +40,7 @@ O painel Configuração do cliente (mostrado abaixo) aplica-se caso sua organiza
 
 ![Painel Configuração do cliente](/help/dashboards/assets/customer-config.png)
 
-Para configurar como o Adobe Brand Visibility monitora e analisa sua presença da marca em diferentes mercados e cenários competitivos, você tem acesso às seguintes guias:
+Para configurar como o Adobe Brand Visibility monitora e analisa a presença da marca em diferentes mercados e cenários competitivos, você tem acesso às seguintes guias:
 
 * [Prompts](#prompts-brand)
 * [Categorias](#categories)
@@ -48,13 +48,13 @@ Para configurar como o Adobe Brand Visibility monitora e analisa sua presença d
 * [Aliases da marca](#brand-aliases)
 * [Configuração da CDN](#agentic-cdn)
 * [Google Search Console](#google-console)
-* [Sugestões de prompt com base em Tentativas de Citação e Tráfego de referência](#prompt-suggestions)
+* [Sugestões de prompts com base em tentativas de citação e tráfego de referência](#prompt-suggestions)
 
 Se você estiver na [Experiência centrada na marca](/help/overview/quick-start.md#brand-centric-experience), navegue até **Gerenciamento de marcas** para definir e configurar marcas, aliases de marcas e determinar os concorrentes a serem monitorados. O painel **Gerenciamento de marcas** também é usado para configurar integrações, como o Google Search Console, o Adobe Analytics e o encaminhamento de logs de CDN relacionados a URLs associados a marcas. Você pode fazer isso clicando nas guias correspondentes: GSC, CDN e assim por diante.
 
-![Gerenciamento de marcas - navegação pelo aplicativo (experiência centrada na marca)](/help/assets/brand-centric-experience/llmo-app-shell.png)
+![Gerenciamento de marcas — navegação pelo aplicativo (experiência centrada na marca)](/help/assets/brand-centric-experience/llmo-app-shell.png)
 
-![Gerenciamento de marcas - visão geral da configuração (experiência centrada na marca)](/help/assets/brand-centric-experience/brands-management-configuration.png)
+![Gerenciamento de marcas — visão geral da configuração (experiência centrada na marca](/help/assets/brand-centric-experience/brands-management-configuration.png))
 
 >[!IMPORTANT]
 >
@@ -131,7 +131,7 @@ Para excluir um alias de marca, clique no ícone **Excluir** na lista de aliases
 
 ## Configuração da CDN {#cdn-configuration}
 
-Nessa guia, é possível configurar os fluxos de CDN para permitir que o Adobe Brand Visibility analise os dados de CDN. Esses dados serão usados para alimentar painéis (como o tráfego agêntico), fornecendo insights sobre padrões de tráfego, métricas de desempenho e oportunidades de otimização. Para integrar o provedor da CDN, clique em **Integrar CDN**.
+Nessa guia, é possível configurar os fluxos da CDN para permitir que o Adobe Brand Visibility analise os dados da CDN. Esses dados serão usados para alimentar painéis (como o tráfego agêntico), fornecendo insights sobre padrões de tráfego, métricas de desempenho e oportunidades de otimização. Para integrar o provedor da CDN, clique em **Integrar CDN**.
 
 ![CDN de configuração do cliente](/help/overview/assets/cc-cdn.png)
 
@@ -148,7 +148,7 @@ O Adobe Brand Visibility permite integrar sua conta do Google Search Console par
 
 ### Como funciona {#how-it-works}
 
-O principal a ser lembrado sobre a integração entre o Adobe Brand Visibility e o Google Search Console é o seguinte: em vez de adivinhar manualmente o que os clientes podem pedir a um assistente de IA, observamos o que eles **já estão procurando** e transformamos essas consultas reais em prompts naturais e conversacionais. Esse processo de transição de consultas de pesquisa para prompts de IA é exemplificado no diagrama abaixo.
+O ponto principal a ser lembrado sobre a integração entre o Adobe Brand Visibility e o Google Search Console é o seguinte: em vez de tentar adivinhar manualmente o que os clientes poderiam perguntar a um assistente de IA, analisamos o que eles **já estão pesquisando** e transformamos essas consultas reais em perguntas naturais e coloquiais. Esse processo de transição de consultas de pesquisa para prompts de IA é exemplificado no diagrama abaixo.
 
 ![Fluxo do processo](/help/dashboards/assets/diagram-flow.png)
 
@@ -164,7 +164,7 @@ Cada consulta é analisada quanto ao seu significado semântico (o que o usuári
 
 #### Etapa 3: agrupe em categorias e tópicos {#gsc-three}
 
-As consultas relacionadas são agrupadas automaticamente em **categorias** (temas comerciais amplos) e **tópicos** (subtópicos específicos dentro de cada categoria). O sistema prioriza categorias que já estão configuradas na configuração do Adobe Brand Visibility. Além disso, também pode revelar novas categorias que seus dados de pesquisa indicam, mas que ainda não estão sendo monitoradas. O diagrama a seguir é um exemplo de categorias e tópicos de uma marca de móveis:
+As consultas relacionadas são agrupadas automaticamente em **categorias** (temas comerciais amplos) e **tópicos** (subtópicos específicos dentro de cada categoria). O sistema prioriza as categorias que já estão definidas na configuração do Adobe Brand Visibility. Além disso, também pode revelar novas categorias que seus dados de pesquisa indicam, mas que ainda não estão sendo monitoradas. O diagrama a seguir é um exemplo de categorias e tópicos de uma marca de móveis:
 
 ![Marca de móveis](/help/dashboards/assets/diagram-example.png)
 
@@ -189,11 +189,11 @@ Antes da entrega, cada prompt passa por diversas verificações de qualidade aut
 * Qualidade da linguagem: elimina frases robóticas para que os prompts soem naturais.
 * Verificações de consistência: valida datas, remove frases desnecessárias e garante um texto conciso.
 
-Além disso, cada prompt é marcado com sua categoria, tópico, tipo de intenção e classificação com/sem marca, pronto para o Adobe Brand Visibility começar a monitorar.
+Além disso, cada prompt é marcado com sua categoria, tópico, tipo de intenção e classificação de marca/sem marca, pronto para que o Adobe Brand Visibility comece a monitorar.
 
 #### Anatomia do prompt {#prompt-anatomy}
 
-Após a conclusão do processo acima, cada prompt entregue ao Adobe Brand Visibility terá os seguintes atributos:
+Após a conclusão do processo acima, cada prompt enviado ao Adobe Brand Visibility terá os seguintes atributos:
 
 | Texto | Descrição |
 |---------|----------|
@@ -212,15 +212,15 @@ Siga as etapas apresentadas abaixo para integrar e usar as consultas do Google S
 
 Antes de usar esse recurso, é necessário integrar sua conta do Google Search Console ao LLM Optimizer.
 
-1. Abra o **Brands Management** e clique no rótulo **GSC** na marca que deseja conectar.
+1. Abra **Gerenciamento de marcas** e clique no rótulo **GSC** da marca à qual você deseja se conectar.
 
    ![Gerenciamento de marcas com o rótulo GSC em um cartão de marca](/help/dashboards/assets/brands-management-gsc-label.png)
 
    Isso abre a integração do Google Search Console na guia **Google Search Console**.
 
-   ![Guia Google Search Console no Gerenciamento de Marcas](/help/dashboards/assets/google-console.png)
+   ![Guia Google Search Console no Gerenciamento de marcas](/help/dashboards/assets/google-console.png)
 
-1. Clique em **Conectar Conta**.
+1. Clique em **Conectar conta**.
 1. Faça logon com uma conta do Google que tenha acesso à propriedade do Search Console desejada.
    ![Conta do Google](/help/dashboards/assets/google-account.png)
 1. Escolha a propriedade que deseja conectar.
@@ -277,36 +277,36 @@ P: Depois de adicionar prompts do Google Search Console à minha lista de prompt
 
 Os dados de presença da marca de prompts adicionados recentemente são exibidos durante a próxima atualização de dados programada, que normalmente é executada no início de cada semana. Dependendo de quando os prompts são adicionados, você pode ver os resultados em alguns dias.
 
-## Sugestões de prompt com base em Tentativas de Citação e Tráfego de referência {#prompt-suggestions}
+## Sugestões de prompts com base em tentativas de citação e tráfego de referência {#prompt-suggestions}
 
-Em vez de adivinhar quais prompts são importantes, as **Sugestões de Prompt** começam a partir de quais agentes de IA e usuários já estão acessando ou sendo referenciados no seu site.
+Em vez de adivinhar quais prompts são importantes, as **Sugestões de prompt** começam a partir de quais agentes de IA e usuários já estão acessando ou sendo referenciados no seu site.
 
-O Adobe Brand Visibility analisa seus dados de CDN para identificar quais páginas os agentes de IA já estão acessando consistentemente (tentativas de citação) e encaminhando usuários para (tráfego de referência LLM). Depois disso, ele gera automaticamente sugestões de prompt com base em lacunas na cobertura de prompt atual. Em vez de adivinhar quais URLs priorizar e quais prompts criar, o fluxo de trabalho começa com sinais de tráfego reais: páginas que os agentes já estão acessando e, em seguida, definir o tipo de prompts de usuário que essas páginas devem responder.
+O Adobe Brand Visibility analisa os dados da CDN para identificar quais páginas os agentes de IA já estão acessando de forma consistente (tentativas de citação) e quais estão referenciando aos usuários (tráfego de referência do LLM). Depois disso, ele gera automaticamente sugestões de prompts com base nas lacunas na cobertura atual dos seus prompts. Em vez de tentar adivinhar quais URLs priorizar e quais prompts criar, o fluxo de trabalho parte de sinais reais do tráfego: páginas que os agentes já estão acessando e, a partir daí, define o tipo de prompt do usuário que essas páginas devem atender.
 
-Quando uma página já está sendo acessada de forma consistente por agentes de IA, a questão não é como fazer com que os agentes saibam da página, mas quais perguntas o conteúdo da página pode responder. Sem prompts configurados para essas páginas, você não tem visibilidade de como sua marca aparece nas respostas de IA em tópicos mais importantes. Sugestões de solicitação do Tráfego de agente fecham essa lacuna para que você possa começar a rastrear e melhorar a visibilidade da marca das páginas em que os agentes já estão mais ativos.
+Quando uma página já está sendo acessada regularmente por agentes de IA, a questão não é como fazer com que os agentes tomem conhecimento da página, mas quais perguntas o conteúdo da página poderia responder. Sem prompts configurados para essas páginas, não é possível saber como sua marca aparece nas respostas da IA sobre os assuntos mais importantes. As Sugestões de prompts do tráfego agêntico reduzem essa lacuna para que você possa começar a acompanhar e melhorar a visibilidade da marca nas páginas em que os agentes já estão mais ativos.
 
 >[!NOTE]
 >
-> Na [experiência centrada na marca](/help/overview/quick-start.md#brand-centric-experience), as sugestões de aviso são exibidas na seção **Gerenciamento de Avisos**.
+> Na experiência [Centrada na marca](/help/overview/quick-start.md#brand-centric-experience), as sugestões de prompts são exibidas na seção **Gerenciamento de prompts**.
 
 ### Como funciona {#prompt-suggestions-how-it-works}
 
-O fluxo de trabalho de Sugestões de prompt é executado em quatro etapas, transformando os sinais de tráfego CDN em sugestões de prompt prontas para configuração. Cada etapa se baseia na anterior: a partir de páginas em que a atividade do agente de IA já foi comprovada, entender sobre o que essas páginas se referem, verificar o que já foi abordado e gerar prompts específicos, baseados e prontos para publicar.
+O fluxo de trabalho de Sugestões de prompts é executado em quatro etapas, transformando os sinais de tráfego da CDN em sugestões de prompts prontas para configuração. Cada etapa se baseia na anterior: começa pelas páginas em que a atividade dos agentes de IA já foi comprovada, compreende o assunto dessas páginas, verifica o que já está contemplado e gera prompts específicos, fundamentados e prontos para publicação.
 
-![Sugestões de Solicitação do Fluxo de Trabalho de Tráfego Agencial](/help/dashboards/assets/prompt-suggestions-workflow.png)
+![Fluxo de trabalho das Sugestões de prompts do tráfego agêntico](/help/dashboards/assets/prompt-suggestions-workflow.png)
 
-#### Etapa 1 — identificação de páginas de alto sinal do tráfego agêntico {#prompt-suggestions-step-1}
+#### Etapa 1 — Identificar páginas com sinais fortes provenientes do tráfego agêntico {#prompt-suggestions-step-1}
 
-O pipeline começa identificando as páginas em seu site com as quais os sistemas de IA já estão se envolvendo ativamente, usando dois sinais de seus dados de CDN: a frequência com que os sistemas de IA acessam suas páginas como fonte enquanto respondem a perguntas reais do usuário e se essas páginas já estão direcionando usuários reais para seu site a partir de respostas geradas por IA.
+O pipeline começa identificando as páginas do seu site com as quais os sistemas de IA já estão interagindo ativamente, usando dois sinais dos dados da sua CDN: a frequência com que os sistemas de IA acessam suas páginas como origem ao responder a perguntas reais de usuários e se essas páginas já estão direcionando usuários reais para o seu site a partir de respostas geradas por IA.
 
-* **Tentativas de citação** — como os sistemas de IA acessaram uma página como uma possível fonte ao responder às perguntas dos usuários. O pipeline procura páginas que mostram uma atividade consistente de tentativa de citação semana após semana, fornecendo uma imagem mais holística do interesse do que um único momento.
-* **tráfego de referência LLM** — instâncias em que um usuário clicou a partir de uma resposta gerada por IA para chegar à URL. O pipeline se concentra nos dados de referência mais recentes e prioriza páginas com o maior volume de visitas orientadas por IA, garantindo que as sugestões sejam baseadas em padrões de recomendação de IA atuais e comprovados.
+* **Tentativas de citação** — como os sistemas de IA acessaram uma página como origem em potencial ao responder às perguntas dos usuários. O pipeline procura páginas que apresentam atividade consistente de tentativas de citação semana após semana, oferecendo uma visão mais integral do interesse do que uma análise em um único momento.
+* **Tráfego de referência do LLM** — casos em que um usuário clicou em uma resposta gerada por IA para acessar o URL. O pipeline concentra-se nos dados mais recentes de tráfego de referência e prioriza as páginas com o maior volume de visitas originadas por IA, garantindo que as sugestões se baseiem em padrões atuais e comprovados de recomendações feitas por IA.
 
 | Sinal | O que significa |
 |--------|---------------|
-| Somente tentativas de citação | Os agentes estão acessando consistentemente essa página como uma possível fonte |
-| Somente tráfego de referência LLM | Os agentes estão enviando usuários ativamente para esta página |
-| Ambos | Os agentes acessam a página e os usuários clicam nela — o alvo de maior confiança |
+| Somente tentativas de citação | Os agentes estão acessando consistentemente essa página como uma origem em potencial |
+| Somente tráfego de referência de LLM | Os agentes estão direcionando ativamente os usuários para esta página |
+| Ambos | Os agentes acessam a página e os usuários clicam nela — o direcionamento de maior confiança |
 
 Uma página pode ser qualificada por meio de um sinal ou de ambos. As páginas que mostram ambos os sinais representam os destinos de maior confiança para a geração de prompt.
 
@@ -316,43 +316,43 @@ Para cada página qualificada, o pipeline lê o conteúdo da página e:
 
 * **Resume** em uma descrição concisa e baseada em fatos que se torna a base para tudo o que se segue.
 * **Classifica** o tipo de página, seja um Produto, Recurso, Suporte ou Hub.
-* Identifica a **intenção de jornada principal** — o tipo de pergunta que a página está mais bem posicionada para responder, como informativa, instrutiva, comparativa ou transacional.
+* Identifica a **intenção principal da jornada** — o tipo de pergunta que a página está mais bem posicionada para responder, como informativa, instrutiva, comparativa ou transacional.
 
 As duas classificações funcionam juntas. Por exemplo, os prompts gerados de uma página de suporte, como um guia ou tutorial de configuração, têm mais probabilidade de ser relevantes para um perfil de usuário existente do que um novo público-alvo.
 
 #### Etapa 3 — Verificar cobertura de prompt existente {#prompt-suggestions-step-3}
 
-Antes de gerar qualquer item novo, o pipeline verifica se cada página qualificada já está coberta por prompts configurados em sua conta do Adobe Brand Visibility, sendo executada em duas etapas:
+Antes de gerar algo novo, o pipeline verifica se cada página qualificada já está coberta pelas instruções configuradas na sua conta do Adobe Brand Visibility, executando o processo em duas etapas:
 
 1. Uma verificação de similaridade semântica que identifica rapidamente os prompts candidatos da biblioteca de prompts existente que estão potencialmente relacionados à página.
-2. Uma revisão baseada em LLM que pontua o desempenho de cada candidato a prompt se alinha ao conteúdo da página — não apenas se ele está topicamente relacionado, mas se ele cobre sobre o que a página é.
+2. Uma revisão baseada em LLM que pontua o desempenho de cada candidato a prompt se alinha ao conteúdo da página — não apenas se ela está relacionada ao tema, mas se aborda o assunto da página.
 
 Uma página será considerada coberta se pelo menos um prompt existente atender a esse limite. As páginas sem correspondência adequada são identificadas como lacunas e movidas para a etapa 4.
 
-#### Etapa 4 — Gerar, verificação de qualidade e prompts de classificação por URL {#prompt-suggestions-step-4}
+#### Etapa 4 — Gerar, verificação de qualidade e classificar prompts por URL {#prompt-suggestions-step-4}
 
 ![Geração de prompt e verificação de qualidade](/help/dashboards/assets/prompt-suggestions-generation.png)
 
-Para cada página de lacuna, o pipeline gera prompts com som natural baseados no conteúdo da página. Ele começa identificando personas relevantes — alguém que faria perguntas realistas que esta página responde e cria um cenário realista em torno dessa persona antes de gerar prompts de candidato.
+Para cada página com lacunas, o pipeline gera sugestões que soam naturais e se baseiam no tema do conteúdo da página. Começa identificando personas relevantes — alguém que, de fato, faria as perguntas respondidas por esta página e cria um cenário realista em torno dessa persona antes de gerar prompts de candidatos.
 
 Cada prompt passa por uma análise de qualidade automatizada em três dimensões:
 
 * Se é **específico** para esta página, em vez de uma pergunta genérica que poderia ser aplicada a qualquer página na categoria.
-* Se está **aterrado** no conteúdo real da página.
-* Se parece com algo que um **usuário real** digitaria em uma ferramenta de IA, como o ChatGPT.
+* Se está **ancorado** no conteúdo propriamente dito da página.
+* Se isso soa como algo que um **usuário real** digitaria em uma ferramenta de IA como o ChatGPT.
 
 Os prompts que não passarem nessa revisão serão reescritos com feedback específico e revisados novamente. Se eles ainda não passarem, serão descartados.
 
-A etapa final é uma verificação de diversidade, os prompts em URLs muito semelhantes entre si são descartados da lista final. Cada prompt é marcado com seu tópico e categoria pré-configurados e inclui um campo de raciocínio que explica por que o URL de origem foi direcionado com base em sua tentativa de citação e sinais de tráfego de referência. Os prompts também recebem uma classificação de prioridade, para que você saiba em quais sugestões agir primeiro. Prioridade mais alta significa um sinal de IA combinado mais forte do URL de origem. Os prompts estão prontos para serem revisados na guia **Sugestões de Prompt** do painel Configuração do Cliente.
+A etapa final consiste em uma verificação de diversidade; os prompts em URLs muito semelhantes entre si são descartados da lista final. Cada prompt é marcado com o tópico e a categoria pré-configurados e inclui um campo de raciocínio que explica por que o URL de origem foi selecionado com base em sua tentativa de citação e nos sinais de tráfego de referência. Os prompts também recebem uma classificação de prioridade, para que você saiba em quais sugestões agir primeiro. Prioridade mais alta significa um sinal de IA combinado mais forte do URL de origem. Os prompts ficam então prontos para revisão na guia **Sugestões de prompts** no painel de Configuração do cliente.
 
 ### Como usar {#prompt-suggestions-how-to-use}
 
-1. Abra o painel **Configuração do Cliente** e vá para a guia **Sugestões de Prompt**.
-1. Use o filtro **Source** para selecionar **Tentativa de Citação** para exibir sugestões geradas de tráfego de agente.
-1. Revise as colunas **Raciocínio** e **Prioridade** para avaliar cada sugestão.
+1. Abra o painel **Configuração do cliente** e vá para a guia **Sugestões de prompt**.
+1. Use o filtro de **Origem** para selecionar a **Tentativa de citação** e exibir sugestões geradas pelo tráfego agêntico.
+1. Revise as colunas **Fundamentação** e **Prioridade** para avaliar cada sugestão.
 1. Selecione os prompts que deseja adicionar e clique em **Adicionar seleção** para adicioná-los aos prompts configurados.
 
-![Guia Sugestões de Aviso com filtro de origem de Tentativa de Citação](/help/dashboards/assets/prompt-suggestions-citation-attempt.png)
+![Guia Sugestões de prompt com filtro da origem da Tentativa de Citação](/help/dashboards/assets/prompt-suggestions-citation-attempt.png)
 
 ![Adicionar sugestões de prompt selecionadas](/help/dashboards/assets/prompt-suggestions-add-selection.png)
 
@@ -360,38 +360,38 @@ A etapa final é uma verificação de diversidade, os prompts em URLs muito seme
 
 P: Minha organização precisa de alguma configuração adicional para usar esse recurso?
 
-Esse recurso depende dos dados de log da CDN. Se você já tiver habilitado o [encaminhamento de log da CDN](#cdn-configuration), nenhuma configuração adicional será necessária. Sem logs CDN, os dados de tentativa de citação ou tráfego de referência não estarão disponíveis para análise.
+Esse recurso depende dos dados de log da CDN. Se você já tiver habilitado o [encaminhamento de log da CDN](#cdn-configuration), nenhuma configuração adicional será necessária. Sem logs da CDN, os dados de tentativa de citação ou tráfego de referência não estarão disponíveis para análise.
 
 P: Por que um URL específico não é exibido nas sugestões?
 
-Há algumas razões comuns. A página pode ainda não ter uma atividade consistente de recuperação de IA ou um tráfego de referência significativo — sem um desses sinais, ela não entra no pipeline. Ele pode já estar coberto por um prompt configurado existente, pois o pipeline gera apenas sugestões para lacunas verdadeiras. Ou o tipo de página pode não ser elegível para geração de prompt.
+Existem alguns motivos comuns. A página pode ainda não ter uma atividade consistente de recuperação de IA ou um tráfego de referência significativo. Sem um desses sinais, ela não entra no pipeline. Ele pode já estar coberto por um prompt configurado existente, pois o pipeline gera apenas sugestões para lacunas verdadeiras. Ou o tipo de página pode não ser elegível para geração de prompt.
 
 P: As sugestões podem mudar com o tempo?
 
-Sim. O pipeline é executado periodicamente à medida que novos dados de CDN são disponibilizados. À medida que o comportamento do usuário e do agente evolui (quais páginas estão sendo acessadas, com que frequência e quais estão impulsionando o tráfego de referência), as sugestões refletem essas alterações. As páginas que não eram de sinal alto antes podem se qualificar em execuções futuras e as lacunas existentes que foram abordadas não gerarão mais novas sugestões.
+Sim. O pipeline é executado periodicamente à medida que novos dados de CDN são disponibilizados. À medida que o comportamento do usuário e do agente evolui (quais páginas estão sendo acessadas, com que frequência e quais estão impulsionando o tráfego de referência), as sugestões refletem essas alterações. Páginas que antes não apresentavam um sinal forte podem se qualificar em análises futuras, e as lacunas existentes que já foram sanadas não gerarão mais novas sugestões.
 
 P: Por que eu estou vendo URLs que não esperava nas sugestões?
 
-Os URLs exibidos se baseiam totalmente no comportamento agênico observado — páginas nas quais os sistemas de IA têm acessado ou encaminhado os usuários de forma consistente, independentemente do quão proeminentes eles aparecem na estratégia de conteúdo. Em alguns casos, essas podem ser páginas que você nunca considerou importantes, mas às quais a IA chegou repetidamente. Se um URL aparece nas sugestões, é porque os dados o suportam. Você sempre pode ignorar sugestões que não se encaixam em sua estratégia, mas os dados por trás de cada sugestão são baseados em atividades reais de IA.
+Os URLs exibidos se baseiam totalmente no comportamento agêntico observado: páginas que os sistemas de IA têm acessado ou para as quais têm direcionado usuários de forma consistente, independentemente da importância que elas tenham na sua estratégia de conteúdo. Em alguns casos, essas podem ser páginas que você nunca considerou importantes, mas às quais a IA chegou repetidamente. Se um URL aparece nas sugestões, é porque os dados o respaldam. Você sempre pode ignorar sugestões que não se encaixam em sua estratégia, mas os dados por trás de cada sugestão são baseados em atividades reais de IA.
 
-P: O que significa o campo de raciocínio?
+P: O que significa o campo de fundamentação?
 
-Cada prompt inclui uma explicação do motivo pelo qual seu URL de origem foi listado como uma sugestão. Para páginas qualificadas por meio de tentativas de citação, mostra como a página se classifica entre todas as páginas acessadas com base em tentativas semanais. Para páginas qualificadas por meio do tráfego de referência, ele mostra o mesmo para exibições de página de referência. As páginas com ambos os sinais mostram ambos. Isso ajuda você a entender a prioridade e escolher quais sugestões publicar primeiro.
+Cada prompt inclui uma explicação do motivo pelo qual seu URL de origem foi listado como uma sugestão. Para as páginas qualificadas por meio de tentativas de citação, ele mostra a posição da página entre todas as páginas acessadas, com base nas tentativas semanais. Para páginas qualificadas por meio do tráfego de referência, ele mostra o mesmo para exibições de página de referência. As páginas com ambos os sinais mostram ambos. Isso ajuda você a entender a prioridade e escolher quais sugestões publicar primeiro.
 
-Para uma página com ambos os sinais, o raciocínio pode parecer com: *Gerado para [URL da página] — ocupa o primeiro lugar entre 3% pela mediana das tentativas de citação semanal e 1% pelo tráfego de referência LLM.*
+Para uma página com ambos os sinais, a fundamentação poderia ser a seguinte: *Gerado para [URL da página] — ocupa o primeiro lugar entre 3% pela mediana das tentativas de citação semanal e 1% pelo tráfego de referência do LLM.*
 
 P: Como a prioridade é determinada?
 
-A prioridade se baseia em uma pontuação combinada de dois sinais: como uma página é classificada entre todas as páginas por tentativas de citação e como ela é classificada entre todas as páginas por exibições de página de referência de LLM. Ambos são expressos como percentis e adicionados juntos, de modo que as páginas que pontuam fortemente em ambos os sinais naturalmente sobem para o topo. Uma página que a IA está acessando de forma consistente e enviando usuários ativamente sempre será classificada acima de uma página com apenas um sinal.
+A prioridade é baseada em uma pontuação combinada de dois indicadores: a posição de uma página entre todas as páginas em termos de tentativas de citação e sua posição entre todas as páginas em termos de visualizações de páginas de referência do LLM. Ambos são expressos em percentis e somados; assim, as páginas que obtêm pontuação elevada em ambos os indicadores naturalmente sobem para o topo. Uma página que a IA está acessando de forma consistente e enviando usuários ativamente sempre será classificada acima de uma página com apenas um sinal.
 
 P: Como o pipeline decide quais páginas se qualificam com base em tentativas de citação?
 
-O pipeline procura páginas que mostram uma atividade consistente de recuperação de IA ao longo do tempo. Para se qualificar, uma página deve atender a duas condições: deve mostrar atividade significativa em pelo menos metade das semanas nos dados disponíveis e sua contagem mediana de ocorrências agenciais durante essas semanas ativas deve ficar entre os 25% principais em todas as páginas. Ambas as condições devem ser mantidas — a frequência por si só não é suficiente e o volume de ocorrências por si só também não é suficiente.
+O pipeline procura páginas que mostram uma atividade consistente de recuperação de IA ao longo do tempo. Para se qualificar, uma página deve atender a duas condições: deve mostrar atividade significativa em pelo menos metade das semanas nos dados disponíveis e sua contagem mediana de ocorrências agênticas durante essas semanas ativas deve ficar entre os 25% principais em todas as páginas. Ambas as condições devem ser mantidas: a frequência por si só não é suficiente e o volume de ocorrências por si só também não é suficiente.
 
 P: Como o pipeline decide quais páginas se qualificam com base no tráfego de referência?
 
-Uma página é qualificada se aparecer nos 10% principais de todas as páginas pelo total de visitas de indicação do LLM nos últimos três meses. Isso garante que as sugestões sejam fundamentadas em páginas que já estão gerando click-throughs reais e mensuráveis a partir das respostas da IA, com base no comportamento recente.
+Uma página é qualificada se aparecer nos 10% principais de todas as páginas pelo total de visitas de indicação do LLM nos últimos três meses. Isso garante que as sugestões sejam fundamentadas em páginas que já estão gerando taxas de cliques reais e mensuráveis a partir das respostas da IA, com base no comportamento recente.
 
-P: As sugestões de prompts estão disponíveis em idiomas diferentes do inglês?
+P: As sugestões de prompts estão disponíveis em outros idiomas além do inglês?
 
 Ainda não. No momento, o pipeline gera prompts somente em inglês. O suporte a vários idiomas será adicionado em uma versão futura.

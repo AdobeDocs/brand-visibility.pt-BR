@@ -1,6 +1,6 @@
 ---
 title: Encaminhamento de logs - Akamai
-description: Saiba como encaminhar logs de CDN do Akamai para o bucket do S3 da Adobe para a coleta de dados de tráfego direto no Adobe Brand Visibility.
+description: Saiba como encaminhar logs da CDN do Akamai para o bloco do S3 da Adobe para fins de coleta de dados de tráfego agêntico no Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:40:31.728Z'
 TQID: 'https://experienceleague.adobe.com/I-FHVzjiUvTwncGnfR2aAV2lOgtyltvac8aRN5LEQoE'
@@ -19,26 +19,26 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 624
-ht-degree: 65%
+ht-degree: 100%
 
 ---
 
 
 # Encaminhamento de logs: Akamai {#log-forwarding-akamai}
 
-Esta página explica como encaminhar logs da CDN do Akamai para o bloco do S3 da Adobe para coleção de dados de tráfego agêntico. Você usará a página de configuração do Adobe Brand Visibility CDN para integrar-se ao Adobe Brand Visibility. Após a conclusão do processo de integração, siga as etapas fornecidas nesta página para configurar o encaminhamento de logs no Painel de controle do Akamai.
+Esta página explica como encaminhar logs da CDN do Akamai para o bloco do S3 da Adobe para coleção de dados de tráfego agêntico. Você utilizará a página de configuração da CDN do Adobe Brand Visibility para realizar a integração com o Adobe Brand Visibility. Após a conclusão do processo de integração, siga as etapas fornecidas nesta página para configurar o encaminhamento de logs no Painel de controle do Akamai.
 
-## Etapa 1: integrar no Adobe Brand Visibility {#step-1}
+## Etapa 1: integração no Adobe Brand Visibility {#step-1}
 
 Na página do Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vá para **Gerenciamento de Marcas**.
+1. Vá para **Gerenciamento de marcas**.
 
 1. Clique no rótulo **CDN**.
 
-   ![Gerenciamento de marcas: encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gerenciamento de marcas: encaminhamento de logs da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Clique em **Começar**.
 
@@ -62,9 +62,9 @@ No painel de controle do Akamai [https://control.akamai.com/](https://control.ak
 
 ## Etapa 3: escolha parâmetros de dados {#step-3}
 
-Depois de criar o fluxo, no painel de controle do Akamai, clique em **Avançar** para continuar na guia **Conjuntos de dados**. Siga as etapas da documentação oficial do Akamai para escolher os [parâmetros de dados](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters). Os seguintes campos da configuração do Adobe Brand Visibility serão necessários:
+Após criar o fluxo, no painel de controle da Akamai, clique em **Avançar** para continuar na guia **Conjuntos de dados**. Siga as etapas da documentação oficial do Akamai para escolher os [parâmetros de dados](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters). Os seguintes campos da configuração do Adobe Brand Visibility serão necessários:
 
-![campos de configuração do Adobe Brand Visibility](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
+![Campos de configuração do Adobe Brand Visibility](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
 
 O mapeamento deve ser o seguinte:
 
@@ -75,7 +75,7 @@ país -> País/Região
 * **Dados de troca de mensagens**
 reqHost -> Host de solicitação
 reqPath -> Caminho da solicitação
-queryStr -> Sequência de consulta (opcional)
+queryStr -> String de consulta (opcional)
 reqMethod -> Método de solicitação
 ua -> User-Agent
 statusCode -> Código de status HTTP
@@ -87,7 +87,7 @@ timeToFirstByte -> Tempo até o primeiro byte
 
 >[!NOTE]
 >
->O parâmetro `queryStr` é opcional. É possível omitir se a sequência de consulta incluir informações de PII.
+>O parâmetro `queryStr` é opcional. É possível omitir se a string de consulta incluir informações de identificação pessoal (PII).
 
 Os campos do conjunto de dados da Akamai (incluindo IDs) são os seguintes:
 
@@ -95,7 +95,7 @@ Os campos do conjunto de dados da Akamai (incluindo IDs) são os seguintes:
 2012, # país -> País/Região
 1011, # reqHost -> Host de solicitação
 1013, # reqPath -> Request path
-2009, # queryStr -> Sequência de consulta (opcional)
+2009, # queryStr -> String de consulta (opcional)
 1012, # reqMethod -> Método de solicitação
 1017, # ua -> Agente do usuário
 1008, # statusCode -> Código de status HTTP
@@ -109,19 +109,19 @@ Após criar os fluxos de dados e escolher os parâmetros, você precisa configur
 
 1. Em **Destino**, selecione **S3**.
 2. Em **Nome**, insira uma descrição legível para o destino.
-3. Em **Bucket**, copie o **Nome do Bucket** da página de configuração do Adobe Brand Visibility.
+3. Em **Bloco**, copie o **Nome do bloco** da página de configuração do Adobe Brand Visibility.
 
    ![Nome do bloco](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-4. Em **Caminho da pasta**, copie o **Caminho** da página de configuração do Adobe Brand Visibility.
+4. Em **Caminho da pasta**, copie o **caminho** da página de configuração do Adobe Brand Visibility.
 
    ![Configuração de caminho](/help/overview/assets/log-forwarding/akamai/akamai-path-config.png)
 
-5. Em **Region**, copie a **Region** da página de configuração do Adobe Brand Visibility.
+5. Em **Região**, copie a **Região** da página de configuração do Adobe Brand Visibility.
 
    <!--![Region](/help/overview/assets/log-forwarding/common/region.png)-->
 
-6. Em **ID da chave de acesso** e **Chave de acesso secreta**, copie ambos os valores da página de configuração do Adobe Brand Visibility.
+6. Em **ID da chave de acesso** e **Chave secreta de acesso**, copie ambos os valores da página de configuração do Adobe Brand Visibility.
 
    ![Chaves de acesso](/help/overview/assets/log-forwarding/common/access-keys.png)
 
@@ -135,9 +135,9 @@ Após criar os fluxos de dados e escolher os parâmetros, você precisa configur
    {%Y}-{%m}-{%d}T{%H}:{%M}:{%S}.000
    ```
 
-   b. Altere o **sufixo**. Copie o valor da página de configuração do Adobe Brand Visibility em **Sufixo do arquivo de log**.
+   b. Altere o **sufixo**. Copie o valor da página de configuração do Adobe Brand Visibility na seção **Sufixo do arquivo de log**.
 
-9. Altere a **Frequência de push**. Copie o valor da página de configuração do Adobe Brand Visibility em **Intervalo de Log**.
+9. Altere a **Frequência de envio**. Copie o valor da página de configuração do Adobe Brand Visibility, na seção **Intervalo de log**.
 
    ![Intervalo de log](/help/overview/assets/log-forwarding/akamai/akamai-log-interval.png)
 

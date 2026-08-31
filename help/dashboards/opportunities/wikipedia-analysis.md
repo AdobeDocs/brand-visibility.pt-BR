@@ -1,6 +1,6 @@
 ---
 title: Análise da Wikipédia
-description: Saiba como a Adobe Brand Visibility analisa a presença da sua empresa na Wikipédia e fornece recomendações para melhorar a visibilidade da marca nos resultados de Pesquisas com IA.
+description: Saiba como o Adobe Brand Visibility analisa a presença da sua empresa na Wikipédia e fornece recomendações para melhorar a visibilidade da marca nos resultados de pesquisa com IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:40.599Z'
 TQID: 'https://experienceleague.adobe.com/6hIopMgj9ZrnFAV3XqzS1XIotYtBZc4GTKlcLbl8uiU'
@@ -16,9 +16,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 984
-ht-degree: 88%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +41,7 @@ Ele analisa o artigo em cinco dimensões:
 
 ## Como funciona
 
-A Adobe Brand Visibility raspa a página da Wikipédia de sua empresa e a compara com um conjunto de concorrentes do setor identificados automaticamente com base na categoria comercial. Para cada dimensão, calcula a diferença em relação à média do setor e gera recomendações específicas e priorizadas, com fontes de dados de apoio.
+O Adobe Brand Visibility extrai informações da página da sua empresa na Wikipédia e a compara com um conjunto de concorrentes do setor, identificados automaticamente com base na categoria do seu negócio. Para cada dimensão, calcula a diferença em relação à média do setor e gera recomendações específicas e priorizadas, com fontes de dados de apoio.
 
 Os resultados são exibidos em três guias: **Sugestões e Orientação**, **Comparação de mercado** e **Seu artigo**.
 
@@ -81,7 +81,7 @@ Cada recomendação inclui:
 - **Por que é importante**: o impacto na capacidade de citação do LLM e na classificação de qualidade da Wikipédia.
 - **Resultado esperado**: um resultado específico e mensurável. Por exemplo, “Adicione mais de 65 referências para atingir a média do setor, aumentando sua contagem de referência em 191%”.
 
-## Comparação do mercado
+## Comparação de mercado
 
 A guia **Comparação de mercado** mostra uma tabela de benchmarking competitiva e gráficos visuais comparando sua página da Wikipédia com os de outros fornecedores do setor.
 
@@ -125,11 +125,11 @@ Os concorrentes são identificados automaticamente com base na classificação d
 
 **Como editar minha página na Wikipédia?**
 
-As edições na Wikipédia devem ser feitas diretamente na Wikipédia, seguindo as [diretrizes editoriais](https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:Pol%C3%ADtica_de_edi%C3%A7%C3%A3o). O Adobe Brand Visibility fornece as recomendações específicas e as fontes de dados de que você precisa — as edições são feitas na Wikipédia. Se o seu artigo foi sinalizado para problemas de tom, revise a [política de ponto de vista neutro](https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:Princ%C3%ADpio_da_imparcialidade) da Wikipédia antes de fazer alterações.
+As edições na Wikipédia devem ser feitas diretamente na Wikipédia, seguindo as [diretrizes editoriais](https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:Pol%C3%ADtica_de_edi%C3%A7%C3%A3o). O Adobe Brand Visibility fornece as recomendações específicas e as fontes de dados de que você precisa, enquanto as edições são feitas na Wikipédia. Se o seu artigo foi sinalizado com problemas de tom, revise a [política de ponto de vista neutro](https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:Princ%C3%ADpio_da_imparcialidade) da Wikipédia antes de fazer alterações.
 
 **Posso aplicar recomendações diretamente do Adobe Brand Visibility?**
 
-Não diretamente: edições na Wikipedia devem ser feitas na própria Wikipedia. O Adobe Brand Visibility informa exatamente o que corrigir, por que é importante e onde encontrar as fontes de suporte para fazer backup das alterações.
+Não diretamente: as edições da Wikipédia devem ser feitas na própria Wikipédia. O Adobe Brand Visibility informa exatamente o que corrigir, por que a correção é importante e onde encontrar as fontes de referência para apoiar as alterações.
 
 **Com que frequência a análise é atualizada?**
 

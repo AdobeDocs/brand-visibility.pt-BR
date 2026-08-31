@@ -1,29 +1,29 @@
 ---
-title: Espaço de trabalho da oportunidade
-description: Saiba como usar o Opportunity Workspace para planejar, executar e rastrear iniciativas de otimização de visibilidade de IA e medir resultados com o Mecanismo de medição de impacto.
+title: Espaço de trabalho Oportunidade
+description: Saiba como usar o espaço de trabalho Oportunidade para planejar, executar e monitorar iniciativas de otimização de visibilidade de IA e medir resultados com o Mecanismo de medição de impacto.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '492'
-ht-degree: 2%
+ht-degree: 100%
 
 ---
 
 
-# Espaço de trabalho da oportunidade
+# Espaço de trabalho Oportunidade
 
-O Opportunity Workspace é o local central para planejar, executar e rastrear iniciativas de otimização de visibilidade de IA.
+O espaço de trabalho Oportunidade é o local central para planejar, executar e monitorar iniciativas de otimização de visibilidade de IA.
 
-Uma iniciativa de otimização é representada como uma **Estratégia**, que agrupa oportunidades relacionadas em torno de uma meta de otimização comum. As estratégias fornecem um único espaço de trabalho para organizar o trabalho, atribuir a propriedade, monitorar o progresso e medir os resultados.
+Uma iniciativa de otimização é representada como uma **Estratégia** que agrupa oportunidades relacionadas em torno de uma meta de otimização comum. As estratégias fornecem um único espaço de trabalho para organizar o trabalho, atribuir a propriedade, monitorar o progresso e medir os resultados.
 
-Oportunidade A Workspace oferece suporte a fluxos de trabalho de otimização automatizados e manuais, permitindo que as equipes gerenciem os esforços de otimização em oportunidades locais e externas.
+O Espaço de trabalho da oportunidade oferece suporte a fluxos de trabalho de otimização automatizados e manuais, permitindo que as equipes gerenciem os esforços de otimização em oportunidades internas e externas.
 
-Use o Opportunity Workspace para:
+Use o Espaço de trabalho da oportunidade para:
 
-* Organize oportunidades de otimização relacionadas em estratégias.
+* Organizar oportunidades de otimização relacionadas em estratégias.
 * Priorizar e coordenar o trabalho de otimização.
 * Atribuir propriedade e rastrear o progresso da implementação.
-* Monitore o status das iniciativas de otimização.
-* Meça os resultados da otimização usando o Mecanismo de Medição de Impacto para os tipos de oportunidade compatíveis.
+* Monitorar o status das iniciativas de otimização.
+* Medir os resultados da otimização usando o Mecanismo de medição de impacto para tipos de oportunidade compatíveis.
 
 ## Estratégias
 
@@ -33,53 +33,53 @@ Cada estratégia contém as informações necessárias para planejar, executar e
 
 * Detalhes e objetivos da estratégia
 * Oportunidades associadas
-* URLs do Target
+* URLs de destino
 * Prompts monitorados
 * Plataformas de IA
 * Meta de otimização
 * Status atual
 * Progresso e resultados
 
-As estratégias fornecem uma visão única do progresso da otimização, do planejamento até a conclusão.
+As estratégias fornecem uma visão única do progresso da otimização, desde o planejamento até a conclusão.
 
-## Usar o Opportunity Workspace
+## Usando o Espaço de trabalho da oportunidade
 
-A Oportunidade Workspace suporta três workflows de otimização.
+O Espaço de trabalho da oportunidade oferece suporte a três fluxos de trabalho de otimização.
 
-### Otimização automatizada com o mecanismo de medição de impacto
+### Otimização automatizada com o Mecanismo de medição de impacto
 
-Para os tipos de oportunidade compatíveis, como **Recuperar Visibilidade do conteúdo (RCV)**, o Opportunity Workspace fornece um fluxo de trabalho de otimização totalmente automatizado.
+Para tipos de oportunidade compatíveis, como **Recuperar visibilidade do conteúdo (RCV)**, o espaço de trabalho Oportunidade oferece um fluxo de trabalho de otimização totalmente automatizado.
 
-Quando você implanta uma oportunidade de RCV a partir da página **Oportunidades**, a Adobe Brand Visibility cria automaticamente uma estratégia no Opportunity Workspace. A estratégia inclui o objetivo de otimização, URLs associados, prompts monitorados, meta de otimização e medidas de linha de base.
+Quando você implanta uma oportunidade de RCV a partir da página **Oportunidades**, o Adobe Brand Visibility cria automaticamente uma estratégia no Espaço de trabalho da oportunidade. A estratégia inclui o objetivo de otimização, os URLs associados, os prompts monitorados, a meta de otimização e as medições de linha de base.
 
-À medida que a otimização avança, o Opportunity Workspace atualiza automaticamente a estratégia e rastreia cada estágio do ciclo de vida de otimização:
+À medida que a otimização avança, o espaço de trabalho Oportunidade atualiza automaticamente a estratégia e monitora cada estágio do ciclo de vida de otimização:
 
 * Linha de base coletada
 * Otimização implantada
 * Medição do impacto
 * Experimento concluído
 
-Depois que dados suficientes pós-implantação forem coletados, o Mecanismo de medição de impacto medirá os resultados da otimização e exibirá os principais resultados diretamente na estratégia, incluindo melhorias nas métricas, como Visibilidade do conteúdo e Taxa de citação. Consulte [Mecanismo de Medição de Impacto](/help/dashboards/opportunities/impact-measurement-engine.md) para obter detalhes sobre como essa medição funciona.
+Depois que dados suficientes pós-implantação forem coletados, o Mecanismo de medição de impacto mede os resultados da otimização e exibe os principais resultados diretamente na estratégia, incluindo melhorias nas métricas, como Visibilidade do conteúdo e Taxa de citação. Consulte [Mecanismo de medição de impacto](/help/dashboards/opportunities/impact-measurement-engine.md) para obter detalhes sobre como essa medição funciona.
 
 ### Criar e gerenciar estratégias manualmente
 
-O Opportunity Workspace também pode ser usado para organizar iniciativas de otimização que não são gerenciadas automaticamente pelo Adobe Brand Visibility.
+O Espaço de trabalho da oportunidade também pode ser usado para organizar iniciativas de otimização que não são gerenciadas automaticamente pelo Adobe Brand Visibility.
 
 Crie uma estratégia, defina uma meta de otimização, adicione uma ou mais oportunidades e use o espaço de trabalho para coordenar a implementação em sua equipe.
 
-Esse workflow permite:
+Este fluxo de trabalho permite:
 
 * Agrupar oportunidades relacionadas em uma única iniciativa.
 * Atribuir trabalho aos membros da equipe.
 * Rastrear o progresso da implementação.
 * Monitorar o status geral de uma estratégia.
 
-Embora o progresso da implementação possa ser rastreado no Opportunity Workspace, os resultados da otimização devem ser avaliados manualmente.
+Embora o progresso da implementação possa ser rastreado no Espaço de trabalho da oportunidade, os resultados da otimização devem ser avaliados manualmente.
 
 ### Gerenciar iniciativas de otimização externas
 
-A Workspace da oportunidade também pode ser usada para coordenar esforços de otimização externos, como **Reivindicações de marca** e **Oportunidades de conteúdo ganho**.
+O Espaço de trabalho da oportunidade também pode ser usado para coordenar esforços de otimização externos, como oportunidades de **Alegações da marca** e de **Conteúdo conquistado**.
 
-Crie uma estratégia em torno de uma reclamação ou recomendação específica e use o Opportunity Workspace para organizar o trabalho, atribuir a propriedade e monitorar a conclusão entre as equipes.
+Crie uma estratégia em torno de uma alegação ou recomendação específica e use o Espaço de trabalho da oportunidade para organizar o trabalho, atribuir a propriedade e monitorar a conclusão entre as equipes.
 
-Como essas otimizações ocorrem fora de suas propriedades digitais, a Adobe Brand Visibility não mede automaticamente os resultados da otimização. O Workspace da oportunidade fornece um local centralizado para coordenar a execução e rastrear o progresso manualmente.
+Como essas otimizações ocorrem fora de suas propriedades digitais, o Adobe Brand Visibility não mede automaticamente os resultados da otimização. O Espaço de trabalho da oportunidade fornece um local centralizado para coordenar a execução e acompanhar manualmente o progresso.
