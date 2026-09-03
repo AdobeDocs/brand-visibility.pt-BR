@@ -1,28 +1,18 @@
 ---
 title: Otimizar na borda – CloudFront (BYOCDN)
-description: Saiba como configurar o CloudFront BYOCDN para Otimizar no Edge no Adobe Brand Visibility.
+description: Saiba como configurar o CloudFront BYOCDN para a Otimização na borda no Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 2589
-ht-degree: 86%
+ht-degree: 98%
 
 ---
 
@@ -37,12 +27,12 @@ Antes de definir a configuração do CloudFront, verifique se você tem:
 
 * Uma distribuição existente do CloudFront que atende ao seu site.
 * Permissões do AWS IAM para criar funções Lambda, funções do IAM, distribuições do CloudFront e políticas de cache.
-* Uma chave de API de otimização do Edge recuperada da interface do usuário do Adobe Brand Visibility. Para obter as etapas, consulte [Recuperar suas chaves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Uma chave de API da otimização na borda foi recuperada da interface do Adobe Brand Visibility. Para obter as etapas, consulte [Recuperar suas chaves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Opcional) Para testar o roteamento de preparo, consulte [Chave de API de preparo](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Opções de configuração
 
-Há duas maneiras de configurar o CloudFront para Otimizar no Edge:
+Há duas maneiras de configurar o CloudFront para a Otimização na borda:
 
 * [**Opção 1: configuração guiada no Adobe Brand Visibility (recomendado)**](#option-1-guided-setup-in-adobe-brand-visibility) - Use o Adobe Brand Visibility para implantar a configuração de roteamento.
 * [**Opção 2: configuração manual**](#option-2-manual-setup) - Configure o roteamento no console do AWS.
@@ -51,13 +41,13 @@ Há duas maneiras de configurar o CloudFront para Otimizar no Edge:
 
 >[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
 
-1. Abra a **Configuração da CDN** para a URL que você deseja configurar.
-2. Em **Implantar otimizações em Agentes de IA**, selecione **Habilitar** se necessário.
+1. Abra a **Configuração da CDN** do URL que deseja configurar.
+2. Em **Implantar otimizações em agentes de IA**, selecione **Habilitar** se necessário.
 3. Selecione **Implantar roteamento no CloudFront (Beta)**.
-4. Digite a ID de conta do AWS de 12 dígitos que contém a distribuição do CloudFront.
+4. Insira a ID de conta do AWS de 12 dígitos que contém a distribuição do CloudFront.
 5. Use o link gerado pelo Adobe Brand Visibility para criar a função do conector. Se você não for um administrador do AWS, copie e compartilhe o link com alguém que possa criar a função.
 6. Selecione a distribuição do CloudFront, a origem existente e o comportamento do cache que deseja configurar.
-7. Revise as alterações propostas e siga as etapas orientadas para implantar e verificar a configuração.
+7. Revise as alterações propostas e siga as etapas guiadas para implantar e verificar a configuração.
 
 ![Implantar roteamento do Adobe Brand Visibility no CloudFront](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)
 
@@ -69,7 +59,7 @@ Há duas maneiras de configurar o CloudFront para Otimizar no Edge:
 
 Use as etapas a seguir para configurar o CloudFront manualmente.
 
-### Etapa 1: Criar origem de otimização do Edge
+### Etapa 1: criar origem da Otimização na borda
 
 **Navegação:** Console do AWS > CloudFront > Distribuições > [Sua Distribuição] > guia Origens
 
@@ -95,7 +85,7 @@ Use as etapas a seguir para configurar o CloudFront manualmente.
 
 ![Criação de origem do Cloudfront](/help/assets/optimize-at-edge/cloudfront-origin-creation.png)
 
-### Etapa 2: criar a função de solicitação do visualizador
+### Etapa 2: criar função de solicitação do visualizador
 
 **Navegação:** Console do AWS > CloudFront > Funções
 
@@ -117,7 +107,7 @@ Use as etapas a seguir para configurar o CloudFront manualmente.
 ![Criação da função do Cloudfront](/help/assets/optimize-at-edge/cloudfront-function-creation.png)
 
 
-### Etapa 3: configurar a política de cache
+### Etapa 3: configurar política de cache
 
 **Navegação:** Console do AWS > CloudFront > Distribuições > [Sua Distribuição] > Comportamentos
 
@@ -127,7 +117,7 @@ Verifique a política de cache atualmente anexada ao seu comportamento. Clique e
 * **Cenário B (política personalizada):** você vê a **Política de cache** selecionada com um nome de política que você ou sua equipe criou (não uma política fornecida pelo AWS).
 * **Cenário C (Política gerenciada):** você vê a **Política de cache** selecionada com um nome fornecido pelo AWS como `CachingOptimized`, `CachingDisabled` ou `CachingOptimizedForUncompressedObjects` — estas não podem ser editadas.
 
-#### Cenário A: configurações de cache herdadas
+#### Cenário A: configurações de cache legadas
 
 Se seu comportamento usar configurações de cache legadas:
 
@@ -148,7 +138,7 @@ Se seu comportamento usar configurações de cache legadas:
 
 4. Clique em **Salvar alterações**.
 
-#### Cenário B: não herdado com uma política de cache personalizada
+#### Cenário B: não legado com uma política de cache personalizada
 
 Se o seu comportamento já utiliza uma política de cache personalizada (uma que você criou, não uma política gerenciada pelo AWS):
 
@@ -166,7 +156,7 @@ Se o seu comportamento já utiliza uma política de cache personalizada (uma que
 
 5. Clique em **Salvar alterações**.
 
-#### Cenário C: não herdado com uma política de cache gerenciada (AWS)
+#### Cenário C: não legado com uma política de cache gerenciada (AWS)
 
 Se o seu comportamento utiliza uma política de cache gerenciada pelo AWS (por exemplo, `CachingOptimized`), você não poderá editá-la. Você precisa criar uma nova política de cache personalizada que replique as configurações de política gerenciada existentes e adicione os cabeçalhos de Otimização na borda por cima.
 
@@ -214,7 +204,7 @@ Se o seu comportamento utiliza uma política de cache gerenciada pelo AWS (por e
    3. Escolha `edgeoptimize-cache` na lista suspensa.
    4. Clique em **Salvar alterações**.
 
-### Etapa 4: criar a função Lambda@Edge (solicitação e resposta de origem)
+### Etapa 4: criar função Lambda@Edge (solicitação e resposta de origem)
 
 >[!IMPORTANT]
 >As funções Lambda@Edge **devem ser criadas na região `us-east-1` (N. Virgínia)**. Esse é um requisito do AWS. Mesmo que a função seja criada em `us-east-1`, o AWS a replica automaticamente em todos os locais de borda do CloudFront no mundo inteiro, para que seja executada no local de borda mais próximo do visualizador. Verifique se você está na região `us-east-1` do Console do AWS antes de continuar.
@@ -239,7 +229,7 @@ Se o seu comportamento utiliza uma política de cache gerenciada pelo AWS (por e
 
 7. Observe o **nome da função de execução** mostrado em **Configuração** > **Permissões** (por exemplo, `edgeoptimize-origin-role-xxxxx`). Isso é necessário nas etapas a seguir.
 
-#### Atualizar a diretiva de confiança da função de execução
+#### Atualizar a política de confiança da função de execução
 
 A função criada automaticamente só confia em `lambda.amazonaws.com`. Para Lambda@Edge, você também deve adicionar `edgelambda.amazonaws.com`.
 
@@ -254,7 +244,7 @@ A função criada automaticamente só confia em `lambda.amazonaws.com`. Para Lam
 >[!WARNING]
 >O principal de serviço `edgelambda.amazonaws.com` é **obrigatório** para Lambda@Edge. Sem isso, o CloudFront não poderá invocar sua função em locais de borda.
 
-#### Corrigir a política de permissão de logs do CloudWatch
+#### Corrigir a política de permissões de logs do CloudWatch
 
 A função criada automaticamente vem com uma política `AWSLambdaBasicExecutionRole` configurada para Lambda regular, que possui a região e o nome do grupo de logs incorretos para Lambda@Edge. Você precisa atualizá-la.
 
@@ -271,7 +261,7 @@ A função criada automaticamente vem com uma política `AWSLambdaBasicExecution
 >[!WARNING]
 >A região no ARN deve ser `*` — a Lambda@Edge é executada no local de borda mais próximo do visualizador, portanto, os logs são gravados no CloudWatch na região do local de borda (por exemplo, `ap-south-1`, `eu-west-1`), não necessariamente `us-east-1`. O grupo de logs usa um nome com prefixo de região: `/aws/lambda/us-east-1.FUNCTION_NAME`, onde `us-east-1` é sempre a região de origem da função.
 
-#### Corrigir o link de logs do CloudWatch
+#### Corrigir o link dos logs do CloudWatch
 
 Por padrão, o atalho **Exibir logs do CloudWatch** no console Lambda vincula-se a `/aws/lambda/FUNCTION_NAME` em `us-east-1` — o grupo de log incorreto para Lambda@Edge. Configure um grupo de log personalizado para que o link aponte para o caminho correto.
 
@@ -323,7 +313,7 @@ Por padrão, o atalho **Exibir logs do CloudWatch** no console Lambda vincula-se
 
 4. Clique em **Salvar alterações**.
 
-### Permitir o Otimizar na borda nas regras do firewall (opcional)
+### Permitir Otimização na borda por meio de regras de firewall (opcional)
 
 {{waf-allowlist-setup}}
 
@@ -365,7 +355,7 @@ A resposta **não** deve conter o cabeçalho `x-edgeoptimize-request-id`. O cont
 | `x-edgeoptimize-request-id` | Presente — contém uma ID de solicitação exclusiva | Ausente |
 | `x-edgeoptimize-fo` | Presente somente se houver um failover (valor: `1`) | Ausente |
 
-O status do roteamento de tráfego também pode ser verificado na interface do usuário do Adobe Brand Visibility. Navegue até **Configuração do cliente** e selecione a guia **Configuração de CDN**.
+O status do roteamento de tráfego também pode ser verificado na interface do Adobe Brand Visibility. Acesse **Configuração do cliente** e selecione a guia **Configuração da CDN**.
 
 ![Implantar otimizações em agentes de IA: concluído](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudfront.png)
 
@@ -382,7 +372,7 @@ Depois de executar as solicitações de teste acima, verifique se os logs estão
 3. Para solicitações agênticas, você deve ver entradas como:
    * `Adding origin group for userAgent: chatgpt-user`
    * `Routing to Edge Optimize origin for userAgent: chatgpt-user`
-4. Para solicitações não agênticas, você deve ver:
+4. Para solicitações não agênticas, você deve consultar:
    * `Routing to Default origin for userAgent: ...`
 
 Você também pode verificar a guia **Métricas** em **Console da AWS > CloudFront > Funções > edgeotimize-routing** para exibir as contagens de invocação e as taxas de erro.
@@ -413,16 +403,16 @@ Caso o grupo de logs não esteja presente, verifique se as permissões do IAM fo
 | O cache não está respeitando `cache-control: no-store` | O TTL mínimo pode estar muito alto | Defina o TTL mínimo para `0` na política de cache (Etapa 3). Se o TTL mínimo já for muito curto, esse pode não ser o problema. |
 | O tráfego regular (não agêntico) foi interrompido após a configuração | Configuração incorreta da política de cache | Se você criou uma nova política de cache (Cenário C), replique todas as configurações da política gerenciada original. |
 
-## Desativar e reativar a opção Otimizar no Edge
+## Desativar e reativar a Otimização na borda
 
 A função Lambda@Edge (`edgeoptimize-origin`) está associada aos eventos de solicitação de origem e resposta de origem do comportamento do CloudFront. Como ele é executado em linha em todas as solicitações que passam por esse comportamento — tanto humanas quanto automatizadas — uma interrupção do Lambda@Edge afeta todo o tráfego ativo, não apenas as solicitações agênticas. Se detectar uma interrupção no Lambda@Edge, remova imediatamente as associações de função para restaurar o fluxo de tráfego normal para sua origem padrão.
 
-### Como detectar uma interrupção do Lambda@Edge
+### Como detectar uma interrupção de Lambda@Edge
 
 * **Painel de integridade do serviço AWS**: consulte o[Painel de integridade do serviço AWS](https://health.aws.amazon.com/health/status) para verificar se há incidentes ativos que afetem o **Amazon CloudFront** ou o **AWS Lambda**. Uma interrupção global ou regional relatada aqui é a maneira mais rápida de confirmar o problema na infraestrutura da AWS, e não na sua configuração.
 * **Erros do Lambda@Edge**: navegue até **Console da AWS > CloudFront > Monitoramento > [Sua distribuição]**. Abra a guia **Erros do Lambda@Edge** e verifique se há erros de execução no gráfico **Erros de execução**. Se estiverem altos, o Lambda@Edge pode estar inativo.
 
-### Desanexação da função Lambda@Edge
+### Desanexar a função Lambda@Edge
 
 **Navegação:** Console da AWS > CloudFront > Distribuições > [Sua distribuição] > Comportamentos
 

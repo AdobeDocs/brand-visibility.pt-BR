@@ -1,33 +1,18 @@
 ---
 title: Otimizar na borda
-description: Saiba como fornecer otimizações no Adobe Brand Visibility na borda da CDN sem precisar fazer alterações de criação.
+description: Saiba como entregar otimizações do Adobe Brand Visibility na borda da CDN sem precisar realizar alterações de criação.
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: e9001ce2-5245-4a8e-8601-dd958009072f
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: e9001ce2-5245-4a8e-8601-dd958009072fid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 3288
-ht-degree: 86%
+ht-degree: 96%
 
 ---
 
@@ -38,11 +23,11 @@ Esta página oferece uma visão geral detalhada sobre como fornecer otimizaçõe
 
 ## O que é a otimização na borda?
 
-Otimizar na Edge é um recurso de implantação baseado em borda no Adobe Brand Visibility que fornece alterações amigáveis para IA a agentes de usuário do LLM. No contexto atual, “borda” significa que a otimização é aplicada na camada da CDN. Como ela fornece otimizações na camada da CDN, não são necessárias alterações de criação no Sistema de gerenciamento de conteúdo (CMS), portanto, o CMS de origem permanece inalterado. Essa separação permite melhorar a visibilidade do LLM sem alterar os fluxos de trabalho de publicação existentes. Ele direciona apenas o tráfego agêntico e não afeta usuários humanos nem bots de SEO. Quando o Adobe Brand Visibility detecta oportunidades para otimizar uma página, os usuários podem implantar correções diretamente na borda do CDN.
+A otimização na borda é um recurso de implantação baseada na borda do Adobe Brand Visibility que envia alterações com linguagem de IA a agentes de usuário do LLM. No contexto atual, “borda” significa que a otimização é aplicada na camada da CDN. Como ela fornece otimizações na camada da CDN, não são necessárias alterações de criação no Sistema de gerenciamento de conteúdo (CMS), portanto, o CMS de origem permanece inalterado. Essa separação permite melhorar a visibilidade do LLM sem alterar os fluxos de trabalho de publicação existentes. Ele direciona apenas o tráfego agêntico e não afeta usuários humanos nem bots de SEO. Quando o Adobe Brand Visibility detecta oportunidades para otimizar uma página, os usuários podem implantar correções diretamente na borda da CDN.
 
 Otimizar na borda é uma alternativa mais rápida e simples para as correções tradicionais que exigem esforços complexos de engenharia. Como mencionado, após concluir uma configuração única, não são necessárias alterações na plataforma ou ciclos de desenvolvimento longos para aplicar as alterações. É possível publicar melhorias em minutos sem exigir o envolvimento do desenvolvedor. É uma maneira de otimizar o site para agentes de IA sem adição de código.
 
-A otimização na borda foi projetada para usuários empresariais em equipes de marketing, SEO, conteúdo e estratégia digital. Ele permite que os usuários empresariais concluam a jornada completa no Adobe Brand Visibility: identificando oportunidades, entendendo sugestões e implantando facilmente as correções. Com a Otimização na borda, usuários podem visualizar as alterações, implantá-las rapidamente na borda da CDN e confirmar se as otimizações estão ativas. O desempenho pode ser rastreado no ecossistema do Adobe Brand Visibility.
+A otimização na borda foi projetada para usuários empresariais em equipes de marketing, SEO, conteúdo e estratégia digital. Ela permite que usuários corporativos concluam toda a jornada no Adobe Brand Visibility: identificando oportunidades, entendendo sugestões e implantando facilmente as correções. Com a Otimização na borda, usuários podem visualizar as alterações, implantá-las rapidamente na borda da CDN e confirmar se as otimizações estão ativas. O desempenho pode ser monitorado no ecossistema do Adobe Brand Visibility.
 
 ### Principais benefícios
 
@@ -60,14 +45,14 @@ Algumas oportunidades que podem melhorar a experiência agêntica na web são co
 
 <!--You should reach out to either your Adobe account team or the FDE team to start the onboarding process. Your IT or CDN team is also required to complete the pre-requisites and setup process. Additionally, you can also contact `llmo-at-edge@adobe.com` for further onboarding assistance.-->
 
-Inicie o processo de integração na sua conta da Adobe Brand Visibility:
+Inicie o processo de integração na conta do Adobe Brand Visibility:
 
-1. Vá para **Gerenciamento de Marcas**.
+1. Acesse **Gerenciamento de marcas**.
 
-   ![Gerenciamento de marcas: encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gerenciamento de marcas - encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Clique no rótulo **CDN** e conclua a configuração.
-1. Para clientes do Fastly gerenciados pelo AEM Cloud Service, a configuração do roteamento é de autoatendimento e pode ser concluída diretamente na interface do usuário do Adobe Brand Visibility. Para os clientes que utilizam outros provedores de CDN, sua equipe de TI/CDN precisa concluir a configuração necessária e os pré-requisitos. Você também pode consultar os guias de CDN de exemplo fornecidos abaixo para obter orientações adicionais.
+1. Para os clientes do Fastly gerenciados pelo AEM Cloud Service, a configuração do roteamento é autônoma e pode ser concluída diretamente na interface do Adobe Brand Visibility. Para os clientes que utilizam outros provedores de CDN, sua equipe de TI/CDN precisa concluir a configuração necessária e os pré-requisitos. Você também pode consultar os guias de CDN de exemplo fornecidos abaixo para obter orientações adicionais.
 
 >[!NOTE]
 >Consulte os guias passo a passo abaixo, que abrangem todo o fluxo de integração. Para problemas não resolvidos pelos guias, você pode entrar em contato com `abv-at-edge@adobe.com`.
@@ -78,7 +63,7 @@ Requisitos para a equipe de TI/CDN:
 * Verifique se as páginas não estão bloqueadas no nível de domínio ou da CDN.
 * Adicionar regras de roteamento para o recurso Otimização na borda da CDN.
 * Se a CDN tiver regras de WAF ou do Bot Manager, inclua o agente de usuário `*AdobeEdgeOptimize/1.0*` na lista de permissões. Caso seja necessária verificação adicional, configure o cabeçalho `x-edgeoptimize-fetcher-key`. Cada guia BYOCDN abaixo inclui as etapas.
-* Confirme a Otimização no Edge Routing na interface do Adobe Brand Visibility.
+* Confirme o roteamento do recurso Otimização na borda na interface do Adobe Brand Visibility.
 
 O diagrama a seguir ilustra como as solicitações fluem por meio de uma configuração BYOCDN com a Otimização na borda:
 
@@ -99,11 +84,11 @@ Para orientar o processo de configuração, selecione seu provedor de CDN abaixo
 | Cloudflare (BYOCDN) | Traga sua própria CDN | [Exibir guia de configuração](/help/dashboards/optimize-at-edge/cloudflare-byocdn.md) |
 | CloudFront (BYOCDN) | Traga sua própria CDN | [Exibir guia de configuração](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md) |
 | Azure Front Door (BYOCDN) | Traga sua própria CDN | [Exibir guia de configuração](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md) |
-| Apache HTTP Server | Traga sua própria CDN | [Exibir guia de configuração](/help/dashboards/optimize-at-edge/apache-http-server.md) |
+| Servidor HTTP Apache | Traga sua própria CDN | [Exibir guia de configuração](/help/dashboards/optimize-at-edge/apache-http-server.md) |
 
 >[!NOTE]
 >
->Se o provedor de CDN não estiver listado acima ou se você não encontrar o domínio ou email na interface do usuário do Adobe Brand Visibility, entre em contato com `abv-at-edge@adobe.com` para obter assistência de integração. Quando as configurações de instalação estiverem concluídas, você poderá implantar sugestões para Otimizar nas oportunidades do Edge no Adobe Brand Visibility.
+>Se o provedor de CDN não estiver listado acima ou se você não encontrar o domínio ou email na interface do Adobe Brand Visibility, entre em contato com `abv-at-edge@adobe.com` para obter assistência de integração. Após a conclusão das configurações, você pode enviar sugestões para oportunidades de Otimização na borda no Adobe Brand Visibility.
 
 Cada guia de configuração de CDN acima inclui etapas de verificação detalhadas no final para confirmar que o tráfego agêntico está sendo roteado corretamente e que o tráfego humano não é afetado.
 
@@ -125,7 +110,7 @@ A tabela a seguir apresenta oportunidades que podem melhorar a experiência agê
 
 A extensão de navegador [Verificador de visibilidade do conteúdo de IA](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc) mostra quanto do conteúdo da sua página da web os LLMs conseguem acessar e o que permanece oculto. Projetado como uma ferramenta de diagnóstico independente e gratuita, não exige licença ou configuração do produto.
 
-Com um clique único, você pode avaliar a legibilidade por máquina de qualquer site. Você pode fazer uma comparação lado a lado do que os agentes de IA veem com relação ao que os usuários humanos veem e estimar quanto conteúdo pode ser recuperado usando o Adobe Brand Visibility. Acesse a página [A IA pode ler o seu site?](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) para obter mais informações.
+Com um clique único, você pode avaliar a legibilidade por máquina de qualquer site. Você pode visualizar uma comparação lado a lado do que os agentes de IA veem em comparação com o que os usuários humanos veem e estimar quanto conteúdo é possível recuperar usando o Adobe Brand Visibility. Acesse a página [A IA pode ler o seu site?](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) para obter mais informações.
 
 ## Oportunidades detalhadas
 
@@ -165,7 +150,7 @@ Essa oportunidade encontra páginas com parágrafos longos e complexos que podem
 
 Consulte [Simplificar conteúdos complexos](/help/dashboards/opportunities/simplify-complex-content.md) para obter um passo a passo do painel, as etapas de implantação e as perguntas frequentes.
 
-### Adicionar Índice
+### Adicionar índice
 
 Esta oportunidade detecta páginas que são difíceis de serem navegadas pelos agentes de IA, pois os títulos e a estrutura das seções são pouco claros ou estão ausentes. Para cada página afetada, ela propõe um Índice estruturado com entradas vinculadas por âncoras, alinhadas às seções principais. Ao fazer a implantação com a Otimização na borda, esse Índice é inserido no HTML para que os modelos possam mapear com mais confiabilidade as consultas dos usuários para as partes corretas da página e citá-las.
 
@@ -181,7 +166,7 @@ Consulte [Adicionar resumos de transcrições de multimídia](/help/dashboards/o
 
 Em cada oportunidade, é possível visualizar, editar, implantar, exibir em tempo real e reverter as otimizações na borda.
 
->[!VIDEO](https://video.tv.adobe.com/v/3477989/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3477983/?learn=on&enablevpops)
 
 ### Visualização
 
@@ -215,7 +200,7 @@ A reversão reverte com segurança uma otimização implantada anteriormente. A 
 
 ## Recursos adicionais
 
-Para obter detalhes adicionais sobre o recurso Otimizar no Edge, consulte a seguinte lista de reprodução [Adobe Brand Visibility — Otimizar no Edge](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0).
+Para obter detalhes adicionais sobre o recurso Otimizar na borda, consulte a playlist a seguir: [Adobe Brand Visibility — Otimizar na borda](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0).
 
 ## Perguntas frequentes
 
@@ -223,9 +208,9 @@ P: Os clientes em período de avaliação podem experimentar a Otimização na b
 
 Sim, os clientes em período de avaliação podem acessar uma oportunidade de otimização e implementá-la em até 10 páginas. Por padrão, a oportunidade é Recuperar visibilidade do conteúdo, que permite que os agentes de IA acessem a versão completa do conteúdo da página.
 
-P. Quais plataformas de IA você segmenta com a opção Otimizar na Edge?
+P. Para quais plataformas de IA são direcionadas a Otimização na borda?
 
-Otimizar na Edge oferece oportunidades compatíveis com ChatGPT, Perplexity e Claude, cobrindo a maior e mais impactante parte do tráfego LLM. À medida que o ecossistema de IA evolui, continuaremos avaliando o suporte para plataformas adicionais em que elas agregam valor ao cliente.
+A Otimização na borda oferece oportunidades compatíveis com ChatGPT, Perplexity e Claude, cobrindo a maior e mais impactante parte do tráfego de LLM. À medida que o ecossistema de IA evolui, continuaremos avaliando o suporte para plataformas adicionais em que elas agregam valor ao cliente.
 
 <!--
 Q. What does "Edge" in Optimize at Edge mean?
@@ -243,7 +228,7 @@ Se você clicar em **Implantar otimizações** antes de concluir a instalação 
 
 P: O que acontece quando o conteúdo é atualizado na origem?
 
-Exibimos a versão otimizada da sua página a partir do cache, desde que a página de origem subjacente não tenha sido alterada. No entanto, quando a origem é alterada para **Recuperar visibilidade do conteúdo**, nosso sistema é atualizado automaticamente para que os agentes de IA recebam sempre o conteúdo mais atualizado. Isso ocorre porque usamos configurações de tempo de vida (TTL) de cache curto (na ordem de minutos), de forma que qualquer atualização de conteúdo no site aciona uma nova otimização dentro desse período. Para oportunidades de conteúdo como **Adicionar Resumos Amigáveis a LLM**, o Adobe Brand Visibility monitora as alterações na página de origem. Se for detectada uma alteração, suspendemos a otimização e a sinalizamos para revisão humana, a fim de evitar divergências de conteúdo entre a página visível para o agente e a página visível para o usuário. Para detectar atualizações, o Adobe Brand Visibility depende do cabeçalho de resposta HTTP `Last-Modified` da página de origem. Cada vez que uma otimização é disponibilizada para uma página, esse cabeçalho é verificado para determinar se o conteúdo original foi alterado desde a implantação da sugestão. Se o cabeçalho `Last-Modified` estiver ausente, a otimização será ignorada, pois não há sinal confiável para detectar se a página foi atualizada.
+Exibimos a versão otimizada da sua página a partir do cache, desde que a página de origem subjacente não tenha sido alterada. No entanto, quando a origem é alterada para **Recuperar visibilidade do conteúdo**, nosso sistema é atualizado automaticamente para que os agentes de IA recebam sempre o conteúdo mais atualizado. Isso ocorre porque usamos configurações de tempo de vida (TTL) de cache curto (na ordem de minutos), de forma que qualquer atualização de conteúdo no site aciona uma nova otimização dentro desse período. Para oportunidades de conteúdo, como **Adicionar resumos compatíveis com LLM**, o Adobe Brand Visibility monitora as alterações na página de origem. Se for detectada uma alteração, suspendemos a otimização e a sinalizamos para revisão humana, a fim de evitar divergências de conteúdo entre a página visível para o agente e a página visível para o usuário. Para detectar atualizações, o Adobe Brand Visibility depende do cabeçalho de resposta HTTP `Last-Modified` da página de origem. Cada vez que uma otimização é disponibilizada para uma página, esse cabeçalho é verificado para determinar se o conteúdo original foi alterado desde a implantação da sugestão. Se o cabeçalho `Last-Modified` estiver ausente, a otimização será ignorada, pois não há sinal confiável para detectar se a página foi atualizada.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 P: Preciso limpar meu cache de CDN para permitir otimizações?

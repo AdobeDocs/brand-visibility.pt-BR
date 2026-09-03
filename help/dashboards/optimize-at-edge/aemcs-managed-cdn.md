@@ -1,30 +1,18 @@
 ---
 title: Otimizar na borda – CDN gerenciada pelo AEM Cloud Service (Fastly)
-description: Saiba como configurar o AEM Cloud Service Managed CDN (Fastly) para Otimizar no Edge no Adobe Brand Visibility.
+description: Saiba como configurar a CDN gerenciada do AEM Cloud Service (Fastly) para a Otimização na borda no Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: c1579802-ddd4-4214-8a91-97b2066abe11id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -40,7 +28,7 @@ Para acessar esse recurso:
 - Os clientes pagos devem ter acesso ao Perfil de produto IMS dos **Usuários do Adobe LLM Optimizer**. Entre em contato com o administrador da organização para solicitar acesso.
   ![Adicionar usuário a um perfil de produto](/help/assets/optimize-at-edge/cs-fastly-user-product-profiles.png)
 - Clientes de avaliação devem fazer parte do grupo IMS do **Administrador de LLMO**. Se o grupo não existir, o administrador da organização pode criá-lo e adicionar você.
-  ![Criar grupo IMS do Administrador de LLMO](/help/assets/optimize-at-edge/cs-fastly-create-ims-group.png)
+  ![Criar grupo IMS de admin de LLMO](/help/assets/optimize-at-edge/cs-fastly-create-ims-group.png)
 
 >[!NOTE]
 > Esse recurso não é compatível com o Safari nem com os modos de navegação incógnito/privado.
@@ -49,9 +37,9 @@ Para acessar esse recurso:
 
 Para iniciar o roteamento do tráfego agêntico para a otimização na borda:
 
-1. Vá para **Brands Management** e clique no rótulo **CDN**.
+1. Acesse **Gerenciamento de marcas** e clique no rótulo **CDN**.
 
-   ![Gerenciamento de marcas: encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gerenciamento de marcas - encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 2. Localize a seção **Implantar otimizações em agentes de IA**. Clique no botão **Habilitar**.
 
@@ -83,7 +71,7 @@ Use a lista abaixo para identificar o erro e siga as instruções.
 
 1. **O usuário não tem acesso ao produto Adobe Brand Visibility**
 
-   **Causa:** a conta de usuário não tem o contexto de produto do Adobe Brand Visibility no seu perfil do Adobe IMS. Isso é necessário para clientes pagos configurarem o roteamento de CDN.
+   **Causa:** a conta de usuário não tem o contexto de produto do Adobe Brand Visibility no perfil do Adobe IMS. Isso é necessário para clientes pagos configurarem o roteamento de CDN.
 
    **Recomendação:** verifique se o perfil de produto **Usuários do Adobe LLM Optimizer** foi atribuído a você no Adobe Admin Console pelo administrador da sua organização.
 
@@ -109,13 +97,13 @@ Use a lista abaixo para identificar o erro e siga as instruções.
 
    **Causa:** o site retornou um status HTTP inesperado (não um 2xx ou 301) quando sondado durante a configuração.
 
-   **Recomendação:** verifique se o site está retornando uma resposta bem-sucedida (2xx) para a URL base registrada no Adobe Brand Visibility e tente novamente.
+   **Recomendação:** verifique se o seu site está retornando uma resposta bem-sucedida (2xx) para o URL base registrado no Adobe Brand Visibility e tente novamente.
 
 6. **Falha de autenticação com o serviço IMS upstream**
 
    **Causa:** talvez a sessão tenha expirado ou tenha ocorrido um problema de autenticação com o Adobe IMS durante a solicitação de roteamento.
 
-   **Recomendação:** Faça logout do Adobe Brand Visibility, entre novamente e tente habilitar o roteamento novamente.
+   **Recomendação:** saia do Adobe Brand Visibility e faça logon novamente. Em seguida, tente habilitar o roteamento outra vez.
 
 Se o problema persistir, entre em contato com a equipe de contas da Adobe ou `abv-at-edge@adobe.com`.
 
@@ -159,7 +147,7 @@ Depois que a configuração de roteamento for concluída, você poderá verifica
 
 4. **Verificar status do roteamento no Adobe Brand Visibility**
 
-   Você também pode confirmar o roteamento na interface do Adobe Brand Visibility. Vá para **Brands Management** e clique no rótulo **CDN**. Quando o roteamento está ativo, a seção **Implantar otimizações em agentes de IA** exibe **Concluído**.
+   Você também pode confirmar o roteamento na interface do Adobe Brand Visibility. Acesse **Gerenciamento de marcas** e clique no rótulo **CDN**. Quando o roteamento está ativo, a seção **Implantar otimizações em agentes de IA** exibe **Concluído**.
 
    ![Implantar otimizações em agentes de IA — concluído](/help/assets/optimize-at-edge/cs-fastly-disable-button.png)
 
