@@ -1,6 +1,6 @@
 ---
 title: Recupere suas chaves de API
-description: Como recuperar as chaves de API de otimização para Edge de produção e preparo do Adobe Brand Visibility.
+description: Como recuperar suas chaves de API de produção e preparo da Otimização na borda no Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
@@ -20,20 +20,20 @@ topic_v2:
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 332
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
 
 # Recupere suas chaves de API
 
-Antes de configurar o CDN, recupere as chaves da API Otimizada do Edge na interface do usuário do Adobe Brand Visibility. Você precisa de uma chave de API de **produção** para tráfego real. Opcionalmente, você também pode recuperar uma chave de API de **preparo** para testar o roteamento em um nome de host de preparo primeiro.
+Antes de configurar a CDN, recupere as chaves de API da Otimização na borda na interface do Adobe Brand Visibility. Você precisa de uma chave de API de **produção** para tráfego real. Opcionalmente, você também pode recuperar uma chave de API de **preparo** para testar o roteamento em um nome de host de preparo primeiro.
 
 ## Chave da API de produção
 
-1. Vá para **Brands Management** e clique no rótulo **CDN**.
+1. Acesse **Gerenciamento de marcas** e clique no rótulo **CDN**.
 
-   ![Gerenciamento de marcas: encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gerenciamento de marcas - encaminhamento de log da CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 2. Localize a seção **Implantar otimizações em agentes de IA**. Clique no botão **Habilitar**.
 
@@ -63,7 +63,7 @@ Para validar o roteamento em um ambiente inferior antes de habilitar o roteament
 
 **Etapas**
 
-1. Vá para **Brands Management** e clique no rótulo **CDN**.
+1. Acesse **Gerenciamento de marcas** e clique no rótulo **CDN**.
 2. Em **Implantar otimizações em agentes de IA**, selecione **Adicionar domínio de preparo** (ou **Domínio de preparo** se um domínio de preparo já estiver configurado).
 3. Insira o URL de preparo completo, incluindo `https://`, e selecione **Definir domínio**.
 4. Copie a chave de API de **preparo** da caixa de diálogo de confirmação.

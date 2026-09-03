@@ -1,12 +1,12 @@
 ---
 user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
-user-guide-description: Aumente sua marca com o Adobe Brand Visibility. Acompanhe menções, descubra insights e domine a pesquisa orientada por IA. Comece a otimizar agora mesmo para assumir o controle de sua visualização
+user-guide-description: Impulsione sua marca com o Adobe Brand Visibility. Acompanhe menções, descubra insights e domine a pesquisa orientada por IA. Comece a otimizar agora mesmo para assumir o controle de sua visualização
 color: red
-source-git-commit: dcc8af3b2faa3aa9ea7530ee7a9b2487fbcb7c40
+source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
-source-wordcount: '223'
-ht-degree: 77%
+source-wordcount: '225'
+ht-degree: 100%
 
 ---
 
@@ -14,7 +14,7 @@ ht-degree: 77%
 # Adobe Brand Visibility {#using}
 
 + [Adobe Brand Visibility](/help/home.md)
-+ Adobe Brand Visibility Essentials{#essentials}
++ Fundamentos do Adobe Brand Visibility{#essentials}
   + [Novidades do Adobe Brand Visibility](/help/overview/whats-new.md)
   + [Visão geral do Adobe Brand Visibility](/help/overview/overview.md)
   + [Início rápido](/help/overview/quick-start.md)
@@ -24,24 +24,25 @@ ht-degree: 77%
 + Painéis{#dashboards}
   + [Visão geral dos painéis](/help/dashboards/dashboards-overview.md)
   + [Visibilidade de IA](/help/dashboards/ai-visibility.md)
-  + [Gerenciamento de prompt](/help/dashboards/prompt-management.md)
+  + [Gerenciamento de prompts](/help/dashboards/prompt-management.md)
   + Visibilidade da marca{#brand-visibility}
     + [Visão geral do Brand Visibility](/help/dashboards/brand-visibility-overview.md)
-    + [Presença da marca (ativado por Semrush)](/help/dashboards/brand-presence-semrush.md)
-    + [Presença da marca (versão de avaliação)](/help/dashboards/brand-presence-trial.md)
+    + [Presença da marca (viabilizado por Semrush)](/help/dashboards/brand-presence-semrush.md)
+    + [Presença da marca (avaliação)](/help/dashboards/brand-presence-trial.md)
+    + [Alegações da marca](/help/dashboards/brand-claims.md)
   + [Tráfego agêntico](/help/dashboards/agentic-traffic.md)
   + [Tráfego de referência](/help/dashboards/referral-traffic.md)
   + [Inspetor de URL](/help/dashboards/url-inspector.md)
   + Oportunidades{#opportunities}
     + [Visão geral das Oportunidades](/help/dashboards/opportunities-overview.md)
-    + [Espaço de trabalho da oportunidade](/help/dashboards/opportunities/opportunity-workspace.md)
+    + [Espaço de trabalho Oportunidade](/help/dashboards/opportunities/opportunity-workspace.md)
     + [Erros de tráfego agêntico](/help/dashboards/opportunities/agentic-traffic-errors.md)
     + [Tráfego bloqueado pelo robots.txt](/help/dashboards/opportunities/traffic-blocked-by-robots.md)
     + [Recuperar visibilidade do conteúdo](/help/dashboards/opportunities/recover-content-visibility.md)
     + [Adicionar resumos adequados para LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
     + [Adicionar perguntas frequentes relevantes](/help/dashboards/opportunities/add-relevant-faqs.md)
     + [Adicionar resumos de transcrições de multimídia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
-    + [Adicionar Índice](/help/dashboards/opportunities/add-table-of-contents.md)
+    + [Adicionar índice](/help/dashboards/opportunities/add-table-of-contents.md)
     + [Simplificar conteúdo complexo](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Análise da Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [Análise de sentimentos do YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
@@ -71,7 +72,7 @@ ht-degree: 77%
     + [Cloudflare (BYOCDN)](/help/dashboards/optimize-at-edge/cloudflare-byocdn.md)
     + [CloudFront (BYOCDN)](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md)
     + [Azure Front Door (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
-    + [Apache HTTP Server](/help/dashboards/optimize-at-edge/apache-http-server.md)
+    + [Servidor HTTP Apache](/help/dashboards/optimize-at-edge/apache-http-server.md)
   + [Mecanismo de medição de impacto](/help/dashboards/opportunities/impact-measurement-engine.md)
   + [Controle de acesso](/help/dashboards/access-control.md)
   + [Integração do Adobe Analytics](/help/dashboards/adobe-analytics-integration.md)
