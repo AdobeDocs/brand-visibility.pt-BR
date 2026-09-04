@@ -1,9 +1,14 @@
 ---
 title: Notas de versão
 description: Revise as notas de versão do Adobe Brand Visibility, incluindo novos recursos, melhorias e correções de erros para cada versão.
-source-git-commit: 9ef6b50a0aec5f525f739c384a9d18257e569a4b
+autotag-review: '2026-09-04T18:57:21.759Z'
+TQID: 'https://experienceleague.adobe.com/Is6-9GeRsgT-OURiwEVBQw7dktz0DpBGgs4OIrWbUKc'
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: ce425a62-d677-4226-bccd-fea5dcf04388id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+topic_v2: id: c2be0313-b3ae-45e0-b454-d20bf54b23f2id: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: tm+mt
-source-wordcount: '2044'
+source-wordcount: 2044
 ht-degree: 3%
 
 ---
@@ -52,7 +57,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Melhorias do Modo de Visualização** - [oportunidades](/help/dashboards/opportunities-overview.md) bloqueadas exibem visualizações de experiência em todos os tipos de oportunidade.
 * **Expansão de Exportação do PDF** - A exportação do PDF agora está disponível para as oportunidades [Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md), [YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md) e [Análise Citada](/help/dashboards/opportunities/cited-sentiment-analysis.md).
 * **Lista de Verificação de Estratégia de Solicitação** - Uma configuração guiada de cinco etapas que abrange CDN, Console de Pesquisa do Google, análise da Web, carregamento de prompt manual e sugestões de prompt. Consulte [Início Rápido](/help/overview/quick-start.md).
-* **[Melhorias na &#x200B;](/help/dashboards/customer-configuration.md) Configuração do cliente** - Adição automática ao mercado da marca durante o carregamento do CSV, uma nova etapa de visualização do CSV e seleção da região do AWS para [Encaminhamento de log BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
+* **[Melhorias na ](/help/dashboards/customer-configuration.md) Configuração do cliente** - Adição automática ao mercado da marca durante o carregamento do CSV, uma nova etapa de visualização do CSV e seleção da região do AWS para [Encaminhamento de log BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 
 ## 2026-05-09
 
