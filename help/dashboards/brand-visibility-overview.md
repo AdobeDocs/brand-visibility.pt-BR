@@ -2,9 +2,9 @@
 title: Visão geral do Brand Visibility
 description: Saiba como o Brand Visibility mede a visibilidade da IA de sua organização em relação à estratégia de prompt configurada.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '771'
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -93,4 +93,4 @@ A organização dos prompts também foi atualizada na experiência aprimorada.
 
 >[!NOTE]
 >
->Algumas métricas da experiência aprimorada usam metodologias atualizadas e fontes de dados adicionais. Como resultado, os valores podem diferir dos apresentados durante a experiência de avaliação. Ao comparar o desempenho histórico, use **Menções** e **Citações** para obter a comparação mais próxima das métricas de avaliação, e concentre-se nas tendências gerais em vez de fazer comparações diretas de uma para uma.
+>Algumas métricas da experiência aprimorada usam metodologias atualizadas e fontes de dados adicionais. Como resultado, os valores podem diferir dos apresentados durante a experiência de avaliação. Ao comparar o desempenho histórico, utilize **Menções** e **Citações** para obter uma comparação mais próxima das métricas do estudo e concentre-se nas tendências gerais, em vez de comparações diretas entre métricas específicas.

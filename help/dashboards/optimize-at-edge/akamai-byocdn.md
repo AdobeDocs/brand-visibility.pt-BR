@@ -4,24 +4,15 @@ description: Saiba como configurar o Akamai BYOCDN para a otimização na borda 
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -47,7 +38,7 @@ Há duas maneiras de configurar o Akamai para Otimizar na borda:
 
 ## Opção 1: configuração guiada no Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3497591/?captions=por_br&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
 A configuração guiada requer um cliente da API do Akamai EdgeGrid em sua própria conta do Akamai, com **Property Manager (PAPI) — acesso de LEITURA-GRAVAÇÃO** ao grupo e ao contrato da propriedade de destino, além de permissão para ativar versões da propriedade nos ambientes de teste e produção do Akamai. O Adobe Brand Visibility usa essas credenciais somente para a configuração e não as armazena.
 
@@ -80,7 +71,7 @@ Se você ainda não tiver um cliente de API adequado, crie um no Centro de contr
 
 >[!NOTE]
 >
->A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de contas da Adobe ou envie um email para [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opção 2: configuração manual
 
@@ -167,16 +158,16 @@ Definir cabeçalho `x-forwarded-host` como `{{builtin.AK_HOST}}`
 
 ### &#x200B;9. Failover do site
 
-A configuração de failover do site tem duas partes: o comportamento de failover (configurado dentro da regra principal de roteamento da otimização-na-borda) e uma regra separada de cabeçalho de teste de failover.
+A configuração de failover do site tem duas partes: o comportamento de failover (configurado dentro da regra principal de roteamento da optimize-at-edge) e uma regra separada de cabeçalho de teste de failover.
 
-#### 9a. Comportamento de failover do site (dentro da regra de roteamento principal otimizar na borda)
+#### 9a. Comportamento de failover do site (dentro da regra principal de roteamento da otimização-na-borda)
 
 Dentro da regra de roteamento principal de Otimização na borda, crie uma regra secundária chamada **Comportamento de failover do site**. Defina-a como **Corresponder a todos** e adicione estes critérios:
 
 * O **Código de status da resposta** está no intervalo de `400` a `599`.
 * O **Tempo limite da origem** é `Yes`.
 
-Adicione o comportamento Failover do site e o trecho XML avançado a essa regra secundária.
+Adicione o comportamento de Failover do site e o trecho de XML avançado a essa regra filha.
 
 >[!IMPORTANT]
 >
@@ -198,7 +189,7 @@ Adicione o cabeçalho da solicitação `x-edgeoptimize-request` com o valor `fo`
 
 ![Comportamentos de failover](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. Regra de Cabeçalho de Teste de Failover (regra irmã)
+#### 9b. Regra de cabeçalho para teste de failover (regra irmã)
 
 >[!IMPORTANT]
 >
