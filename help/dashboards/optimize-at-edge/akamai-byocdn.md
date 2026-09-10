@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -80,7 +80,7 @@ Se você ainda não tiver um cliente de API adequado, crie um no Centro de contr
 
 >[!NOTE]
 >
->A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de contas da Adobe ou envie um email para [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opção 2: configuração manual
 
@@ -167,16 +167,16 @@ Definir cabeçalho `x-forwarded-host` como `{{builtin.AK_HOST}}`
 
 ### &#x200B;9. Failover do site
 
-A configuração de failover do site tem duas partes: o comportamento de failover (configurado dentro da regra principal de roteamento da otimização-na-borda) e uma regra separada de cabeçalho de teste de failover.
+A configuração de failover do site tem duas partes: o comportamento de failover (configurado dentro da regra principal de roteamento da optimize-at-edge) e uma regra separada de cabeçalho de teste de failover.
 
-#### 9a. Comportamento de failover do site (dentro da regra de roteamento principal otimizar na borda)
+#### 9a. Comportamento de failover do site (dentro da regra principal de roteamento da otimização-na-borda)
 
 Dentro da regra de roteamento principal de Otimização na borda, crie uma regra secundária chamada **Comportamento de failover do site**. Defina-a como **Corresponder a todos** e adicione estes critérios:
 
 * O **Código de status da resposta** está no intervalo de `400` a `599`.
 * O **Tempo limite da origem** é `Yes`.
 
-Adicione o comportamento Failover do site e o trecho XML avançado a essa regra secundária.
+Adicione o comportamento de Failover do site e o trecho de XML avançado a essa regra filha.
 
 >[!IMPORTANT]
 >
@@ -198,7 +198,7 @@ Adicione o cabeçalho da solicitação `x-edgeoptimize-request` com o valor `fo`
 
 ![Comportamentos de failover](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. Regra de Cabeçalho de Teste de Failover (regra irmã)
+#### 9b. Regra de cabeçalho para teste de failover (regra irmã)
 
 >[!IMPORTANT]
 >

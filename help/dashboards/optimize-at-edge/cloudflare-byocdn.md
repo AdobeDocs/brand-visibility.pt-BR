@@ -21,9 +21,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1738
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -92,7 +92,7 @@ Na configuração manual, você deve vincular manualmente o Worker ao seu domín
 
 >[!NOTE]
 >
->A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de contas da Adobe ou envie um email para [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opção 2: configuração manual
 
@@ -185,7 +185,7 @@ O Cloud Worker implementa a seguinte lógica:
 
 ## Personalizar a configuração
 
-Você pode personalizar o comportamento do trabalhador modificando as constantes de configuração na parte superior do código:
+Você pode personalizar o comportamento do worker modificando as constantes de configuração na parte superior do código:
 
 ### Lista de bots agênticos
 

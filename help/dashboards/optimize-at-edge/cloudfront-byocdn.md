@@ -20,9 +20,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 2589
-ht-degree: 98%
+ht-degree: 100%
 
 ---
 
@@ -44,8 +44,8 @@ Antes de definir a configuração do CloudFront, verifique se você tem:
 
 Há duas maneiras de configurar o CloudFront para a Otimização na borda:
 
-* [**Opção 1: configuração guiada no Adobe Brand Visibility (recomendado)**](#option-1-guided-setup-in-adobe-brand-visibility) - Use o Adobe Brand Visibility para implantar a configuração de roteamento.
-* [**Opção 2: configuração manual**](#option-2-manual-setup) - Configure o roteamento no console do AWS.
+* [**Opção 1: configuração guiada no Adobe Brand Visibility (recomendado)**](#option-1-guided-setup-in-adobe-brand-visibility) — use o Adobe Brand Visibility para implantar a configuração de roteamento.
+* [**Opção 2: configuração manual**](#option-2-manual-setup) — configure o roteamento no console do AWS.
 
 ## Opção 1: configuração guiada no Adobe Brand Visibility
 
@@ -63,7 +63,7 @@ Há duas maneiras de configurar o CloudFront para a Otimização na borda:
 
 >[!NOTE]
 >
->A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de conta da Adobe ou envie um email para [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>A configuração guiada está disponível como um recurso de acesso antecipado para contas elegíveis. Para obter assistência de integração, contate a equipe de contas da Adobe ou envie um email para [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opção 2: configuração manual
 
