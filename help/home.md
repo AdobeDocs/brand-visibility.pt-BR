@@ -285,4 +285,4 @@ CARDS
 
 >[!NOTE]
 >
->Para obter tutoriais em vídeo práticos e curtos sobre Pesquisas com IA e visibilidades da marca em respostas de IA, visite a [Adobe Brand Visibility University](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/overview).
+>Para obter tutoriais em vídeo práticos e curtos sobre Pesquisas com IA e visibilidades da marca em respostas de IA, visite a [Adobe Brand Visibility University](https://experienceleague.adobe.com/pt-br/docs/brand-visibility-learn/tutorials/overview).
