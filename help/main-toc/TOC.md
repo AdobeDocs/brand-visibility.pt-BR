@@ -7,9 +7,7 @@ source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
 source-wordcount: '225'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Brand Visibility {#using}
 
@@ -25,7 +23,7 @@ ht-degree: 100%
   + [Visão geral dos painéis](/help/dashboards/dashboards-overview.md)
   + [Visibilidade de IA](/help/dashboards/ai-visibility.md)
   + [Gerenciamento de prompts](/help/dashboards/prompt-management.md)
-  + Visibilidade da marca{#brand-visibility}
+  + Brand Visibility{#brand-visibility}
     + [Visão geral do Brand Visibility](/help/dashboards/brand-visibility-overview.md)
     + [Presença da marca (viabilizado por Semrush)](/help/dashboards/brand-presence-semrush.md)
     + [Presença da marca (avaliação)](/help/dashboards/brand-presence-trial.md)
