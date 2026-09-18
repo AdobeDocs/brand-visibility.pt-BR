@@ -59,8 +59,8 @@
 <target xml:lang="en-XX"><ph id="1" ctype="x-STRONG_EMPHASIS">**</ph>1. Baixar os arquivos de configuração<ph id="2" ctype="x-STRONG_EMPHASIS">**</ph></target>
 </trans-unit>
 <trans-unit id="tu14" xml:space="preserve">
-<source xml:lang="en-US">Download the three Edge Optimize include files from the <ph id="1" ctype="x-LINK">[</ph>Optimize at Edge code samples repository<ph id="2" ctype="x-LINK">[#$tu15]</ph> and place them in a directory on your Apache server (for example, <ph id="3" ctype="x-CODE">`conf/oae/`</ph>):</source>
-<target xml:lang="en-XX">Baixe os três arquivos de inclusão da Otimização na borda do <ph id="1" ctype="x-LINK">[</ph>repositório de exemplos de código do Otimizar na borda<ph id="2" ctype="x-LINK">[#$tu15]</ph> e coloque-os em um diretório no seu servidor Apache (por exemplo, <ph id="3" ctype="x-CODE">`conf/oae/`</ph>):</target>
+<source xml:lang="en-US">Download the three Edge Optimize include files from the <ph id="1" ctype="x-LINK">&lbrack;</ph>Optimize at Edge code samples repository<ph id="2" ctype="x-LINK">[#$tu15]</ph> and place them in a directory on your Apache server (for example, <ph id="3" ctype="x-CODE">`conf/oae/`</ph>):</source>
+<target xml:lang="en-XX">Baixe os três arquivos de inclusão da Otimização na borda do <ph id="1" ctype="x-LINK">&lbrack;</ph>repositório de exemplos de código do Otimizar na borda<ph id="2" ctype="x-LINK">[#$tu15]</ph> e coloque-os em um diretório no seu servidor Apache (por exemplo, <ph id="3" ctype="x-CODE">`conf/oae/`</ph>):</target>
 </trans-unit>
 <trans-unit id="tu16" restype="x-TABLECELL_TEXT" xml:space="preserve">
 <source xml:lang="en-US">File</source>
@@ -123,8 +123,8 @@
 <target xml:lang="en-XX">Valide a configuração e recarregue o Apache para aplicar as alterações.</target>
 </trans-unit>
 <trans-unit id="tu31" xml:space="preserve">
-<source xml:lang="en-US"><ph id="1" ctype="x-regxph" equiv-text="[!NOTE">[!NOTE]</ph></source>
-<target xml:lang="en-XX"><ph id="1" ctype="x-regxph" equiv-text="[!NOTE">[!NOTE]</ph></target>
+<source xml:lang="en-US"><ph id="1" ctype="x-regxph" equiv-text="&lbrack;!NOTE">[!NOTE]</ph></source>
+<target xml:lang="en-XX"><ph id="1" ctype="x-regxph" equiv-text="&lbrack;!NOTE">[!NOTE]</ph></target>
 </trans-unit>
 <trans-unit id="tu32" xml:space="preserve">
 <source xml:lang="en-US">Bot-optimized and human responses are kept in separate cache entries automatically (the routing file sets <ph id="1" ctype="x-CODE">`Vary: x-edgeoptimize-config`</ph>). If your Apache already uses <ph id="2" ctype="x-CODE">`mod_cache`</ph>, ensure it has <ph id="3" ctype="x-CODE">`CacheQuickHandler Off`</ph> so the cache lookup runs after the Edge Optimize headers are set.</source>

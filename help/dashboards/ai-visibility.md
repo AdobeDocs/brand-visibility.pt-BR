@@ -715,8 +715,8 @@
 <target xml:lang="en-XX"><ph id="1" ctype="x-STRONG_EMPHASIS">**</ph>Rastrear<ph id="2" ctype="x-STRONG_EMPHASIS">**</ph> - adiciona um tópico (todos os seus prompts) ou um único prompt nos prompts que você monitora ativamente no LLM Optimizer, transformando uma lacuna competitiva em parte de sua estratégia contínua de prompts.</target>
 </trans-unit>
 <trans-unit id="tu178" xml:space="preserve">
-<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">[</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
-<target xml:lang="en-XX">Para obter mais informações sobre a metodologia subjacente de visibilidade de IA e as fontes de dados, consulte a <ph id="1" ctype="x-LINK">[</ph>visão geral de produto do Semrush Enterprise AIO<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</target>
+<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">&lbrack;</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
+<target xml:lang="en-XX">Para obter mais informações sobre a metodologia subjacente de visibilidade de IA e as fontes de dados, consulte a <ph id="1" ctype="x-LINK">&lbrack;</ph>visão geral de produto do Semrush Enterprise AIO<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</target>
 </trans-unit>
 </body>
 </file>
