@@ -1,33 +1,37 @@
 ---
-title: Análise de sentimentos do YouTube
+title: Visibilidade e análise de reputação do YouTube citadas
 description: Saiba como o Adobe Brand Visibility analisa vídeos e comentários do YouTube para exibir recomendações que melhoram a percepção e a visibilidade de sua marca nos resultados de pesquisa com IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1257
-ht-degree: 100%
-
+    internal-label: Content strategy
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1251'
+ht-degree: 85%
 ---
 
-
-# Análise de sentimentos do YouTube
+# Visibilidade e análise de reputação do YouTube citadas
 
 O YouTube é uma das plataformas mais influentes que moldam a percepção do consumidor e a reputação da marca. Quando os sistemas de IA respondem às solicitações sobre sua marca, eles citam cada vez mais os vídeos do YouTube como fontes, tornando a forma como sua marca é discutida nesse conteúdo uma entrada direta nas respostas geradas por IA.
 
-A oportunidade “Análise de sentimentos do YouTube” é exibida quando vídeos do YouTube são detectados como citações de prompts no conjunto de prompts do painel Presença da marca. Ela analisa os vídeos citados e seus comentários em busca de sentimentos, participações de voz e tópicos recorrentes. Em seguida, ela apresenta recomendações priorizadas para melhorar como sua marca é percebida e representada em respostas geradas por IA.
+A oportunidade Análise de visibilidade e reputação do YouTube citada é exibida quando os vídeos do YouTube são detectados como citações de prompts no conjunto de prompts do painel do Presença da marca. Ela analisa os vídeos citados e seus comentários em busca de sentimentos, participações de voz e tópicos recorrentes. Em seguida, ela apresenta recomendações priorizadas para melhorar como sua marca é percebida e representada em respostas geradas por IA.
 
 Ela analisa sua marca em seis dimensões:
 
@@ -38,14 +42,11 @@ Ela analisa sua marca em seis dimensões:
 - **Sentimento geral (vídeos)** — Sentimento agregado em relação à marca em conteúdo em vídeo.
 - **Sentimento geral (comentários)** — Sentimento agregado em relação à marca nos comentários.
 
->[!NOTE]
->A Análise de sentimentos do YouTube está atualmente na versão beta. As funcionalidades e a disponibilidade podem mudar à medida que o recurso for desenvolvido.
-
-![Painel de análise de sentimentos do YouTube](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
+![Visibilidade do YouTube citada e painel de Análise de Reputação](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
 
 ## Como funciona
 
-O Adobe Brand Visibility monitora vídeos do YouTube citados por sistemas de IA para prompts incluídos no conjunto de prompts do painel Presença da marca. Quando os vídeos citados são detectados, ele analisa esses vídeos e seus comentários quanto a menções de marca, sentimentos, participações de voz e citações de IA. Ele compara o desempenho de sua marca com os concorrentes do mercado e marcas associadas, identifica tópicos recorrentes que impulsionam o sentimento e gera recomendações para resolver lacunas de percepção.
+O Adobe Brand Visibility monitora vídeos do YouTube citados por sistemas de IA para prompts incluídos no conjunto de prompts do painel Presença da marca. Quando os vídeos citados são detectados, ele analisa esses vídeos e seus comentários quanto a menções de marca, sentimentos, participações de voz e citações de IA. Ele compara o desempenho de sua marca com o desempenho de outras marcas no mercado e marcas associadas, identifica tópicos recorrentes que impulsionam o sentimento e gera recomendações para resolver lacunas de percepção.
 
 Se nenhum vídeo do YouTube for citado nos prompts do seu conjunto de prompts, esta oportunidade não aparecerá em seu painel.
 
@@ -74,7 +75,6 @@ A tabela **Fontes** mostra os vídeos do YouTube que orientam a sugestão, com a
 
 - **Vídeo** — Título e link para o vídeo do YouTube.
 - **Canal** — O canal do YouTube que publicou o vídeo.
-- **Engajamento** — Nível de engajamento (baixo, médio, alto).
 - **Menções de marca** — Contagem de suas menções de marca versus o total de menções no vídeo.
 - **Participação de voz** — A participação da sua marca em menções relativas relacionadas a todas as marcas mencionadas.
 - **Cinco marcas principais** — As marcas mais mencionadas no vídeo.
@@ -87,15 +87,15 @@ A guia **Desempenho** fornece uma análise detalhada de como a sua marca está s
 
 ### Cenário do mercado
 
-Compara o desempenho da sua marca com o de marcas associadas e concorrentes do mercado com base nas menções.
+Cenário de mercado: comparação com outras marcas no mercado com base em menções
 
 ![Cenário do mercado](/help/dashboards/opportunities/assets/youtube-sentiment-market-landscape.png)
 
 Ele mostra:
 
-- **Menções de marca em vídeos** — Sua participação de voz versus marcas associadas e concorrentes do mercado.
+- **Menções de marca em vídeos** — Sua participação de voz versus marcas associadas e outras marcas no mercado.
 - **Menções de marca em comentários** — A mesma comparação no conteúdo de comentários.
-- **Rastreamento de mercado** — Um gráfico filtrável onde você pode selecionar até cinco marcas de concorrentes para comparar a participação de voz entre vídeos e comentários.
+- **Rastreamento de mercado** — Um gráfico filtrável no qual você pode selecionar até cinco outras marcas para comparar o participação de voz entre vídeos e comentários.
 
 ### Análise de sentimentos
 
@@ -109,7 +109,6 @@ Uma tabela detalhada dos vídeos analisados do YouTube com as seguintes colunas:
 
 - **Vídeo** — Título e link para o vídeo do YouTube.
 - **Canal** — O canal do YouTube que publicou o vídeo.
-- **Engajamento** — Nível de engajamento (baixo, médio, alto).
 - **Menções de marca** — Contagem de suas menções de marca versus o total de menções no vídeo.
 - **Participação de voz** — A participação da sua marca em menções relativas relacionadas a todas as marcas mencionadas.
 - **Cinco marcas principais** — As marcas mais mencionadas no vídeo.
@@ -136,9 +135,9 @@ A tabela **Tópicos** aparece na mesma exibição de Desempenho da tabela Vídeo
 
 ## Experimente na demonstração
 
-Veja a oportunidade de Análise de Sentimento do YouTube em ação usando o ambiente de demonstração do Frescopa.
+Veja a oportunidade Análise de visibilidade e reputação do YouTube citado em ação usando o ambiente de demonstração Frescopa.
 
-[Visualizar Análise de sentimentos do YouTube na demonstração do Frescopa](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
+[Ver Visibilidade citada do YouTube e Análise de reputação na demonstração do Frescopa](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
 
 ## Perguntas frequentes
 
@@ -162,9 +161,9 @@ Participação de voz é a porcentagem da sua marca no total de menções de mar
 
 As citações de IA mostram quantas respostas de IA citaram um determinado vídeo. As contagens mais altas de citações de IA indicam que o vídeo está sendo usado ativamente pelos sistemas de IA ao gerar respostas sobre tópicos relacionados, tornando o sentimento nesses vídeos especialmente importante para a representação da IA de sua marca.
 
-**Como os concorrentes do mercado são identificados?**
+**Como outras marcas são identificadas no mercado?**
 
-Os concorrentes são identificados automaticamente com base no setor da sua marca e nas marcas mencionadas com mais frequência em conjunto no conteúdo analisado. Você também pode selecionar manualmente até cinco marcas para comparar no gráfico de Rastreamento do mercado.
+Outras marcas no mercado são identificadas automaticamente com base no setor da sua marca e nas marcas comencionadas com mais frequência no conteúdo analisado. Você também pode selecionar manualmente até cinco marcas para comparar no gráfico de Rastreamento do mercado.
 
 **Com que frequência a análise é atualizada?**
 
