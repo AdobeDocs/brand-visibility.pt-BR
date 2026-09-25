@@ -1,33 +1,37 @@
 ---
-title: Análise de sentimentos de citações
+title: Análise de visibilidade e reputação de fontes citadas na Web
 description: Saiba como o Adobe Brand Visibility analisa os URLs mais citados para apresentar recomendações que melhoram a percepção e a visibilidade da sua marca nos resultados de pesquisa com IA.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+    internal-label: Brand intelligence
 subfeature_v2:
   - id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
+    internal-label: Market intelligence
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1032
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1041'
+ht-degree: 83%
 ---
 
-
-# Análise de sentimentos de citações
+# Análise de visibilidade e reputação de fontes citadas na Web
 
 Quando os sistemas de IA respondem a perguntas sobre sua marca, eles dependem de um conjunto de URLs mais citados: páginas da web de terceiros que são frequentemente referenciadas em respostas geradas por IA. A forma como sua marca é retratada nessas páginas define diretamente como os sistemas de IA a representam para os usuários.
 
-A oportunidade de Análise de sentimentos citados analisa os URLs mais citados detectados para prompts em seu conjunto de prompts do painel Presença da marca. Ela avalia menções de marca, sentimentos, participação de voz e tópicos recorrentes nessas páginas. Em seguida, apresenta recomendações priorizadas para melhorar a percepção da sua marca no conteúdo em que os sistemas de IA mais se baseiam.
+A oportunidade Visibilidade e análise de reputação de fontes da Web citadas analisa os URLs mais citados detectados para prompts em seu conjunto de prompts do painel do Presença da marca. Ela avalia menções de marca, sentimentos, participação de voz e tópicos recorrentes nessas páginas. Em seguida, apresenta recomendações priorizadas para melhorar a percepção da sua marca no conteúdo em que os sistemas de IA mais se baseiam.
 
 Mostra quatro métricas principais:
 
@@ -36,14 +40,11 @@ Mostra quatro métricas principais:
 - **Menções de marca (páginas)**: com que frequência sua marca é mencionada nas páginas analisadas.
 - **Sentimento geral (páginas)**: sentimento agregado em relação à sua marca nas páginas analisadas.
 
->[!NOTE]
->A Análise de sentimentos citados está atualmente em versão beta. As funcionalidades e a disponibilidade podem mudar à medida que o recurso for desenvolvido.
-
-![Painel de Análise de sentimentos citados](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
+![Painel de análise de visibilidade e reputação das fontes da Web citadas](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## Como funciona
 
-O Adobe Brand Visibility identifica os URLs mais citados que aparecem nas respostas geradas por IA para prompts incluídos no conjunto de prompts do painel Presença da marca. Ele analisa essas páginas em relação a menções de marca, sentimentos, participações de voz e citações de IA. Ele compara o desempenho da sua marca com o dos concorrentes de mercado, identifica tópicos recorrentes e gera recomendações para resolver lacunas de percepção nas páginas mais importantes para os sistemas de IA.
+O Adobe Brand Visibility identifica os URLs mais citados que aparecem nas respostas geradas por IA para prompts incluídos no conjunto de prompts do painel Presença da marca. Ele analisa essas páginas em relação a menções de marca, sentimentos, participações de voz e citações de IA. Ele compara o desempenho de sua marca com o de outras marcas no mercado, identifica tópicos recorrentes e gera recomendações para resolver lacunas de percepção nas páginas mais importantes para os sistemas de IA.
 
 Se nenhum URL citado for detectado nos prompts em seu conjunto de prompts, esta oportunidade não aparece no painel.
 
@@ -73,14 +74,14 @@ A guia **Desempenho** fornece uma análise detalhada de como a sua marca está s
 
 ### Cenário do mercado
 
-Compara o desempenho da sua marca com as marcas associadas e os concorrentes do mercado, com base nas menções nas páginas citadas.
+Avaliação comparativa com outras marcas no mercado com base na frequência de començão.
 
 ![Cenário do mercado](/help/dashboards/opportunities/assets/cited-sentiment-landscape.png)
 
 Ele mostra:
 
-- **Menções de marca nas páginas**: sua participação de voz versus marcas associadas e concorrentes de mercado.
-- **Rastreamento de mercado**: um gráfico filtrável onde você pode selecionar até cinco marcas de concorrentes para comparar a participação de voz nas páginas analisadas.
+- **Menções de marca em páginas** — Sua participação de voz versus marcas associadas e outras marcas no mercado.
+- **Rastreamento de mercado** — Um gráfico filtrável no qual você pode selecionar até cinco outras marcas para comparar o participação de voz nas páginas analisadas.
 
 ### Análise de sentimentos
 
@@ -111,7 +112,7 @@ Clicar em **Detalhes** em qualquer tópico abre um detalhamento com um resumo de
 
 ## Experimente na demonstração
 
-Veja a oportunidade de Análise de sentimentos citados em ação usando o ambiente de demonstração do Frescopa -[Visualizar Análise de sentimentos citados na demonstração do Frescopa](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
+Veja a oportunidade Visibilidade e análise de reputação das fontes citadas da Web em ação usando o ambiente de demonstração Frescopa - [Exibir visibilidade e análise de reputação das fontes citadas da Web na demonstração Frescopa](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
 
 ## Perguntas frequentes
 
@@ -135,9 +136,9 @@ A Participação de voz é a porcentagem da marca em relação ao total de menç
 
 Citações de IA mostram quantas respostas de IA citaram uma determinada página. Um número maior de citações de IA indica que a página está sendo usada ativamente por sistemas de IA ao gerar respostas sobre tópicos relacionados, tornando o sentimento expresso nessas páginas especialmente importante para a representação da marca pela IA.
 
-**Como os concorrentes de mercado são identificados?**
+**Como outras marcas são identificadas no mercado?**
 
-Os concorrentes são identificados automaticamente com base no setor da sua marca e nas marcas mencionadas com mais frequência em conjunto nas páginas analisadas. Você também pode selecionar manualmente até cinco marcas para comparar no gráfico de Rastreamento do mercado.
+Outras marcas no mercado são identificadas automaticamente com base no setor da sua marca e nas marcas comencionadas com mais frequência nas páginas analisadas. Você também pode selecionar manualmente até cinco marcas para comparar no gráfico de Rastreamento do mercado.
 
 **Com que frequência a análise é atualizada?**
 
