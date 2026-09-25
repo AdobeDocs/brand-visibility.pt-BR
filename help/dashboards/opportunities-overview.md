@@ -87,7 +87,7 @@ As stated above, the content visibility opportunity, flags pages where key conte
 
 ### Ferramentas adicionais
 
-O verificador de visibilidade LLM [](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc)
+O verificador de visibilidade LLM [&#128279;](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc)
 O é uma extensão do Chrome que permite ver exatamente quanto do conteúdo da sua página da Web os LLMs podem acessar e também o que permanece oculto. Projetado como uma ferramenta de diagnóstico independente e gratuita, ele não exige licença ou configuração do produto. Com um único clique, os usuários podem avaliar a legibilidade por máquina de qualquer site e visualizar uma comparação lado a lado do que os agentes de IA veem em relação ao que os usuários humanos veem. Além disso, ele estima quanto conteúdo é possível recuperar usando o Adobe Brand Visibility.
 
 <!--
