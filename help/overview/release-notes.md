@@ -26,15 +26,111 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+source-git-commit: e5eb682ddb7bb727bd04cbdc91888e541f63b220
 workflow-type: tm+mt
-source-wordcount: '2044'
-ht-degree: 100%
+source-wordcount: '2969'
+ht-degree: 69%
 ---
 
 # Notas de versão
 
 O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhorias e correções de erros. Consulte as notas de lançamento abaixo para saber o que mudou em cada versão.
+
+## 2026-09-26
+
+**Novidades:**
+
+* **Reivindicações de marca**
+
+  * Feedback no nível do relatório - Em um relatório de Reivindicações de marca, um cluster de reivindicações ou em linha nas listas Principais reivindicações/Todas as reivindicações, agora é possível classificar uma miniatura/descida de reivindicação com um comentário, para que as reivindicações sejam mais precisas ao longo do tempo.
+
+* **Visibilidade de IA**
+
+  * Seleção persistente de modelo — o modelo de IA escolhido agora percorre as guias Visibilidade de IA, Pesquisa de prompt e Pesquisa de concorrentes, de modo que você não o seleciona novamente sempre que troca de exibições.
+
+  * Indicador de dados do domínio raiz - Na visibilidade de IA e no público-alvo mensal, um selo de &quot;Dados do domínio raiz&quot; é exibido quando você seleciona um subdomínio ou subpasta, para que você não confunda números de nível raiz com dados com escopo de sua seleção.
+
+* **Inspetor de URL**
+
+  * Filtro de plataforma de vários modelos - O filtro de plataforma agora oferece suporte para seleção múltipla com uma visualização &quot;Todos os modelos&quot; para que você possa comparar o comportamento de citação entre os modelos.
+
+  * Logotipos da plataforma em detalhes da citação - As visualizações de detalhes da citação mostram o logotipo de cada plataforma de IA, em vez de uma lista de códigos, para que você possa identificar rapidamente a fonte de uma citação.
+
+  * Oportunidades externas de URLs citados - URLs de terceiros citados por plataformas de IA, mostrados na lista de citação do Inspetor de URL, agora exibem um selo de otimização vinculado à Oportunidade externa correspondente, para que você possa agir diretamente na lacuna, em vez de rastreá-la separadamente.
+
+* **Tráfego de agente**
+
+  * Plataformas Meta AI e GitHub Copilot - Agora ambas podem ser selecionadas no filtro de plataforma Tráfego dinâmico, de modo que o tráfego delas é atribuído corretamente em vez de ser dobrado em um bucket &quot;outro&quot;.
+
+* **Estratégia de solicitação**
+
+  * Motivo opcional para rejeição - Ao rejeitar um prompt sugerido em Sugestões de prompt, agora é possível observar o motivo, para que as sugestões futuras sejam mais bem calibradas, em vez de repetir as mesmas rejeitadas.
+
+  * Atualização do console de pesquisa por solicitação - Em Sugestões de solicitação, obtenha um novo conjunto de dados do GSC sob demanda em vez de aguardar o agendamento, com um temporizador de resfriamento preciso em vez de &quot;10 minutos&quot; codificados.
+
+* **Biblioteca de Prompts**
+
+  * Aninhamento ilimitado de tags - No filtro e no seletor de tags da Biblioteca de prompts (incluindo importação/exportação de tags CSV), as tags personalizadas agora oferecem suporte arbitrariamente ao aninhamento profundo, de modo que sua taxonomia não é limitada pela estrutura da ferramenta.
+
+* **Oportunidades e oportunidade Workspace**
+
+  * Adicionar prompts de experimento à sua biblioteca - A partir do relatório de desempenho de um experimento, promova prompts com um aumento comprovado da taxa de citação diretamente para sua Biblioteca de Prompts, de modo que os prompts vencedores sejam reutilizados, em vez de ficarem enterrados em um relatório único.
+
+  * Cancelar uma otimização em andamento - Em um experimento geográfico em execução, cancele-o no meio do voo com uma caixa de diálogo de confirmação mostrando o que é revertido, para que um experimento incorreto não precise ser executado até a conclusão para que você possa pará-lo.
+
+  * Exportação do CSV de oportunidades de conteúdo - As seções de oportunidade de Perguntas frequentes, Legibilidade, Resumo e Índice agora exportam o CSV no nível da sugestão, para que você possa analisar ou compartilhar recomendações fora do aplicativo.
+
+**Correções de erros:**
+
+* Correção de um problema em que a alternância de organizações podia mostrar brevemente os dados da organização errada.
+
+* Correção do popover de filtro Aplicar renderização de botão fora da tela em janelas de altura curta/móvel.
+
+* Várias correções de localização.
+
+* Correção de cartões de oportunidade de avaliação que apareciam totalmente borrados em vez de visíveis, mas bloqueados, para que os clientes de avaliação pudessem ver o que desbloqueariam antes da atualização.
+
+* Agora, a criação, a renomeação e a exclusão de tags são repetidas automaticamente em um problema transitório do servidor, em vez de encontrar um erro que você precisava repetir manualmente.
+
+* Correção do carregamento de recomendações de solicitação de lacuna de cobertura da fonte de dados errada e da exibição de vazio.
+
+* Correção de marcas rastreadas de subpastas com escopo incorreto para os dados do domínio principal, que estava exagerando ou atribuindo incorretamente a visibilidade de marcas específicas da linha de produtos.
+
+## 2026-09-19
+
+**Novidades:**
+
+* **Tags personalizadas em acesso antecipado para clientes pagantes** - As tags personalizadas com operações em massa permitem que os clientes pagantes organizem grandes bibliotecas de prompts em torno de sua própria taxonomia, em vez das categorias padrão da ferramenta.
+* **Filtro de plataforma de seleção múltipla em agente e Tráfego de referência** - Filtre por mais de uma plataforma de uma vez em ambos os painéis.
+
+**Correções de erros:**
+
+* Correção de problemas de localização de Reivindicações de marca.
+
+## 2026-09-12
+
+**Novidades:**
+
+* **Reivindicações de marca sob demanda para clientes de avaliação** - Os clientes de avaliação podem acionar uma Reivindicação de marca.
+* **Coluna do Source em exportações de CSV de Biblioteca de Prompts** - As exportações de Prompt agora incluem o valor de origem subjacente diretamente; portanto, os clientes que fazem análise downstream não precisam fazer referência cruzada do aplicativo para saber de onde veio um prompt.
+* **Classificação de bot agêntica expandida** - Vários bots recém-identificados agora são classificados, com &quot;Pesquisa&quot; mesclado em &quot;Chatbots&quot;, portanto o relatório de tráfego agêntico atribui as visitas corretamente em vez de agrupá-las em um bucket abrangente.
+
+**Correções de erros:**
+
+* Correção da coluna &quot;Mencionado&quot; da Comparação de mercado, que sempre mostrava uma contagem estática em vez de marcas com menções reais. Os clientes viam dados enganosos dos concorrentes.
+* Correção da plotagem do gráfico de sentimentos Visão geral por contagem de prompt em vez de contagem de menção.
+* Correção da queda silenciosa dos cartões de prompt do GSC após a migração de taxonomia — alguns clientes não tinham prompts sem nenhuma indicação do motivo.
+* Correção do filtro de país com página de erro que exibia códigos brutos em vez de nomes completos de países.
+* Correção de sites de subcaminho que solicitavam novamente a configuração do CDN/Analytics em vez de herdá-lo da raiz do domínio e um bug relacionado travado-girador.
+* Correção do KPI de Citações de Presença da marca mostrando 0 apesar de citações subjacentes válidas — os clientes provavelmente assumiram que o conteúdo não estava sendo citado.
+
+* Correção da descrição Principais executores de URL sempre mostrando uma contagem codificada de 10 em vez do número real.
+
+## 2026-09-02
+
+**Novidades:**
+
+* **Reivindicações de marca** - Vá além de entender se sua marca aparece em respostas geradas por IA para descobrir o que os sistemas de IA estão realmente dizendo sobre ela. Reivindicações de marca expõem as percepções que tomam forma em torno de sua marca, destaca as que mais importam e revela as fontes que as influenciam. A partir daí, você pode entender o que está impulsionando a narrativa e transformar esses insights em estratégias e oportunidades para fortalecer como sua marca é representada nas experiências de IA.
 
 ## 20-08-2026
 
@@ -92,7 +188,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Aprimoramentos da experiência centrada na marca** — uma visualização em lista para marcas com colunas classificáveis, Gerenciamento de categorias com pesquisa e edição em linha, e um assistente de seleção e integração de URL principal aprimorado. Consulte [Experiência centrada na marca](/help/overview/quick-start.md#brand-centric-experience).
 * **[Tráfego agêntico](/help/dashboards/agentic-traffic.md) Suporte** — a taxonomia de bot foi expandida para incluir as variantes OAI-AdsBot e Google Action Agent.
 * **Otimizar na borda para o CDN gerenciada pela Adobe** — a configuração de um clique agora está disponível na interface do usuário para clientes da [CDN do Fastly no AEM Cloud Service](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md).
-* **Extensão do Chrome para o [Validador da ](/help/dashboards/optimize-at-edge/overview.md)otimização na borda** — liberada uma extensão para validar o roteamento, verificar cabeçalhos de failover e verificar o desvio de tráfego humano.
+* **Extensão do Chrome para o [Validador da &#x200B;](/help/dashboards/optimize-at-edge/overview.md)otimização na borda** — liberada uma extensão para validar o roteamento, verificar cabeçalhos de failover e verificar o desvio de tráfego humano.
 * **AI Content Visibility Checker** — extensão atualizada com caminhos de ação mais claros, próximas etapas guiadas, relatórios baixáveis e insights compartilháveis.
 * **[Oportunidade para a Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md)** — exporte recomendações como PDFs estruturados com referências de desempenho e indicadores visuais.
 
@@ -194,7 +290,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Oportunidades de otimização no nível do URL** — indicadores visuais no [Inspetor de URL](/help/dashboards/url-inspector.md) exibem URLs com oportunidades de otimização, e uma caixa de diálogo Detalhes do URL fornece insights mais detalhados.
 * **Integração avançada de &quot;Outros BYOCDN&quot;** — suporte expandido para qualquer configuração de CDN de cliente. Consulte [Outro (upload manual)](/help/overview/log-forwarding/other.md).
 * **Contagens de execuções nos Detalhes do URL** — visualize as contagens de execuções tanto para tópicos quanto para prompts na caixa de diálogo Detalhes do URL do [Inspetor de URL](/help/dashboards/url-inspector.md).
-* **Agentes exclusivos nos [Insights de ](/help/dashboards/agentic-traffic.md)Tráfego agêntico** — uma nova coluna Agentes exclusivos exibe as contagens e os nomes dos agentes por meio de popovers.
+* **Agentes exclusivos nos [Insights de &#x200B;](/help/dashboards/agentic-traffic.md)Tráfego agêntico** — uma nova coluna Agentes exclusivos exibe as contagens e os nomes dos agentes por meio de popovers.
 * **Suporte ao modo de IA do Google na Alemanha** — o rastreamento de [Presença da marca](/help/dashboards/brand-visibility-overview.md) agora inclui suporte ao modo de IA do Google na Alemanha.
 * **Exportação aprimorada de Presença da marca** — a exportação de Insights de dados agora inclui dados de tendência para Pontuação de visibilidade, Menções e Citações próprias. Ver [Visão geral da visibilidade da marca](/help/dashboards/brand-visibility-overview.md).
 * **Adicionados popovers com justificativas dos tópicos** — popovers explicam por que os tópicos são populares ou categorizados de maneiras específicas. Ver [Gerenciamento de prompts](/help/dashboards/prompt-management.md).
@@ -227,7 +323,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 
 **Novidades:**
 
-* **[Página de ](/help/dashboards/dashboards-overview.md)visão geral** — uma visualização de alto nível dos insights, com navegação direta, compartilhável e exportável para PDF.
+* **[Página de &#x200B;](/help/dashboards/dashboards-overview.md)visão geral** — uma visualização de alto nível dos insights, com navegação direta, compartilhável e exportável para PDF.
 * Aprimoramento da **[Configuração do cliente](/help/dashboards/customer-configuration.md)** — exibe todos os prompts (adicionados pelo usuário e gerados automaticamente) como Tópicos centralizados e rastreamento de prompts.
 * **Execuções agregadas de prompts** — exibidas no nível de Tópicos para uma visualização mais clara dos tópicos executados com frequência. Consulte [Gerenciamento de prompts](/help/dashboards/prompt-management.md).
 * **Melhorias de acessibilidade** — várias melhorias foram feitas para melhorar a acessibilidade.
