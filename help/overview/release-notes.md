@@ -26,15 +26,35 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: e5eb682ddb7bb727bd04cbdc91888e541f63b220
+source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
 workflow-type: tm+mt
-source-wordcount: '2969'
-ht-degree: 69%
+source-wordcount: '3195'
+ht-degree: 65%
 ---
 
 # Notas de versão
 
 O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhorias e correções de erros. Consulte as notas de lançamento abaixo para saber o que mudou em cada versão.
+
+## 2026-10-03
+
+**Novidades:**
+
+* **Visibilidade de IA**
+  * **Instantâneos mensais explícitos** - Um seletor de mês substitui intervalos de datas contínuas, com comparações de KPI mês a mês e um indicador &quot;Data through&quot; para o mês atual; portanto, o que você selecionar corresponde a como os dados subjacentes são calculados.
+* **Tráfego e Tráfego de referência de agente**
+  * **Intervalos de datas personalizados persistentes** - As seleções de semanas personalizadas, incluindo semanas parciais, agora permanecem intactas entre as atualizações e URLs compartilhadas, de modo que um link compartilhado é aberto para as datas exatas que você escolheu.
+* **Oportunidades e oportunidade Workspace**
+  * **Verificações de otimização mais claras** - Na lista de URLs de um experimento, as páginas otimizadas agora mostram uma verificação verde e as páginas não confirmadas como otimizadas mostram um aviso laranja com o código de status HTTP, para que você possa ver quais páginas ainda precisam de atenção.
+
+### Correções de erros
+
+* Corrigidos os concorrentes removidos que permaneciam na Visibilidade da IA; agora eles desaparecem imediatamente da Comparação de mercado e da Comparação histórica, com uma sobreposição de carregamento enquanto as métricas são atualizadas.
+* Correção dos painéis de Tráfego e Tráfego de referência do Agentic que retrocediam para semanas obsoletas e selecionava inesperadamente Semanas personalizadas em vez de usar os dados disponíveis atuais.
+* Correção da falha total da Estratégia de aviso quando um domínio de concorrente estava ausente.
+* Correção da falha de visualizações de conteúdo do Workspace de oportunidade em links de download obsoletos; agora eles relatam arquivos de origem ausentes.
+* Correção das otimizações implantadas que eram rotuladas como &quot;Não otimizadas&quot; quando o conteúdo de origem era alterado ou os cabeçalhos Última modificação estavam ausentes; agora elas permanecem &quot;Otimizadas&quot; com um aviso explicativo.
+* Várias correções de localização
 
 ## 2026-09-26
 
