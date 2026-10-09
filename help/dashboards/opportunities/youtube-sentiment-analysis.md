@@ -1,5 +1,5 @@
 ---
-title: Visibilidade e análise de reputação do YouTube citadas
+title: Análise de visibilidade e reputação de fontes citadas no YouTube
 description: Saiba como o Adobe Brand Visibility analisa vídeos e comentários do YouTube para exibir recomendações que melhoram a percepção e a visibilidade de sua marca nos resultados de pesquisa com IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
@@ -22,16 +22,16 @@ topic_v2:
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1251'
-ht-degree: 85%
+ht-degree: 100%
 ---
 
-# Visibilidade e análise de reputação do YouTube citadas
+# Análise de visibilidade e reputação de fontes citadas no YouTube
 
 O YouTube é uma das plataformas mais influentes que moldam a percepção do consumidor e a reputação da marca. Quando os sistemas de IA respondem às solicitações sobre sua marca, eles citam cada vez mais os vídeos do YouTube como fontes, tornando a forma como sua marca é discutida nesse conteúdo uma entrada direta nas respostas geradas por IA.
 
-A oportunidade Análise de visibilidade e reputação do YouTube citada é exibida quando os vídeos do YouTube são detectados como citações de prompts no conjunto de prompts do painel do Presença da marca. Ela analisa os vídeos citados e seus comentários em busca de sentimentos, participações de voz e tópicos recorrentes. Em seguida, ela apresenta recomendações priorizadas para melhorar como sua marca é percebida e representada em respostas geradas por IA.
+A oportunidade de Análise de Visibilidade e Reputação de citações no YouTube aparece quando vídeos do YouTube são detectados como citações para prompts no conjunto de prompts do painel de Presença da marca. Ela analisa os vídeos citados e seus comentários em busca de sentimentos, participações de voz e tópicos recorrentes. Em seguida, ela apresenta recomendações priorizadas para melhorar como sua marca é percebida e representada em respostas geradas por IA.
 
 Ela analisa sua marca em seis dimensões:
 
@@ -42,11 +42,11 @@ Ela analisa sua marca em seis dimensões:
 - **Sentimento geral (vídeos)** — Sentimento agregado em relação à marca em conteúdo em vídeo.
 - **Sentimento geral (comentários)** — Sentimento agregado em relação à marca nos comentários.
 
-![Visibilidade do YouTube citada e painel de Análise de Reputação](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
+![Painel de Análise de Visibilidade e Reputação de citações no YouTube](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
 
 ## Como funciona
 
-O Adobe Brand Visibility monitora vídeos do YouTube citados por sistemas de IA para prompts incluídos no conjunto de prompts do painel Presença da marca. Quando os vídeos citados são detectados, ele analisa esses vídeos e seus comentários quanto a menções de marca, sentimentos, participações de voz e citações de IA. Ele compara o desempenho de sua marca com o desempenho de outras marcas no mercado e marcas associadas, identifica tópicos recorrentes que impulsionam o sentimento e gera recomendações para resolver lacunas de percepção.
+O Adobe Brand Visibility monitora vídeos do YouTube citados por sistemas de IA para prompts incluídos no conjunto de prompts do painel Presença da marca. Quando os vídeos citados são detectados, ele analisa esses vídeos e seus comentários quanto a menções de marca, sentimento, participação de voz e citações de IA.Ela compara o desempenho da sua marca com outras marcas no mercado e marcas associadas, identifica tópicos recorrentes que impulsionam o sentimento e gera recomendações para lidar com lacunas de percepção.
 
 Se nenhum vídeo do YouTube for citado nos prompts do seu conjunto de prompts, esta oportunidade não aparecerá em seu painel.
 
@@ -93,9 +93,9 @@ Cenário de mercado: comparação com outras marcas no mercado com base em menç
 
 Ele mostra:
 
-- **Menções de marca em vídeos** — Sua participação de voz versus marcas associadas e outras marcas no mercado.
+- **Menções de marca em vídeos**  — sua participação de voz em comparação com marcas associadas e outras marcas no mercado.
 - **Menções de marca em comentários** — A mesma comparação no conteúdo de comentários.
-- **Rastreamento de mercado** — Um gráfico filtrável no qual você pode selecionar até cinco outras marcas para comparar o participação de voz entre vídeos e comentários.
+- **Rastreamento de mercado**— um gráfico filtrável em que você pode selecionar até cinco outras marcas para comparar a participação de voz entre vídeos e comentários.
 
 ### Análise de sentimentos
 
@@ -135,9 +135,9 @@ A tabela **Tópicos** aparece na mesma exibição de Desempenho da tabela Vídeo
 
 ## Experimente na demonstração
 
-Veja a oportunidade Análise de visibilidade e reputação do YouTube citado em ação usando o ambiente de demonstração Frescopa.
+Veja a oportunidade de Análise de Visibilidade e Reputação de citações no YouTube em ação usando o ambiente de demonstração do Frescopa.
 
-[Ver Visibilidade citada do YouTube e Análise de reputação na demonstração do Frescopa](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
+[Ver Análise de Visibilidade e Reputação de citações no YouTube na demonstração do Frescopa](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
 
 ## Perguntas frequentes
 
@@ -161,9 +161,9 @@ Participação de voz é a porcentagem da sua marca no total de menções de mar
 
 As citações de IA mostram quantas respostas de IA citaram um determinado vídeo. As contagens mais altas de citações de IA indicam que o vídeo está sendo usado ativamente pelos sistemas de IA ao gerar respostas sobre tópicos relacionados, tornando o sentimento nesses vídeos especialmente importante para a representação da IA de sua marca.
 
-**Como outras marcas são identificadas no mercado?**
+**Como outras marcas no mercado são identificadas?**
 
-Outras marcas no mercado são identificadas automaticamente com base no setor da sua marca e nas marcas comencionadas com mais frequência no conteúdo analisado. Você também pode selecionar manualmente até cinco marcas para comparar no gráfico de Rastreamento do mercado.
+Outras marcas no mercado são identificadas automaticamente com base no setor da sua marca e nas marcas mais frequentemente mencionadas e, conjunto no conteúdo analisado. Você também pode selecionar manualmente até cinco marcas para comparar no gráfico de Rastreamento do mercado.
 
 **Com que frequência a análise é atualizada?**
 
