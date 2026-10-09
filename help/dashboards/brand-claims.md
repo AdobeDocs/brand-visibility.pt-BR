@@ -2,9 +2,9 @@
 title: Alegações da marca
 description: Saiba como as Alegações da marca no Adobe Brand Visibility revelam o que os sistemas de IA dizem sobre sua marca, para que você possa identificar percepções, priorizar alegações e agir.
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1236'
-ht-degree: 97%
+ht-degree: 100%
 ---
 
 # Alegações da marca {#brand-claims}
@@ -126,4 +126,4 @@ A partir das Alegações da marca, você pode investigar essas oportunidades par
 
 ![Lista de Alegações da marca filtrada pela predefinição Com oportunidades, mostrando uma alegação influenciada por vídeos citados do YouTube](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-Por exemplo, uma declaração influenciada por conteúdo de alto alcance do YouTube pode levar a uma **Análise de visibilidade e reputação do YouTube citada**, em que você pode analisar sugestões priorizadas, evidências de suporte e ações recomendadas para abordar a percepção.
+Por exemplo, uma alegação influenciada por conteúdo do YouTube de grande alcance pode levar a uma **Análise de Visibilidade e Reputação de citações no YouTube**, na qual é possível analisar sugestões priorizadas, evidências de apoio e ações recomendadas para lidar com essa percepção.
