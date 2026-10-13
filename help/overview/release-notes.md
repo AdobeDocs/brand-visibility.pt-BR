@@ -27,33 +27,33 @@ topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
 source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '3195'
-ht-degree: 93%
+ht-degree: 100%
 ---
 
 # Notas de versão
 
 O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhorias e correções de erros. Consulte as notas de lançamento abaixo para saber o que mudou em cada versão.
 
-## 2026-10-03
+## 03-10-2026
 
 **Novidades:**
 
 * **Visibilidade de IA**
-  * **Instantâneos mensais explícitos** - Um seletor de mês substitui intervalos de datas contínuas, com comparações de KPI mês a mês e um indicador &quot;Data through&quot; para o mês atual; portanto, o que você selecionar corresponde a como os dados subjacentes são calculados.
-* **Tráfego e Tráfego de referência de agente**
-  * **Intervalos de datas personalizados persistentes** - As seleções de semanas personalizadas, incluindo semanas parciais, agora permanecem intactas entre as atualizações e URLs compartilhadas, de modo que um link compartilhado é aberto para as datas exatas que você escolheu.
-* **Oportunidades e espaço de trabalho de oportunidades**
-  * **Verificações de otimização mais claras** - Na lista de URLs de um experimento, as páginas otimizadas agora mostram uma verificação verde e as páginas não confirmadas como otimizadas mostram um aviso laranja com o código de status HTTP, para que você possa ver quais páginas ainda precisam de atenção.
+  * **Instantâneos mensais explícitos** — um seletor de mês substitui intervalos de datas do acumulado, com comparações de KPI mês a mês e um indicador “Dados até” para o mês atual, para que o que você seleciona corresponda a como os dados subjacentes são calculados.
+* **Tráfego agêntico e tráfego de referência**
+  * **Intervalos de datas personalizados persistentes** — as seleções de semanas personalizadas, incluindo semanas parciais, agora permanecem intactas entre as atualizações e URLs compartilhadas, para que um link compartilhado abra exatamente as datas que você escolheu.
+* **Oportunidades e espaço de trabalho da oportunidade**
+  * **Verificações de otimização mais claras** — na lista de URLs de um experimento, as páginas otimizadas agora mostram uma verificação verde e as páginas não confirmadas como otimizadas mostram um aviso laranja com o código do status HTTP, para que você possa ver quais páginas ainda precisam de atenção.
 
 ### Correções de erros
 
-* Corrigidos os concorrentes removidos que permaneciam na Visibilidade da IA; agora eles desaparecem imediatamente da Comparação de mercado e da Comparação histórica, com uma sobreposição de carregamento enquanto as métricas são atualizadas.
-* Correção dos painéis de Tráfego e Tráfego de referência do Agentic que retrocediam para semanas obsoletas e selecionava inesperadamente Semanas personalizadas em vez de usar os dados disponíveis atuais.
-* Correção da falha total da Estratégia de aviso quando um domínio de concorrente estava ausente.
-* Correção da falha de visualizações de conteúdo do Workspace de oportunidade em links de download obsoletos; agora eles relatam arquivos de origem ausentes.
-* Correção das otimizações implantadas que eram rotuladas como &quot;Não otimizadas&quot; quando o conteúdo de origem era alterado ou os cabeçalhos Última modificação estavam ausentes; agora elas permanecem &quot;Otimizadas&quot; com um aviso explicativo.
+* Correção de um problema em que concorrentes removidos permaneciam na seção Visibilidade de IA; agora eles desaparecem imediatamente das seções Comparação de Mercado e Comparação Histórica, com uma sobreposição de carregamento enquanto as métricas são atualizadas.
+* Correção dos painéis de Tráfego agêntico e Tráfego de referência, que voltavam a exibir semanas desatualizadas e selecionavam inesperadamente Semanas personalizadas em vez de utilizar os dados disponíveis no momento.
+* Correção da falha que fazia com que a Estratégia de prompts parasse de funcionar completamente quando faltava um domínio concorrente.
+* Correção de falhas na visualização de diferenças de conteúdo do Espaço de trabalho de oportunidades causadas por links de download desatualizados; agora, o sistema informa que os arquivos de origem estão faltando.
+* Correção de um problema em que otimizações implantadas eram classificadas como Não otimizadas quando o conteúdo de origem era alterado ou quando os cabeçalhos Última modificação estavam ausentes; agora elas permanecem como Otimizadas, acompanhadas de um aviso explicativo.
 * Várias correções de localização
 
 ## 26-09-2026
@@ -208,7 +208,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Aprimoramentos da experiência centrada na marca** — uma visualização em lista para marcas com colunas classificáveis, Gerenciamento de categorias com pesquisa e edição em linha, e um assistente de seleção e integração de URL principal aprimorado. Consulte [Experiência centrada na marca](/help/overview/quick-start.md#brand-centric-experience).
 * **[Tráfego agêntico](/help/dashboards/agentic-traffic.md) Suporte** — a taxonomia de bot foi expandida para incluir as variantes OAI-AdsBot e Google Action Agent.
 * **Otimizar na borda para o CDN gerenciada pela Adobe** — a configuração de um clique agora está disponível na interface do usuário para clientes da [CDN do Fastly no AEM Cloud Service](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md).
-* **Extensão do Chrome para o [Validador da &#x200B;](/help/dashboards/optimize-at-edge/overview.md)otimização na borda** — liberada uma extensão para validar o roteamento, verificar cabeçalhos de failover e verificar o desvio de tráfego humano.
+* **Extensão do Chrome para o [Validador da ](/help/dashboards/optimize-at-edge/overview.md)otimização na borda** — liberada uma extensão para validar o roteamento, verificar cabeçalhos de failover e verificar o desvio de tráfego humano.
 * **AI Content Visibility Checker** — extensão atualizada com caminhos de ação mais claros, próximas etapas guiadas, relatórios baixáveis e insights compartilháveis.
 * **[Oportunidade para a Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md)** — exporte recomendações como PDFs estruturados com referências de desempenho e indicadores visuais.
 
@@ -310,7 +310,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Oportunidades de otimização no nível do URL** — indicadores visuais no [Inspetor de URL](/help/dashboards/url-inspector.md) exibem URLs com oportunidades de otimização, e uma caixa de diálogo Detalhes do URL fornece insights mais detalhados.
 * **Integração avançada de &quot;Outros BYOCDN&quot;** — suporte expandido para qualquer configuração de CDN de cliente. Consulte [Outro (upload manual)](/help/overview/log-forwarding/other.md).
 * **Contagens de execuções nos Detalhes do URL** — visualize as contagens de execuções tanto para tópicos quanto para prompts na caixa de diálogo Detalhes do URL do [Inspetor de URL](/help/dashboards/url-inspector.md).
-* **Agentes exclusivos nos [Insights de &#x200B;](/help/dashboards/agentic-traffic.md)Tráfego agêntico** — uma nova coluna Agentes exclusivos exibe as contagens e os nomes dos agentes por meio de popovers.
+* **Agentes exclusivos nos [Insights de ](/help/dashboards/agentic-traffic.md)Tráfego agêntico** — uma nova coluna Agentes exclusivos exibe as contagens e os nomes dos agentes por meio de popovers.
 * **Suporte ao modo de IA do Google na Alemanha** — o rastreamento de [Presença da marca](/help/dashboards/brand-visibility-overview.md) agora inclui suporte ao modo de IA do Google na Alemanha.
 * **Exportação aprimorada de Presença da marca** — a exportação de Insights de dados agora inclui dados de tendência para Pontuação de visibilidade, Menções e Citações próprias. Ver [Visão geral da visibilidade da marca](/help/dashboards/brand-visibility-overview.md).
 * **Adicionados popovers com justificativas dos tópicos** — popovers explicam por que os tópicos são populares ou categorizados de maneiras específicas. Ver [Gerenciamento de prompts](/help/dashboards/prompt-management.md).
@@ -343,7 +343,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 
 **Novidades:**
 
-* **[Página de &#x200B;](/help/dashboards/dashboards-overview.md)visão geral** — uma visualização de alto nível dos insights, com navegação direta, compartilhável e exportável para PDF.
+* **[Página de ](/help/dashboards/dashboards-overview.md)visão geral** — uma visualização de alto nível dos insights, com navegação direta, compartilhável e exportável para PDF.
 * Aprimoramento da **[Configuração do cliente](/help/dashboards/customer-configuration.md)** — exibe todos os prompts (adicionados pelo usuário e gerados automaticamente) como Tópicos centralizados e rastreamento de prompts.
 * **Execuções agregadas de prompts** — exibidas no nível de Tópicos para uma visualização mais clara dos tópicos executados com frequência. Consulte [Gerenciamento de prompts](/help/dashboards/prompt-management.md).
 * **Melhorias de acessibilidade** — várias melhorias foram feitas para melhorar a acessibilidade.
