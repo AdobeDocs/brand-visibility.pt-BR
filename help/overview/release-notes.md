@@ -26,15 +26,30 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
-workflow-type: ht
-source-wordcount: '3195'
-ht-degree: 100%
+source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
+workflow-type: tm+mt
+source-wordcount: '3369'
+ht-degree: 95%
 ---
 
 # Notas de versão
 
 O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhorias e correções de erros. Consulte as notas de lançamento abaixo para saber o que mudou em cada versão.
+
+## 2026-10-09
+
+**Novidades:**
+
+* **Alegações da marca**
+  * **Pesquisar em Todas as Declarações** - Nas Declarações de Marca, pesquise o texto da declaração na lista Todas as Declarações, com as contagens, filtros e paginação em sincronia, para que você possa ir diretamente para uma declaração específica.
+* **Visibilidade de IA**
+  * **Escolher prompts antes do rastreamento** - Ao rastrear um tópico na Visibilidade da IA, agora é possível escolher os prompts individuais para adicionar, em vez de adicionar cada prompt automaticamente. Portanto, o rastreamento abrange apenas os prompts desejados.
+* **Estratégia de prompt**
+  * **Ações de sugestão mais seguras** - Nos cartões de sugestão de Estratégia Rápida, Rastrear tudo agora aparece antes de Descartar, portanto, é menos provável que você descarte uma sugestão acidentalmente.
+* **Biblioteca de prompts**
+  * **Progresso em segundo plano mais claro** - Importações, gravações e exclusões de prompts agora mostram um status mais confiável enquanto o trabalho continua em segundo plano, para que você possa saber se suas alterações ainda estão sendo processadas ou concluídas.
+  * **Exclusão de prompt mais segura** - A confirmação da exclusão agora avisa que os dados históricos serão removidos permanentemente e um cartão de comentários reprojetado permite que você explique, opcionalmente, por que está sendo excluído, para que você saiba o que está desistindo antes de confirmar
+
 
 ## 03-10-2026
 
