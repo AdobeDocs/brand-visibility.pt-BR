@@ -2,12 +2,10 @@
 title: Sugestões do Semrush
 description: Saiba como as sugestões do Semrush na Estratégia de prompts transformam os dados de visibilidade de IA do Semrush em um conjunto selecionado de tópicos que valem a pena acompanhar.
 source-git-commit: 7dc90f58c399218153bd1014b9d058998b0bd6a6
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '767'
 ht-degree: 100%
-
 ---
-
 
 # Sugestões do Semrush
 
@@ -29,7 +27,7 @@ Você encontrará Sugestões do Semrush em **Estratégia de prompts**. Filtre a 
 
 Cada sugestão do Semrush pertence a uma de cinco categorias, com base no tipo de oportunidade que representa. A categoria é mostrada na parte superior de cada cartão.
 
-| Categoria | O que significa | Por que é importante |
+| Categoria | O que significa | Por que isso é importante |
 |---|---|---|
 | **Lacuna de cobertura** | Tópicos nos quais os concorrentes aparecem nas respostas de IA e sua marca está ausente. | Novos territórios para conquistar — visibilidade que você está perdendo por completo. |
 | **Tópicos nos quais você se destaca** | Tópicos nos quais sua marca já lidera nas respostas de IA. | Confirme seus pontos fortes e continue monitorando-os para não perder espaço. |

@@ -2,12 +2,10 @@
 title: Espaço de trabalho Oportunidade
 description: Saiba como usar o espaço de trabalho Oportunidade para planejar, executar e monitorar iniciativas de otimização de visibilidade de IA e medir resultados com o Mecanismo de medição de impacto.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '492'
 ht-degree: 100%
-
 ---
-
 
 # Espaço de trabalho Oportunidade
 

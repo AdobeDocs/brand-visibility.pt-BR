@@ -2,12 +2,10 @@
 title: Gerenciamento de prompts
 description: No Adobe Brand Visibility (antigo LLM Optimizer), saiba como usar o Gerenciamento de prompts para definir, organizar e manter os prompts usados para medir a visibilidade de sua marca nas plataformas de IA.
 source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 100%
-
 ---
-
 
 # Gerenciamento de prompts {#prompt-management}
 

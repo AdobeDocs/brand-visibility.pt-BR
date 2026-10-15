@@ -2,12 +2,10 @@
 title: Tentativas de citação
 description: Saiba como as sugestões de Tentativas de citação ajudam a identificar as lacunas da Biblioteca de prompts, recomendando prompts para páginas que os sistemas de IA já estão citando.
 source-git-commit: ec95f76ba93fe891f748a03772e2bda206c3fd6a
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 100%
-
 ---
-
 
 # Tentativas de citação
 

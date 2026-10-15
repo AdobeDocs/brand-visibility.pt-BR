@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T16:46:49.693Z'
 TQID: 'https://experienceleague.adobe.com/H0p8HV2bf1KuKYqF1ByAF2BpGlb4YScsWDQU5mMkTRY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: e69d5a42-0217-4ca5-9396-a9a826a170da
+    internal-label: Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
+    internal-label: Measurement
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
-workflow-type: ht
-source-wordcount: 1175
+workflow-type: tm+mt
+source-wordcount: '1175'
 ht-degree: 100%
-
 ---
-
 
 # Integração do Adobe Analytics
 
@@ -109,7 +115,7 @@ A visibilidade da IA é apenas parte da história. Para entender se seus esforç
 
 Este vídeo apresenta a exibição **Impacto nos negócios**, que combina o Adobe Brand Visibility com o Adobe Analytics para mostrar como o tráfego proveniente de referências de IA se transforma em engajamento, conversões e receita, ajudando você a medir o verdadeiro valor da sua presença na IA.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492509/?captions=por_br&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
 
 ## Como funciona {#how-it-works}
 

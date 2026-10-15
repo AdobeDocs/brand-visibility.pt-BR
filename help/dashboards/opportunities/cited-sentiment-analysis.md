@@ -22,7 +22,7 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1041'
 ht-degree: 100%
 ---
@@ -44,7 +44,7 @@ Mostra quatro métricas principais:
 
 ## Como funciona
 
-O Adobe Brand Visibility identifica os URLs mais citados que aparecem nas respostas geradas por IA para prompts incluídos no conjunto de prompts do painel Presença da marca. Ele analisa essas páginas em relação a menções de marca, sentimento, participação de voz e citações de IA.Ele compara o desempenho da sua marca com outras marcas no mercado, identifica tópicos recorrentes e gera recomendações para lidar com lacunas de percepção nas páginas que mais importam para os sistemas de IA.
+O Adobe Brand Visibility identifica os URLs mais citados que aparecem nas respostas geradas por IA para prompts incluídos no conjunto de prompts do painel Presença da marca. Ele analisa essas páginas em relação a menções de marca, sentimento, participação de voz e citações de IA. Ele compara o desempenho da sua marca com outras marcas no mercado, identifica tópicos recorrentes e gera recomendações para lidar com lacunas de percepção nas páginas que mais importam para os sistemas de IA.
 
 Se nenhum URL citado for detectado nos prompts em seu conjunto de prompts, esta oportunidade não aparece no painel.
 

@@ -2,12 +2,10 @@
 title: Personas sintéticas
 description: Saiba como as sugestões de personas sintéticas ajudam a expandir sua biblioteca de prompts com prompts que refletem como diferentes segmentos de público-alvo interagem com a pesquisa de IA.
 source-git-commit: bef16c314ff90f929b2510f781d186bcc24299fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '434'
 ht-degree: 100%
-
 ---
-
 
 # Personas sintéticas
 
