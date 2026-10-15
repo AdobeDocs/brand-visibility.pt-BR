@@ -1,9 +1,8 @@
 ---
 source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '159'
 ht-degree: 100%
-
 ---
 # Trechos
 

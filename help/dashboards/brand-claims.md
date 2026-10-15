@@ -2,7 +2,7 @@
 title: Alegações da marca
 description: Saiba como as Alegações da marca no Adobe Brand Visibility revelam o que os sistemas de IA dizem sobre sua marca, para que você possa identificar percepções, priorizar alegações e agir.
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1236'
 ht-degree: 100%
 ---

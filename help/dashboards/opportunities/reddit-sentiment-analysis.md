@@ -20,7 +20,7 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1138'
 ht-degree: 100%
 ---
@@ -42,7 +42,7 @@ Ela analisa sua marca em quatro dimensões:
 
 ## Como funciona
 
-O Adobe Brand Visibility monitora as threads do Reddit citadas por sistemas de IA para prompts no conjunto de prompts do painel de Presença da marca. Quando threads citadas são detectadas, o sistema analisa essas threads e seus comentários quanto a menções de marca, sentimento, participação de voz e citações de IA.Ele compara o desempenho da marca com o desempenho de outras marcas no mercado e identifica os fatores determinantes do sentimento.
+O Adobe Brand Visibility monitora as threads do Reddit citadas por sistemas de IA para prompts no conjunto de prompts do painel de Presença da marca. Quando threads citadas são detectadas, o sistema analisa essas threads e seus comentários quanto a menções de marca, sentimento, participação de voz e citações de IA. Ele compara o desempenho da marca com o desempenho de outras marcas no mercado e identifica os fatores determinantes do sentimento.
 
 Se nenhuma thread do Reddit for citada em seu conjunto de prompts, esta oportunidade não aparece no painel.
 

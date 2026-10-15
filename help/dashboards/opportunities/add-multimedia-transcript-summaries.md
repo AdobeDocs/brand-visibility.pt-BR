@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T16:47:13.112Z'
 TQID: 'https://experienceleague.adobe.com/lsMTVS4cFaGnhZonULQE4MB31bMdkzxoKA62o4IBcz0'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 779
+workflow-type: tm+mt
+source-wordcount: '779'
 ht-degree: 100%
-
 ---
-
 
 # Adicionar resumos de transcrições de multimídia
 
@@ -43,7 +49,7 @@ As correções são aplicadas usando [Otimização na borda](/help/dashboards/op
 - Enriquece a página com o texto de resumo da transcrição no HTML que eles recuperam (por exemplo, próximo ao vídeo em linha relevante).
 - Funciona na camada CDN (sem alterações no CMS).
 - É somente IA — sem impacto para visitantes humanos ou bots de SEO.
-- A implantação leva minutos e é **totalmente reversível** na interface do Adobe Brand Visibility.
+- É implantada em minutos, além de ser **totalmente reversível** a partir da interface do Adobe Brand Visibility.
 
 ## Como funciona
 
@@ -60,7 +66,7 @@ A tabela **URLs com sugestões** lista páginas em que a transcrição ou o text
 
 - **Expanda a linha** para exibir o texto **Correção de conteúdo**, os detalhes de **Implementação** (incluindo a operação DOM planejada e o seletor de CSS) e a **Fundamentação** para a alteração.
 - **Visualizar** a comparação entre o antes e o depois do tráfego agêntico.
-- **Marcar como Corrigido** se você abordou a oportunidade fora do Adobe Brand Visibility.
+- **Marcar como corrigido** se você abordou a oportunidade fora do Adobe Brand Visibility.
 - **Ignorar** sugestões que não são relevantes.
 
 É possível editar o texto de correção na linha quando compatível (controle de lápis) e, em seguida, usar as caixas de seleção da linha para selecionar o que implantar. O rodapé mostra quantos estão selecionados e fornece **Marcar como corrigido**, **Ignorar sugestões** e **Implantar otimizações**.

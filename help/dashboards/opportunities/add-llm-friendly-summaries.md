@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T16:47:03.003Z'
 TQID: 'https://experienceleague.adobe.com/InOzeT7WlDaACpB-WT0F-JqI1nopOJewihCP9eUQnNY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 797
+workflow-type: tm+mt
+source-wordcount: '797'
 ht-degree: 100%
-
 ---
-
 
 # Adicionar resumos adequados para LLM
 
@@ -50,7 +55,7 @@ A tabela **URLs com sugestões** lista páginas em que os resumos ajudariam na d
 
 - **Expandir a linha** para exibir a análise e o texto de resumo proposto (e pontos-chave quando incluídos).
 - **Visualizar** a comparação entre o antes e o depois do tráfego agêntico.
-- **Marcar como Corrigido** se você abordou a oportunidade fora do Adobe Brand Visibility.
+- **Marcar como corrigido** se você abordou a oportunidade fora do Adobe Brand Visibility.
 - **Ignorar** sugestões que não são relevantes.
 
 Cada entrada expandida exibe instruções resumidas no nível da página e da seção, **texto gerado por IA**, controles de edição e contexto vinculado à página ativa.

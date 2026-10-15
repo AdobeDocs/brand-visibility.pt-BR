@@ -22,7 +22,7 @@ topic_v2:
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1251'
 ht-degree: 100%
 ---
@@ -46,7 +46,7 @@ Ela analisa sua marca em seis dimensões:
 
 ## Como funciona
 
-O Adobe Brand Visibility monitora vídeos do YouTube citados por sistemas de IA para prompts incluídos no conjunto de prompts do painel Presença da marca. Quando os vídeos citados são detectados, ele analisa esses vídeos e seus comentários quanto a menções de marca, sentimento, participação de voz e citações de IA.Ela compara o desempenho da sua marca com outras marcas no mercado e marcas associadas, identifica tópicos recorrentes que impulsionam o sentimento e gera recomendações para lidar com lacunas de percepção.
+O Adobe Brand Visibility monitora vídeos do YouTube citados por sistemas de IA para prompts incluídos no conjunto de prompts do painel Presença da marca. Quando os vídeos citados são detectados, ele analisa esses vídeos e seus comentários quanto a menções de marca, sentimento, participação de voz e citações de IA. Ela compara o desempenho da sua marca com outras marcas no mercado e marcas associadas, identifica tópicos recorrentes que impulsionam o sentimento e gera recomendações para lidar com lacunas de percepção.
 
 Se nenhum vídeo do YouTube for citado nos prompts do seu conjunto de prompts, esta oportunidade não aparecerá em seu painel.
 

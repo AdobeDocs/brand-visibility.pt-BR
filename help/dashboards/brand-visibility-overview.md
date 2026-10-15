@@ -2,12 +2,10 @@
 title: Visão geral do Brand Visibility
 description: Saiba como o Brand Visibility mede a visibilidade da IA de sua organização em relação à estratégia de prompt configurada.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 100%
-
 ---
-
 
 # Visão geral do Brand Visibility
 

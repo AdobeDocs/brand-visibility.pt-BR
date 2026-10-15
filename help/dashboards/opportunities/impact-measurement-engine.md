@@ -2,12 +2,10 @@
 title: Mecanismo de medição de impacto
 description: Saiba como o Mecanismo de medição de impacto valida o impacto real das otimizações implantadas por meio do espaço de trabalho Oportunidade.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '769'
 ht-degree: 100%
-
 ---
-
 
 # Mecanismo de medição de impacto
 
