@@ -54,7 +54,7 @@ Há duas maneiras de configurar o Akamai para Otimizar na borda:
 
 ## Opção 1: configuração guiada no Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497591/?captions=por_br&quality=12&learn=on){transcript=true}
 
 A configuração guiada requer um cliente da API do Akamai EdgeGrid em sua própria conta do Akamai, com **Property Manager (PAPI) — acesso de LEITURA-GRAVAÇÃO** ao grupo e ao contrato da propriedade de destino, além de permissão para ativar versões da propriedade nos ambientes de teste e produção do Akamai. O Adobe Brand Visibility usa essas credenciais somente para a configuração e não as armazena.
 
