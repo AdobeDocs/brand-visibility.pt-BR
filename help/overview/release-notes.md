@@ -27,28 +27,28 @@ topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
 source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '3369'
-ht-degree: 95%
+ht-degree: 100%
 ---
 
 # Notas de versão
 
 O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhorias e correções de erros. Consulte as notas de lançamento abaixo para saber o que mudou em cada versão.
 
-## 2026-10-09
+## 09-10-2026
 
 **Novidades:**
 
 * **Alegações da marca**
-  * **Pesquisar em Todas as Declarações** - Nas Declarações de Marca, pesquise o texto da declaração na lista Todas as Declarações, com as contagens, filtros e paginação em sincronia, para que você possa ir diretamente para uma declaração específica.
+  * **Pesquisar em Todas as alegações** — Em Alegações da marca, pesquise o texto de alegações na lista Todas as alegações, com contagens, filtros e paginação mantidos em sincronia, para que você possa ir direto a uma alegação específica.
 * **Visibilidade de IA**
-  * **Escolher prompts antes do rastreamento** - Ao rastrear um tópico na Visibilidade da IA, agora é possível escolher os prompts individuais para adicionar, em vez de adicionar cada prompt automaticamente. Portanto, o rastreamento abrange apenas os prompts desejados.
+  * **Escolher prompts antes do rastreamento** — Ao rastrear um tópico na Visibilidade de IA, agora você pode escolher os prompts individuais a adicionar em vez de adicionar todos os prompts automaticamente, para que o rastreamento cubra apenas os prompts desejados.
 * **Estratégia de prompt**
-  * **Ações de sugestão mais seguras** - Nos cartões de sugestão de Estratégia Rápida, Rastrear tudo agora aparece antes de Descartar, portanto, é menos provável que você descarte uma sugestão acidentalmente.
+  * **Ações de sugestão mais seguras** — Nos cartões de sugestão da Estratégia de prompts, Rastrear tudo agora aparece antes de Descartar, portanto, é menos provável que você descarte uma sugestão acidentalmente.
 * **Biblioteca de prompts**
-  * **Progresso em segundo plano mais claro** - Importações, gravações e exclusões de prompts agora mostram um status mais confiável enquanto o trabalho continua em segundo plano, para que você possa saber se suas alterações ainda estão sendo processadas ou concluídas.
-  * **Exclusão de prompt mais segura** - A confirmação da exclusão agora avisa que os dados históricos serão removidos permanentemente e um cartão de comentários reprojetado permite que você explique, opcionalmente, por que está sendo excluído, para que você saiba o que está desistindo antes de confirmar
+  * **Progresso em segundo plano mais claro** — Importações, gravações e exclusões de prompts agora mostram um status mais confiável enquanto o trabalho continua em segundo plano, para que você possa saber se suas alterações ainda estão sendo processadas ou concluídas.
+  * **Exclusão de prompt mais segura** — A confirmação de exclusão agora avisa que os dados históricos serão removidos permanentemente, e um cartão de feedback redesenhado permite que você explique opcionalmente por que está excluindo, para que você saiba o que está abrindo mão antes de confirmar
 
 
 ## 03-10-2026
@@ -223,7 +223,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Aprimoramentos da experiência centrada na marca** — uma visualização em lista para marcas com colunas classificáveis, Gerenciamento de categorias com pesquisa e edição em linha, e um assistente de seleção e integração de URL principal aprimorado. Consulte [Experiência centrada na marca](/help/overview/quick-start.md#brand-centric-experience).
 * **[Tráfego agêntico](/help/dashboards/agentic-traffic.md) Suporte** — a taxonomia de bot foi expandida para incluir as variantes OAI-AdsBot e Google Action Agent.
 * **Otimizar na borda para o CDN gerenciada pela Adobe** — a configuração de um clique agora está disponível na interface do usuário para clientes da [CDN do Fastly no AEM Cloud Service](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md).
-* **Extensão do Chrome para o [Validador da &#x200B;](/help/dashboards/optimize-at-edge/overview.md)otimização na borda** — liberada uma extensão para validar o roteamento, verificar cabeçalhos de failover e verificar o desvio de tráfego humano.
+* **Extensão do Chrome para o [Validador da ](/help/dashboards/optimize-at-edge/overview.md)otimização na borda** — liberada uma extensão para validar o roteamento, verificar cabeçalhos de failover e verificar o desvio de tráfego humano.
 * **AI Content Visibility Checker** — extensão atualizada com caminhos de ação mais claros, próximas etapas guiadas, relatórios baixáveis e insights compartilháveis.
 * **[Oportunidade para a Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md)** — exporte recomendações como PDFs estruturados com referências de desempenho e indicadores visuais.
 
@@ -325,7 +325,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Oportunidades de otimização no nível do URL** — indicadores visuais no [Inspetor de URL](/help/dashboards/url-inspector.md) exibem URLs com oportunidades de otimização, e uma caixa de diálogo Detalhes do URL fornece insights mais detalhados.
 * **Integração avançada de &quot;Outros BYOCDN&quot;** — suporte expandido para qualquer configuração de CDN de cliente. Consulte [Outro (upload manual)](/help/overview/log-forwarding/other.md).
 * **Contagens de execuções nos Detalhes do URL** — visualize as contagens de execuções tanto para tópicos quanto para prompts na caixa de diálogo Detalhes do URL do [Inspetor de URL](/help/dashboards/url-inspector.md).
-* **Agentes exclusivos nos [Insights de &#x200B;](/help/dashboards/agentic-traffic.md)Tráfego agêntico** — uma nova coluna Agentes exclusivos exibe as contagens e os nomes dos agentes por meio de popovers.
+* **Agentes exclusivos nos [Insights de ](/help/dashboards/agentic-traffic.md)Tráfego agêntico** — uma nova coluna Agentes exclusivos exibe as contagens e os nomes dos agentes por meio de popovers.
 * **Suporte ao modo de IA do Google na Alemanha** — o rastreamento de [Presença da marca](/help/dashboards/brand-visibility-overview.md) agora inclui suporte ao modo de IA do Google na Alemanha.
 * **Exportação aprimorada de Presença da marca** — a exportação de Insights de dados agora inclui dados de tendência para Pontuação de visibilidade, Menções e Citações próprias. Ver [Visão geral da visibilidade da marca](/help/dashboards/brand-visibility-overview.md).
 * **Adicionados popovers com justificativas dos tópicos** — popovers explicam por que os tópicos são populares ou categorizados de maneiras específicas. Ver [Gerenciamento de prompts](/help/dashboards/prompt-management.md).
@@ -358,7 +358,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 
 **Novidades:**
 
-* **[Página de &#x200B;](/help/dashboards/dashboards-overview.md)visão geral** — uma visualização de alto nível dos insights, com navegação direta, compartilhável e exportável para PDF.
+* **[Página de ](/help/dashboards/dashboards-overview.md)visão geral** — uma visualização de alto nível dos insights, com navegação direta, compartilhável e exportável para PDF.
 * Aprimoramento da **[Configuração do cliente](/help/dashboards/customer-configuration.md)** — exibe todos os prompts (adicionados pelo usuário e gerados automaticamente) como Tópicos centralizados e rastreamento de prompts.
 * **Execuções agregadas de prompts** — exibidas no nível de Tópicos para uma visualização mais clara dos tópicos executados com frequência. Consulte [Gerenciamento de prompts](/help/dashboards/prompt-management.md).
 * **Melhorias de acessibilidade** — várias melhorias foram feitas para melhorar a acessibilidade.
