@@ -26,15 +26,33 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: ht
-source-wordcount: '3369'
-ht-degree: 100%
+source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
+workflow-type: tm+mt
+source-wordcount: '3516'
+ht-degree: 96%
 ---
 
 # Notas de versão
 
 O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhorias e correções de erros. Consulte as notas de lançamento abaixo para saber o que mudou em cada versão.
+
+## 2026-10-23
+
+**Novidades:**
+
+* **Biblioteca de prompts**
+  * **Tags personalizadas para clientes pagantes** - As tags personalizadas na Biblioteca de Prompts agora estão disponíveis para todos os clientes pagantes da Adobe Brand Visibility, para que você possa marcar prompts para organizar grandes bibliotecas de prompts em torno de sua própria taxonomia.
+* **Oportunidades e espaço de trabalho de oportunidades**
+  * **Notificações de conclusão do experimento** - Na Workspace da oportunidade, você agora é notificado quando um experimento é concluído, com um link direto para os resultados, portanto, não é necessário continuar verificando.
+
+## Correções de erros
+
+* Correção de hierarquias de tags aninhadas em arquivos CSV da Biblioteca de Prompts que estavam sendo corrompidos pela codificação da planilha.
+* Corrigido o inspetor de URL que usava a marca errada para solicitações de sites regionais que compartilhavam um nome de host.
+* Corrigidas as oportunidades de Resumo que exibiam filtragem e contagens incorretas de URL de alto potencial e removidas o limite de exibição da lista. Os limites de implantação e reversão agora contam URLs exclusivos.
+* Correção de sugestões revertidas no Workspace de oportunidade que retornavam incorretamente ao status Fixo.
+* Várias correções de localização.
+
 
 ## 09-10-2026
 
@@ -223,7 +241,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Aprimoramentos da experiência centrada na marca** — uma visualização em lista para marcas com colunas classificáveis, Gerenciamento de categorias com pesquisa e edição em linha, e um assistente de seleção e integração de URL principal aprimorado. Consulte [Experiência centrada na marca](/help/overview/quick-start.md#brand-centric-experience).
 * **[Tráfego agêntico](/help/dashboards/agentic-traffic.md) Suporte** — a taxonomia de bot foi expandida para incluir as variantes OAI-AdsBot e Google Action Agent.
 * **Otimizar na borda para o CDN gerenciada pela Adobe** — a configuração de um clique agora está disponível na interface do usuário para clientes da [CDN do Fastly no AEM Cloud Service](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md).
-* **Extensão do Chrome para o [Validador da ](/help/dashboards/optimize-at-edge/overview.md)otimização na borda** — liberada uma extensão para validar o roteamento, verificar cabeçalhos de failover e verificar o desvio de tráfego humano.
+* **Extensão do Chrome para o [Validador da &#x200B;](/help/dashboards/optimize-at-edge/overview.md)otimização na borda** — liberada uma extensão para validar o roteamento, verificar cabeçalhos de failover e verificar o desvio de tráfego humano.
 * **AI Content Visibility Checker** — extensão atualizada com caminhos de ação mais claros, próximas etapas guiadas, relatórios baixáveis e insights compartilháveis.
 * **[Oportunidade para a Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md)** — exporte recomendações como PDFs estruturados com referências de desempenho e indicadores visuais.
 
@@ -325,7 +343,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Oportunidades de otimização no nível do URL** — indicadores visuais no [Inspetor de URL](/help/dashboards/url-inspector.md) exibem URLs com oportunidades de otimização, e uma caixa de diálogo Detalhes do URL fornece insights mais detalhados.
 * **Integração avançada de &quot;Outros BYOCDN&quot;** — suporte expandido para qualquer configuração de CDN de cliente. Consulte [Outro (upload manual)](/help/overview/log-forwarding/other.md).
 * **Contagens de execuções nos Detalhes do URL** — visualize as contagens de execuções tanto para tópicos quanto para prompts na caixa de diálogo Detalhes do URL do [Inspetor de URL](/help/dashboards/url-inspector.md).
-* **Agentes exclusivos nos [Insights de ](/help/dashboards/agentic-traffic.md)Tráfego agêntico** — uma nova coluna Agentes exclusivos exibe as contagens e os nomes dos agentes por meio de popovers.
+* **Agentes exclusivos nos [Insights de &#x200B;](/help/dashboards/agentic-traffic.md)Tráfego agêntico** — uma nova coluna Agentes exclusivos exibe as contagens e os nomes dos agentes por meio de popovers.
 * **Suporte ao modo de IA do Google na Alemanha** — o rastreamento de [Presença da marca](/help/dashboards/brand-visibility-overview.md) agora inclui suporte ao modo de IA do Google na Alemanha.
 * **Exportação aprimorada de Presença da marca** — a exportação de Insights de dados agora inclui dados de tendência para Pontuação de visibilidade, Menções e Citações próprias. Ver [Visão geral da visibilidade da marca](/help/dashboards/brand-visibility-overview.md).
 * **Adicionados popovers com justificativas dos tópicos** — popovers explicam por que os tópicos são populares ou categorizados de maneiras específicas. Ver [Gerenciamento de prompts](/help/dashboards/prompt-management.md).
@@ -358,7 +376,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 
 **Novidades:**
 
-* **[Página de ](/help/dashboards/dashboards-overview.md)visão geral** — uma visualização de alto nível dos insights, com navegação direta, compartilhável e exportável para PDF.
+* **[Página de &#x200B;](/help/dashboards/dashboards-overview.md)visão geral** — uma visualização de alto nível dos insights, com navegação direta, compartilhável e exportável para PDF.
 * Aprimoramento da **[Configuração do cliente](/help/dashboards/customer-configuration.md)** — exibe todos os prompts (adicionados pelo usuário e gerados automaticamente) como Tópicos centralizados e rastreamento de prompts.
 * **Execuções agregadas de prompts** — exibidas no nível de Tópicos para uma visualização mais clara dos tópicos executados com frequência. Consulte [Gerenciamento de prompts](/help/dashboards/prompt-management.md).
 * **Melhorias de acessibilidade** — várias melhorias foram feitas para melhorar a acessibilidade.
