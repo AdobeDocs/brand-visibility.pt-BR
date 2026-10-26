@@ -26,15 +26,33 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: ht
-source-wordcount: '3369'
-ht-degree: 100%
+source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
+workflow-type: tm+mt
+source-wordcount: '3516'
+ht-degree: 96%
 ---
 
 # Notas de versão
 
 O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhorias e correções de erros. Consulte as notas de lançamento abaixo para saber o que mudou em cada versão.
+
+## 2026-10-23
+
+**Novidades:**
+
+* **Biblioteca de prompts**
+  * **Tags personalizadas para clientes pagantes** - As tags personalizadas na Biblioteca de Prompts agora estão disponíveis para todos os clientes pagantes da Adobe Brand Visibility, para que você possa marcar prompts para organizar grandes bibliotecas de prompts em torno de sua própria taxonomia.
+* **Oportunidades e espaço de trabalho de oportunidades**
+  * **Notificações de conclusão do experimento** - Na Workspace da oportunidade, você agora é notificado quando um experimento é concluído, com um link direto para os resultados, portanto, não é necessário continuar verificando.
+
+## Correções de erros
+
+* Correção de hierarquias de tags aninhadas em arquivos CSV da Biblioteca de Prompts que estavam sendo corrompidos pela codificação da planilha.
+* Corrigido o inspetor de URL que usava a marca errada para solicitações de sites regionais que compartilhavam um nome de host.
+* Corrigidas as oportunidades de Resumo que exibiam filtragem e contagens incorretas de URL de alto potencial e removidas o limite de exibição da lista. Os limites de implantação e reversão agora contam URLs exclusivos.
+* Correção de sugestões revertidas no Workspace de oportunidade que retornavam incorretamente ao status Fixo.
+* Várias correções de localização.
+
 
 ## 09-10-2026
 
