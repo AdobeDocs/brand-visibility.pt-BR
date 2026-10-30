@@ -19,7 +19,7 @@ Para os tipos de oportunidade compatíveis, como **Recuperar Visibilidade do con
 1. Compara resultados antes e depois da otimização.
 1. Gera uma análise de impacto no espaço de trabalho Oportunidade.
 
-Este fluxo de trabalho fornece uma experiência de otimização completa, da recomendação ao impacto mensurável, com o mínimo de esforço manual. [Exibir apresentação de demonstração](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
+Este fluxo de trabalho fornece uma experiência de otimização completa, da recomendação ao impacto mensurável, com o mínimo de esforço manual. [Exibir apresentação de demonstração](https://experienceleague.adobe.com/pt-br/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
 
 ![Cartão de estratégia no espaço de trabalho Oportunidade mostrando os principais resultados e o processo de otimização para uma estratégia Recuperar visibilidade do conteúdo concluída](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 
