@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 84fb5f9c8c30ef1d8f781350e8891b17b62c46bf
+source-git-commit: ba8633ee723c87e2a36d0f6e25f9ff47fc425353
 workflow-type: tm+mt
-source-wordcount: '1365'
+source-wordcount: '1366'
 ht-degree: 83%
 ---
 
@@ -91,11 +91,9 @@ Para garantir que o Adobe Brand Visibility possa acessar seu conteúdo voltado p
 
 #### Solução de problemas de acesso
 
-Se a visibilidade do conteúdo parecer baixa no painel ou se as recomendações esperadas estiverem ausentes, verifique se o Adobe Brand Visibility tem acesso às suas páginas direcionadas ao público.
+Se a visibilidade do conteúdo parecer baixa no painel ou se as recomendações esperadas estiverem ausentes, verifique se o Adobe Brand Visibility tem acesso às suas páginas direcionadas ao público.O acesso restrito é uma causa comum de indexação incompleta e pode afetar recursos como oportunidades de perguntas frequentes, verificação de fatos de declarações de marca e recomendações de conteúdo.
 
-O acesso restrito é uma causa comum de indexação incompleta e pode afetar recursos como oportunidades de perguntas frequentes, verificação de fatos de declarações de marca e recomendações de conteúdo.
-
-Verifique se o agente de usuário `Spacecat/1.0` e os endereços IP listados acima são permitidos pelas configurações de controle de acesso aplicáveis do site.
+Além disso, verifique se o agente de usuário `Spacecat/1.0` e os endereços IP listados acima são permitidos pelas configurações de controle de acesso aplicáveis do site.
 
 ## Etapa 1: integrar o nome da sua marca e o domínio {#step-1-onboard-your-domain}
 
