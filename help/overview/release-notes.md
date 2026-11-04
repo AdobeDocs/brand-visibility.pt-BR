@@ -26,15 +26,37 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
-workflow-type: ht
-source-wordcount: '3516'
-ht-degree: 100%
+source-git-commit: fa5546de3f373966eb0ec4086c2abaa2637b4974
+workflow-type: tm+mt
+source-wordcount: '3779'
+ht-degree: 93%
 ---
 
 # Notas de versão
 
 O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhorias e correções de erros. Consulte as notas de lançamento abaixo para saber o que mudou em cada versão.
+
+## 2026-10-30
+
+**Novidades:**
+
+* **Visão geral**
+  * Uma página de Introdução dedicada agora reúne o progresso da configuração e a biblioteca de tutoriais, substituindo o banner de configuração na Visão geral, para que você possa rastrear a configuração e encontrar tutoriais em um único local.
+* **Biblioteca de prompts**
+  * **Importações de CSV rastreadas** - As importações de CSV solicitadas agora são executadas como um trabalho em segundo plano rastreado para cada organização, e as importações aceitas anteriormente podem ser recuperadas, de modo que as importações aceitas não são perdidas no meio do caminho.
+  * **Categorias opcionais** - As categorias agora são opcionais ao adicionar, editar e importar prompts, portanto, você pode adicionar prompts sem atribuir um primeiro.
+* **Estratégia de prompt**
+  * **Cartão de alinhamento de intenção de tópico reprojetado** - O cartão agora mostra requisitos de dados mínimos e mais avaliações de lacuna acionáveis, com detalhamentos para as solicitações por trás de cada resultado, para que você possa ver por que um tópico classifica da maneira como ele faz e o que adicionar.
+* **Workspace de oportunidade**
+  * **Relatórios de experimento estendidos** - Os relatórios de experimento agora mostram o progresso das extensões de medição automáticas, com relatórios selecionáveis, resultados específicos da janela e exportação de PDF.
+  * **Prompts aprimorados CSV** - Agora você pode baixar todos os prompts aprimorados como um CSV dos relatórios de desempenho, para que possa analisá-los ou reutilizá-los fora do aplicativo.
+  * **Medição de impacto para sumário e resumos** - Na Opportunity Workspace, o mecanismo de medição de impacto agora mede as otimizações de sumário e resumos, rastreando alterações na taxa de citação após a implantação para que você possa ver se essas otimizações estão melhorando a visibilidade da IA.
+
+## Correções de erros
+
+* A Visibilidade de IA fixa é exibida como uma porcentagem ou uma parte das pontuações de outros modelos; agora é exibida como uma pontuação de 0 a 100 com alterações em pontos.
+* Correção de uma falha ao criar uma tag dentro de Adicionar prompts na Biblioteca de prompts.
+* Várias correções de localização.
 
 ## 23-10-2026
 
@@ -42,7 +64,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 
 * **Biblioteca de prompts**
   * **Tags personalizadas para clientes pagantes** — as tags personalizadas na Biblioteca de Prompts agora estão disponíveis para todos os clientes pagantes do Adobe Brand Visibility, para que você possa marcar prompts para organizar grandes bibliotecas de prompts em torno de sua própria taxonomia.
-* **Oportunidades e espaço de trabalho de oportunidades**
+* **Oportunidades e espaço de trabalho da oportunidade**
   * **Notificações de conclusão de experimento** — no Espaço de trabalho de oportunidades, agora você é notificado quando um experimento é concluído, com um link direto para os resultados, para que você não precise ficar verificando.
 
 ## Correções de erros
@@ -133,7 +155,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 
   * Exportação de oportunidades de conteúdo em CSV – as seções de oportunidades de Perguntas frequentes, Legibilidade, Resumo e Índice agora exportam arquivos CSV no nível de sugestão, para que você possa analisar ou compartilhar recomendações fora do aplicativo.
 
-**Correções de erros:**
+**Correções de erros**
 
 * Correção de um problema em que a alternância de organizações podia mostrar brevemente os dados da organização errada.
 
@@ -156,7 +178,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Tags personalizadas em acesso antecipado para clientes pagantes** — as tags personalizadas com operações em massa permitem que os clientes pagantes organizem grandes bibliotecas de prompts em torno de sua própria taxonomia, em vez das categorias padrão da ferramenta.
 * **Filtro de seleção múltipla de plataformas no tráfego agêntico e de referência** – Filtre por mais de uma plataforma de uma vez em ambos os painéis.
 
-**Correções de erros**
+**Correções de erros:**
 
 * Correção de problemas de localização de Alegações da marca.
 
