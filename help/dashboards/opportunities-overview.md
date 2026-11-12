@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
 workflow-type: tm+mt
-source-wordcount: '1343'
-ht-degree: 100%
+source-wordcount: '1431'
+ht-degree: 93%
 ---
 
 # Oportunidades de otimização
@@ -69,6 +69,7 @@ Apresentamos abaixo uma tabela de oportunidades aceitas no momento:
 | [Análise de Visibilidade e Reputação de citações de fontes da Web](/help/dashboards/opportunities/cited-sentiment-analysis.md) | Canais externos, redes sociais e comunidade | Analisa as páginas da Web que os mecanismos de IA mais citam para o conjunto de prompts de Presença da marca. Verifica se essas páginas representam sua marca de forma completa e favorável e onde você pode corrigir, fortalecer ou ganhar citações. Revisa menções de marca, participação de voz e temas recorrentes nas páginas citadas de maior autoridade. | Revise as recomendações priorizadas para fortalecer como sua marca aparece nas páginas que a IA cita, com ações sugeridas e as equipes responsáveis. |
 | [Enriquecer catálogo de produtos (Beta)](/help/dashboards/opportunities/enrich-product-catalog.md) | Conteúdo (no local), Adobe Commerce | Identifica os produtos do catálogo do Commerce cujos nomes ou descrições são muito genéricos, tecnicamente densos ou ambíguos para serem interpretados pelos LLMs. Mostra PDPs avaliados, contexto de tráfego agêntico e enriquecimentos narrativos gerados por IA. | Revise e edite os nomes e as descrições de produtos propostos e implante otimizações para publicar atualizações diretamente no catálogo do Adobe Commerce (com reversão de Sugestões corrigidas). |
 | [Enriquecer páginas de detalhes do produto](/help/dashboards/opportunities/enrich-product-detail-pages.md) | GEO técnica, Adobe Commerce | Para as vitrines do Adobe Commerce, compara os dados completos do catálogo ao que os agentes de IA podem acessar em cada página de detalhes do produto; mostra PDPs em que as variantes, as especificações, os atributos e os campos de catálogo relacionados estão ausentes no HTML visível para agentes, priorizados pelo tráfego agêntico. | Destaca informações recuperáveis do catálogo que estão ausentes na visualização dos agentes e explica por que elas são importantes para a descoberta de produtos orientada por LLMs; implante com o Otimizar na borda para disponibilizar um instantâneo do HTML totalmente pré-renderizado e compatível com IA para o tráfego agêntico na borda da CDN, permitindo que os agentes recebam um contexto avançado de produtos do seu catálogo sem alterações no CMS ou no catálogo. |
+| [Marcas H1 e Meta (Beta)](/help/dashboards/opportunities/h1-meta-tags.md) | Conteúdo (no local) | Identifica as páginas com mais espaço para aprimoramento relacionado ao cabeçalho H1. Ele verifica vários aspectos, como: título da página, metadescrição, tags ausentes, tags muito longas ou muito curtas, falta de uma palavra-chave primária ou páginas que incluem vários H1s. Mostra URLs afetados, classificações atuais e tráfego de agente. | Revise e edite as substituições de H1, título e metadescrição geradas pela IA e implante-as na origem no AEM as a Cloud Service ou Edge Delivery Services. |
 
 ## Espaço de trabalho Oportunidade
 
