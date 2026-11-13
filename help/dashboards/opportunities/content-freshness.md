@@ -19,17 +19,15 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8205d09a1e7ea90d58653c10f418976e2c3fc0aa
+source-git-commit: a21d531c6f1d460368819b3f6610006208b0fbea
 workflow-type: tm+mt
-source-wordcount: '1396'
+source-wordcount: '1443'
 ht-degree: 0%
 ---
 
 # Conteúdo atualizado
 
-## Por que a atualização do conteúdo é importante
-
-Os mecanismos de pesquisa e os mecanismos de resposta de IA favorecem o conteúdo atual. Quando uma postagem de blog informativa dura meses sem ser atualizada, ela pode escorregar nas classificações de pesquisa, ser citada com menos frequência em respostas geradas por IA e enviar menos tráfegos de referência para o seu site. Atualização de conteúdo encontra suas publicações desatualizadas de blog informativo e fornece a cada uma delas uma atualização com melhorias GEO, como incluir a palavra-chave target e um link de produto relevante, sem alterar o que a publicação diz. Ele é compatível com SEO (classificação na pesquisa tradicional) e GEO (otimização gerativa de mecanismo: ser citado por mecanismos de resposta de IA).
+Os mecanismos de pesquisa e os mecanismos de resposta de IA favorecem o conteúdo atual. Quando uma postagem de blog informativa dura meses sem ser atualizada, ela pode escorregar nas classificações de pesquisa, ser citada com menos frequência em respostas geradas por IA e enviar menos tráfegos de referência para o seu site. Atualização de conteúdo encontra suas publicações desatualizadas de blog informativo e fornece a cada uma delas uma atualização com melhorias GEO, por exemplo, incluindo a palavra-chave target e um link de produto relevante, sem alterar o significado da publicação. Ele é compatível com SEO (classificação na pesquisa tradicional) e GEO (otimização gerativa de mecanismo: ser citado por mecanismos de resposta de IA).
 
 ## Requisitos para usar a frescura do conteúdo
 
@@ -41,35 +39,39 @@ A Atualização de conteúdo está disponível atualmente para clientes que aten
 
 Esses requisitos determinam a qualificação para a atualização do conteúdo. Em um site elegível, as sugestões se concentram nas páginas de blog informativas, conforme descrito abaixo.
 
-## Em quais páginas estamos focados
+>[!NOTE]
+>
+>A implantação está disponível somente para sugestões qualificadas em sites configurados para implantação do Adobe Experience Manager as a Cloud Service. Você deve ter as permissões necessárias para atualizar o conteúdo afetado.
 
-O ABV classifica as páginas do site por intenção de pesquisa, de modo que o esforço vai para onde tem mais impacto. A novidade de conteúdo foca em páginas informativas de blogs: publicações escritas para responder a uma pergunta ou explicar um tópico. Essas são as páginas que as pessoas e os mecanismos de resposta de IA procuram para obter informações, portanto, mantê-las atualizadas é mais importante para oferecer visibilidade. Páginas de produto, páginas de aterrissagem e páginas de utilitários, como listas de autor e categoria, não estão incluídas.
+## Quais páginas são o foco principal
 
-## Como decidimos que uma página está desatualizada
+O Adobe Brand Visibility classifica as páginas do site por intenção de pesquisa, de modo que o esforço vai para onde tem mais impacto. A novidade de conteúdo foca em páginas informativas de blogs: publicações escritas para responder a uma pergunta ou explicar um tópico. Essas são as páginas que as pessoas e os mecanismos de resposta de IA procuram para obter informações, portanto, mantê-las atualizadas é importante para a visibilidade. Páginas de produto, páginas de aterrissagem e páginas de utilitários, como listas de autor e categoria, não estão incluídas.
 
-1. **Localizar a última atualização real.** O ABV lê vários sinais de &quot;última atualização&quot; que seu site publica para determinar a data mais confiável:
-   - Datas na própria página: dados estruturados (schema.org dateModified), metatags e datas &quot;Atualizado em&quot; visíveis no corpo da publicação. Datas em barras laterais, listas de publicações relacionadas e rodapés são ignoradas.
+## Como uma página desatualizada é selecionada para otimização?
+
+1. **Localizar a última atualização real.** O Adobe Brand Visibility lê vários sinais de &quot;última atualização&quot; que seu site publica para determinar a data mais confiável:
+   - Datas na própria página: dados estruturados (schema.org dateModified), metatags e datas &quot;Atualizado em&quot; visíveis no corpo da publicação. Datas em barras laterais, listas de postagens relacionadas e rodapés são ignoradas.
    - A data da última modificação relatada pelo servidor Web.
    - A data lastmod no mapa de site XML.
 
-   O ABV usa a fonte mais confiável disponível. Se essa fonte mostrar mais de uma data, a mais antiga será usada, de modo que um pequeno ajuste em outro lugar da página não ocultará o conteúdo desatualizado. Se uma página exibir somente sua data de publicação original, essa data será usada.
+   O Adobe Brand Visibility usa a fonte mais confiável disponível. Se essa fonte mostrar mais de uma data, a mais antiga será usada, de modo que um pequeno ajuste em outro lugar da página não ocultará o conteúdo desatualizado. Se uma página exibir somente sua data de publicação original, essa data será usada.
 2. **Ignorar republicações em todo o site.** Quando a maioria do site parece ter sido atualizada de uma só vez (pelo menos 70% das páginas no mapa do site na mesma janela de 30 dias), isso geralmente significa uma republicação ou migração do CMS em vez de atualizações de conteúdo reais. Nesse caso, as datas do servidor e do mapa do site são reservadas, de modo que uma republicação em massa não pode fazer com que páginas desatualizadas pareçam novas.
 3. **Sinalizar páginas desatualizadas.** Uma página é considerada desatualizada quando sua última atualização real tem mais de 90 dias. Páginas sem data não são sinalizadas, a menos que uma republicação em todo o site apague suas datas. Essas páginas ainda estão sinalizadas para serem revisadas.
-4. **Escolha o que atualizar.** O ABV atualiza o parágrafo de abertura da publicação, que define o contexto para leitores, mecanismos de pesquisa e mecanismos de resposta de IA.
+4. **Escolha o que atualizar.** O Adobe Brand Visibility atualiza o parágrafo de abertura da publicação, que define o contexto para leitores, mecanismos de pesquisa e mecanismos de resposta de IA.
 
 ## O que molda cada atualização
 
-- **Palavra-chave primária:** a ABV agrupa suas páginas em clusters de tópicos com base nas pesquisas fornecidas. O cluster ao qual uma publicação pertence fornece sua palavra-chave primária, de modo que a atualização reforça o tópico para o qual a página já é relevante. Os nomes de marca (seus concorrentes) e os termos de baixa qualidade são filtrados. Se uma publicação não pertencer a um cluster de tópicos, ela será ignorada em vez de receber uma palavra-chave adivinhada.
+- **Palavra-chave primária:** o Adobe Brand Visibility agrupa suas páginas em clusters de tópicos com base nas pesquisas fornecidas. O cluster ao qual uma publicação pertence fornece sua palavra-chave primária, de modo que a atualização reforça o tópico para o qual a página já é relevante. Os nomes de marca (sua marca ou de seu concorrente) e os termos de baixa qualidade são filtrados. Se uma publicação não pertencer a um cluster de tópicos, ela será ignorada em vez de receber uma palavra-chave adivinhada.
 - **Tentativa de pesquisa:** nas páginas de conversão, como produtos e páginas de aterrissagem, um parágrafo de abertura atualizado não é o que move a agulha, portanto, essas páginas não são atualizadas. A novidade de conteúdo se concentra em páginas de blog informativas. Lá, o conteúdo atual corresponde ao que os pesquisadores e os mecanismos de resposta de IA esperam e o link do produto adicionado orienta os leitores sobre as páginas que convertem.
-- **Link interno do produto:** O ABV adiciona um link do parágrafo atualizado a uma de suas páginas de produto ou serviço relevantes, conectando conteúdo informativo às páginas que convertem. Ele escolhe o link com base no ajuste do tópico primeiro, depois no valor comercial e na demanda de pesquisa e, em seguida, na naturalidade com que o link é exibido na sentença. Se o parágrafo já vincular a uma página de produto adequada, esse link será mantido. Cada link é rotulado como relevante ou precisa ser revisado.
+- **Link interno do produto:** O Adobe Brand Visibility adiciona um link do parágrafo atualizado a uma de suas páginas de produto ou serviço relevantes, conectando conteúdo informativo às páginas que convertem. Ele escolhe o link com base no ajuste do tópico primeiro, depois no valor comercial e na demanda de pesquisa e, em seguida, na naturalidade com que o link é exibido na sentença. Se o parágrafo já vincular a uma página de produto adequada, esse link será mantido. Cada link é rotulado como relevante ou precisa ser revisado.
 
-## O que você ganha
+## O que é entregue
 
 Um parágrafo de abertura atualizado que mantém suas frases, voz, comprimento, fatos e links existentes e adiciona apenas a palavra-chave primária e o link do produto. As diretrizes da marca são seguidas quando elas são fornecidas e o idioma que você já usa nunca é tratado como um problema.
 
-Cada atualização é revisada automaticamente antes de você visualizá-la. Ele deve ser seguro, consistente com os fatos no original, sobre o tópico e manter todos os links originais. Ele também é pontuado no uso de palavras-chave, qualidade de escrita, fidelidade ao original e ajuste de link. Uma atualização que ficar aquém do necessário recebe mais uma tentativa. Cada sugestão mostra:
+Cada atualização é revisada automaticamente antes de você visualizá-la. Ele deve ser seguro, consistente com os fatos no original, sobre o tópico e manter todos os seus links originais. Ele também é pontuado no uso de palavras-chave, qualidade de escrita, fidelidade ao original e ajuste de link. Uma atualização que ficar aquém do necessário recebe mais uma tentativa. Cada sugestão mostra:
 
-- Uma camada de qualidade: **Autofix-ready** (pronta para implantar como está) ou **Precisa de revisão** (vale a pena dar uma olhada rápida antes da implantação). Atualizações que não atendem à barra de qualidade nunca são mostradas. Uma sugestão está pronta para correção automática somente quando seu link de produto é relevante e sua pontuação é a principal em cada medida. Uma sugestão sem um link de produto pode chegar a Necessidades de revisão, no máximo.
+- Uma camada de qualidade: **Autofix-ready** (pronta para implantar como está) ou **Precisa de revisão** (vale a pena conferir antes de implantar). Atualizações que não atendem à barra de qualidade nunca são mostradas. Uma sugestão é &quot;pronta para correção automática&quot; somente quando seu link de produto é relevante e sua pontuação é a principal em cada medida. Uma sugestão sem um link do produto pode chegar a &quot;Precisa de revisão&quot; no máximo.
 - O link do produto e seu rótulo (relevante ou necessita de revisão).
 - A palavra-chave primária e a classificação de pesquisa atual da página para ela.
 
@@ -77,8 +79,10 @@ As sugestões são priorizadas pela demanda de pesquisa para o tópico (o mais a
 
 ## Revisar e implantar
 
+Para cada sugestão, é possível:
+
 - **Editar antes de implantar:** é possível ajustar o parágrafo atualizado antes de implantá-lo. Sua edição é salva junto com a sugestão original. Para proteger o site, uma edição pode conter somente texto e os links sugeridos. A implantação permanece desativada para uma edição que não pode ser aplicada com segurança, por exemplo, quando é muito longa, contém outra formatação ou a sugestão foi gerada novamente desde que você fez a edição.
-- **Implantar no AEM as a Cloud Service:** as sugestões de revisão Pronta para Autocorreção e Necessita podem ser implantadas. O ABV faz a menor alteração possível no AEM, testa-a em uma cópia do site e confirma que o texto atualizado é exibido na página renderizada antes de aplicá-lo ao site ativo.
+- **Implantar no AEM as a Cloud Service:** as sugestões &quot;Autofix-ready&quot; e &quot;Precisa de revisão&quot; podem ser implantadas. O Adobe Brand Visibility faz a menor alteração possível no AEM, testa-a em uma cópia do site e confirma que o texto atualizado é exibido na página renderizada antes de aplicá-lo ao site que está no ar.
 
 ## Implantação da otimização
 
@@ -91,9 +95,9 @@ A implantação está disponível somente para sugestões qualificadas em sites 
 3. Revise as atualizações selecionadas na caixa de diálogo de revisão da implantação.
 4. Selecione **Implantar na origem** para enviar as atualizações.
 
-> **Nota**
+>[!NOTE]
 >
-> Implantar uma otimização de atualização de conteúdo atualiza o ambiente de criação do AEM. Ele não publica automaticamente as alterações no site que está ativo.
+>Implantar uma otimização de atualização de conteúdo atualiza o ambiente de criação do AEM. Ele não publica automaticamente as alterações no site que está ativo.
 
 ### Revisão das alterações no AEM
 
