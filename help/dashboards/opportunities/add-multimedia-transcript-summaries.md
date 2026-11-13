@@ -25,17 +25,13 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3ac176f6fb8f593a826b2bc721f8c3b0fadee327
 workflow-type: tm+mt
-source-wordcount: '779'
+source-wordcount: '744'
 ht-degree: 100%
 ---
 
 # Adicionar resumos de transcrições de multimídia
-
->[!NOTE]
->
-> **Acesso antecipado** — Adicionar resumos de transcrições de multimídia está disponível no Acesso Antecipado. A disponibilidade, a elegibilidade e partes do fluxo de trabalho podem mudar à medida que o recurso amadurece. Entre em contato com a equipe de contas da Adobe em caso de dúvidas sobre o acesso.
 
 A oportunidade Adicionar resumos de transcrição de multimídia identifica páginas em que informações importantes estão em vídeo ou outras mídias, sem transcrições ou resumos de texto curtos que os agentes de IA podem ler. Ela apresenta **resumos de transcrição gerados por IA** com base na mídia e no contexto da página ao redor. Ela ajuda a recuperar informações importantes da marca que, de outra forma, seriam perdidas, tornando o conteúdo multimídia compreensível para os agentes de IA.
 
