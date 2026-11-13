@@ -3,9 +3,9 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Impulsione sua marca com o Adobe Brand Visibility. Acompanhe menções, descubra insights e domine a pesquisa orientada por IA. Comece a otimizar agora mesmo para assumir o controle de sua visualização
 color: red
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 436cbb368799083eadcb0d6a75c42cbd4538d42d
 workflow-type: tm+mt
-source-wordcount: '236'
+source-wordcount: '238'
 ht-degree: 98%
 ---
 
@@ -42,6 +42,7 @@ ht-degree: 98%
     + [Adicionar resumos de transcrições de multimídia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
     + [Adicionar índice](/help/dashboards/opportunities/add-table-of-contents.md)
     + [Simplificar conteúdo complexo](/help/dashboards/opportunities/simplify-complex-content.md)
+    + [Conteúdo atualizado](/help/dashboards/opportunities/content-freshness.md)
     + [Análise da Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [Análise de visibilidade e reputação de fontes citadas no YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [Análise de visibilidade e reputação de fontes citadas no Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
