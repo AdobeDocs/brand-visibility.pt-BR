@@ -181,7 +181,7 @@ Abra o resumo para revisar sua especificação e o proprietário sugerido, e ins
 
 Se você tiver acesso ao Colaborador, poderá fornecer o resumo como contexto em um chat. Selecione **+** e **Anexar arquivo** para carregar o arquivo Markdown baixado se esse formato for aceito em seu ambiente; caso contrário, cole o texto resumido copiado. Peça ajuda ao Colaborador com um material de entrega, por exemplo: &quot;Use este resumo para elaborar uma resposta útil para a discussão&quot;. Analise sua saída e as regras relevantes da plataforma antes de tomar uma ação.
 
-Os recursos e formatos de arquivo disponíveis dependem do acesso e da configuração de sua organização. Esta é uma entrega manual: o upload de um resumo por si só não executa o trabalho ou atualiza seu status no Brand Visibility. Consulte [Introdução ao Chat do Colaborador](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+Os recursos e formatos de arquivo disponíveis dependem do acesso e da configuração de sua organização. Esta é uma entrega manual: o upload de um resumo por si só não executa o trabalho ou atualiza seu status no Brand Visibility. Consulte [Introdução ao Chat do Colaborador](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/ui-guide).
 
 **Por que o Reddit é importante para a pesquisa com IA?**
 
