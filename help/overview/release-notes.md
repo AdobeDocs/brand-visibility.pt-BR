@@ -26,15 +26,38 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fa5546de3f373966eb0ec4086c2abaa2637b4974
+source-git-commit: d0cf4452d13533465966189fc4593c63e7279357
 workflow-type: tm+mt
-source-wordcount: '3779'
-ht-degree: 93%
+source-wordcount: '4062'
+ht-degree: 87%
 ---
 
 # Notas de versão
 
 O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhorias e correções de erros. Consulte as notas de lançamento abaixo para saber o que mudou em cada versão.
+
+## 2026-11-20
+
+**Novidades:**
+
+* **Oportunidades**
+  * **Resumos de execução para oportunidades externas** - Recomendações externas para Reddit, YouTube e fontes citadas de terceiros agora vêm com resumos de execução que abrangem o que fazer e por que é importante com evidências de suporte para a Comunidade e a equipe de PR. Os resumos podem ser copiados ou baixados para compartilhar com as equipes que fazem o trabalho.
+  * **Oportunidade de atualização de conteúdo** - Atualize o conteúdo desatualizado com palavras-chave e links de destino para páginas de produtos relevantes e implante atualizações com a opção Otimizar na Source.
+  * **Oportunidade de H1 e metatags** - Otimize H1s, metatítulos e metatescrituras em torno de palavras-chave de destino para obter uma descoberta de conteúdo mais clara e implantar atualizações com a opção Otimizar na Source.
+* **Tráfego agêntico**
+  * **Rastreamento de agente pessoal** - Os clientes que usam o CDN gerenciado pela Adobe (Fastly) agora obtêm insights sobre o tráfego de agentes pessoais, incluindo o Agente ChatGPT e o Meta Muse, fornecendo visibilidade sobre quais páginas de site esses agentes acessam, volumes de tráfego e taxas de sucesso de solicitação para ajudar as marcas a entender a atividade do agente.
+* **Integrações**
+  * **Conexões mais fáceis do Analytics** - O Google Search Console e os fluxos de conexão do GA4 abrem guias de entrada de maneira confiável e fornecem erros de conexão mais claros.
+* **Biblioteca de Solicitações e Estratégia de Solicitações**
+  * **Recomendações específicas do mercado** - A Estratégia de solicitação agora agrupa e filtra sugestões por mercado de geração, mantém as decisões de aceitação/rejeição específicas do mercado onde houver suporte e alinha os blocos de integridade da Biblioteca de solicitações com o mercado selecionado.
+  * **Mercados padrão** - Os usuários com permissões de configuração de marca podem iniciar um mercado padrão, que abre automaticamente, a menos que um mercado diferente seja explicitamente selecionado.
+* **Visibilidade de IA**
+  * **Visibilidade somente do site** - Os domínios qualificados podem excluir subdomínios das análises e exportações de Visibilidade de IA com suporte, com métricas somente de domínio raiz claramente rotuladas e escopos sem suporte explicados.
+  * **Exportações de tópico seletivo** - A visibilidade da IA, a comparação de mercado e a pesquisa de prompt agora permitem coletar tópicos entre páginas e exportar apenas os tópicos selecionados.
+
+## Correções de erros
+
+* Várias correções de localização.
 
 ## 2026-10-30
 
@@ -155,7 +178,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 
   * Exportação de oportunidades de conteúdo em CSV – as seções de oportunidades de Perguntas frequentes, Legibilidade, Resumo e Índice agora exportam arquivos CSV no nível de sugestão, para que você possa analisar ou compartilhar recomendações fora do aplicativo.
 
-**Correções de erros**
+**Correções de erros:**
 
 * Correção de um problema em que a alternância de organizações podia mostrar brevemente os dados da organização errada.
 
@@ -178,7 +201,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Tags personalizadas em acesso antecipado para clientes pagantes** — as tags personalizadas com operações em massa permitem que os clientes pagantes organizem grandes bibliotecas de prompts em torno de sua própria taxonomia, em vez das categorias padrão da ferramenta.
 * **Filtro de seleção múltipla de plataformas no tráfego agêntico e de referência** – Filtre por mais de uma plataforma de uma vez em ambos os painéis.
 
-**Correções de erros:**
+**Correções de erros**
 
 * Correção de problemas de localização de Alegações da marca.
 
@@ -190,7 +213,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Coluna Origem nas exportações em CSV da Biblioteca de prompts** — as exportações de prompts agora incluem o diretamente valor de origem subjacente, para que os clientes que fazem análises posteriores não precisem fazer referências cruzadas no aplicativo para saber de onde veio um prompt.
 * **Classificação de bot agêntico expandida** — vários bots recém-identificados agora são classificados, com “Pesquisa” mesclado em “Chatbots”, para que os relatórios de tráfego agêntico atribuam as visitas corretamente, em vez de agrupá-las em um bloco genérico.
 
-**Correções de erros:**
+**Correções de erros**
 
 * Correção de um problema na coluna “Mencionado” da Comparação de mercado, que sempre exibia uma contagem fixa em vez de mostrar as marcas com menções reais — os clientes estavam vendo dados enganosos sobre os concorrentes.
 * Correção de um problema que fazia o gráfico de sentimento da visão geral ser plotado com base na contagem de prompts em vez da contagem de menções.
