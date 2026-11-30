@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Impulsione sua marca com o Adobe Brand Visibility. Acompanhe menções, descubra insights e domine a pesquisa orientada por IA. Comece a otimizar agora mesmo para assumir o controle de sua visualização
 color: red
-source-git-commit: 436cbb368799083eadcb0d6a75c42cbd4538d42d
+source-git-commit: 2ca46fa9167d0a39c25f4f73915f33578efa831b
 workflow-type: tm+mt
-source-wordcount: '238'
-ht-degree: 98%
+source-wordcount: '250'
+ht-degree: 94%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -23,6 +23,10 @@ ht-degree: 98%
   + [Visão geral dos painéis](/help/dashboards/dashboards-overview.md)
   + [Visibilidade de IA](/help/dashboards/ai-visibility.md)
   + [Gerenciamento de prompts](/help/dashboards/prompt-management.md)
+  + [Painel de visão geral](/help/dashboards/overview-dashboard.md)
+  + ABV MCP{#mcp}
+    + [ABV MCP](/help/dashboards/abv-mcp.md)
+    + [Pergunte à ABV em ação](/help/dashboards/abv-mcp/ask-abv-in-action.md)
   + Brand Visibility{#brand-visibility}
     + [Visão geral do Brand Visibility](/help/dashboards/brand-visibility-overview.md)
     + [Presença da marca (viabilizado por Semrush)](/help/dashboards/brand-presence-semrush.md)
@@ -50,6 +54,7 @@ ht-degree: 98%
     + [Enriquecer catálogo de produtos](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Enriquecer páginas de detalhes do produto](/help/dashboards/opportunities/enrich-product-detail-pages.md)
     + [Tags H1 e Meta](/help/dashboards/opportunities/h1-meta-tags.md)
+  + [Visualizações personalizadas](/help/dashboards/custom-views.md)
   + [Gerenciamento de marcas](/help/dashboards/brands-management.md)
   + [Configuração do cliente](/help/dashboards/customer-configuration.md)
   + [Colaboração](/help/dashboards/collaboration.md)
