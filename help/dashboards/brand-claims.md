@@ -1,7 +1,7 @@
 ---
 title: Alegações da marca
 description: Saiba como as Reivindicações de marca no Adobe Brand Visibility revelam o que os sistemas de IA dizem sobre sua marca e as reivindicações de verificações de fatos em relação a evidências, para que você possa identificar percepções, priorizar reivindicações e agir.
-source-git-commit: 32edaa22039f2ef284f9ca010d3dc890f3c12231
+source-git-commit: 986d237443f7c1abc785db0c71624825d7277a18
 workflow-type: tm+mt
 source-wordcount: '3092'
 ht-degree: 11%
@@ -54,7 +54,7 @@ As alegações podem ser analisadas usando os seguintes sinais:
 
 Esses sinais ajudam a distinguir declarações individuais de percepções recorrentes que podem exigir atenção.
 
-### Como a Verificação de Fatos funciona {#how-fact-checking-works}
+## Como a Verificação de Fatos funciona {#how-fact-checking-works}
 
 A verificação de fatos ajuda você a entender se as declarações que os sistemas de IA fazem sobre sua marca são apoiadas por evidências.
 
