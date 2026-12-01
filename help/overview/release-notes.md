@@ -26,15 +26,28 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: d0cf4452d13533465966189fc4593c63e7279357
+source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
 workflow-type: tm+mt
-source-wordcount: '4062'
-ht-degree: 87%
+source-wordcount: '4344'
+ht-degree: 81%
 ---
 
 # Notas de versão
 
 O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhorias e correções de erros. Consulte as notas de lançamento abaixo para saber o que mudou em cada versão.
+
+## 2026-11-30
+
+**Novidades:**
+* **MCP e Perguntar ABV**
+  * **Servidor MCP ABV para clientes pagantes** - Conecte o Adobe Brand Visibility a assistentes externos de IA, como ChatGPT, Claude e Microsoft Copilot, para acessar insights do visibilidade da marca, analisar o desempenho em plataformas de IA, identificar oportunidades de otimização e realizar ações diretamente no assistente de IA de sua preferência.
+  * **Peça à ABV para pagar os clientes** - Apresentando um assistente de IA conversacional no produto que permite aos usuários explorar dados de visibilidade da marca, descobrir insights, entender impulsionadores de desempenho e identificar recomendações acionáveis usando linguagem natural. Os usuários também podem fazer upload de documentos, PDFs e imagens para fornecer contexto adicional para a análise. Salve as análises usadas com frequência como receitas privadas reutilizáveis solicitando que o assistente as salve e execute-as novamente por nome para simplificar os workflows de análise recorrentes.
+* **Página de Visão Geral Aprimorada**
+  * Um painel de Visão geral reprojetado ajuda os clientes a entender como sua marca está se saindo nas plataformas de IA, o que pode estar impulsionando as alterações de desempenho e onde se concentrar em seguida. Os clientes podem explorar as tendências do tráfego de referência ao lado de implantações de otimização e eventos de IA externos, investigar alterações de desempenho usando Pergunte à ABV e descobrir ações recomendadas com base em sua estratégia de prompt mais recente, declarações de marca e oportunidades de otimização.
+* **Painéis personalizados**
+  * Os clientes pagantes podem criar painéis personalizados que reúnem métricas entre presença da marca, sentimento, desempenho competitivo, tráfego agencial, tráfego de referência e oportunidades de otimização. Os clientes podem utilizar painéis pré-configurados ou criar os seus próprios com visualizações, dimensões, filtros e anotações de evento personalizáveis para atender às suas necessidades exclusivas de análise e relatórios.
+* **Verificação de fatos de Reivindicações de Marca**
+  * Identifique afirmações imprecisas ou enganosas feitas pelo ChatGPT sobre sua marca. A verificação de fatos valida automaticamente as solicitações contra conteúdo de propriedade da marca e fontes autorizadas de terceiros, fornece evidências de suporte e fornece recomendações de otimização no local e fora do local para solucionar imprecisões. Disponível para clientes pagantes.
 
 ## 2026-11-20
 
@@ -201,7 +214,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Tags personalizadas em acesso antecipado para clientes pagantes** — as tags personalizadas com operações em massa permitem que os clientes pagantes organizem grandes bibliotecas de prompts em torno de sua própria taxonomia, em vez das categorias padrão da ferramenta.
 * **Filtro de seleção múltipla de plataformas no tráfego agêntico e de referência** – Filtre por mais de uma plataforma de uma vez em ambos os painéis.
 
-**Correções de erros**
+**Correções de erros:**
 
 * Correção de problemas de localização de Alegações da marca.
 
@@ -213,7 +226,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 * **Coluna Origem nas exportações em CSV da Biblioteca de prompts** — as exportações de prompts agora incluem o diretamente valor de origem subjacente, para que os clientes que fazem análises posteriores não precisem fazer referências cruzadas no aplicativo para saber de onde veio um prompt.
 * **Classificação de bot agêntico expandida** — vários bots recém-identificados agora são classificados, com “Pesquisa” mesclado em “Chatbots”, para que os relatórios de tráfego agêntico atribuam as visitas corretamente, em vez de agrupá-las em um bloco genérico.
 
-**Correções de erros**
+**Correções de erros:**
 
 * Correção de um problema na coluna “Mencionado” da Comparação de mercado, que sempre exibia uma contagem fixa em vez de mostrar as marcas com menções reais — os clientes estavam vendo dados enganosos sobre os concorrentes.
 * Correção de um problema que fazia o gráfico de sentimento da visão geral ser plotado com base na contagem de prompts em vez da contagem de menções.
