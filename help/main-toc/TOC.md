@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Impulsione sua marca com o Adobe Brand Visibility. Acompanhe menções, descubra insights e domine a pesquisa orientada por IA. Comece a otimizar agora mesmo para assumir o controle de sua visualização
 color: red
-source-git-commit: 2ca46fa9167d0a39c25f4f73915f33578efa831b
+source-git-commit: 03ca32f620fbd22315e3787cee33efba59a6280c
 workflow-type: tm+mt
-source-wordcount: '250'
-ht-degree: 94%
+source-wordcount: '253'
+ht-degree: 93%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -82,6 +82,7 @@ ht-degree: 94%
   + [Controle de acesso](/help/dashboards/access-control.md)
   + [Integração do Adobe Analytics](/help/dashboards/adobe-analytics-integration.md)
   + [Integração do Google Analytics](/help/dashboards/google-analytics-integration.md)
+  + [Integração do Adobe Commerce](/help/dashboards/adobe-commerce-integration.md)
   + [Integração do Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md)
   + [Sugestões do Semrush](/help/dashboards/semrush-suggestions.md)
   + [Tentativas de citação](/help/dashboards/citation-attempt.md)
