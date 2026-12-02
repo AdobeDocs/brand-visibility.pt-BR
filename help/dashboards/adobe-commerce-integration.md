@@ -1,11 +1,11 @@
 ---
 title: Integração do Adobe Commerce
-description: Saiba como conectar a Adobe Commerce Cloud ou catálogo local, Adobe Commerce Optimizer ou de terceiros ao [!DNL Adobe Brand Visibility].
+description: Saiba como conectar a Adobe Commerce Cloud ou o catálogo local, [!DNL Adobe Commerce as a Cloud Service], Adobe Commerce Optimizer ou de terceiros ao [!DNL Adobe Brand Visibility].
 role: Admin, User
 recommendations: noCatalog
-source-git-commit: 447eb4a4791d1dfca6d378bc4f1e3433fcd2867b
+source-git-commit: d30d8e3a0003dfea811590b3e56868a2b3f1a6cb
 workflow-type: tm+mt
-source-wordcount: '934'
+source-wordcount: '952'
 ht-degree: 2%
 ---
 
@@ -17,7 +17,9 @@ Conecte um catálogo de comércio ao [!DNL Adobe Brand Visibility] para que voc�
 
 Use a tarefa que corresponde à origem do catálogo:
 
-- [[!DNL Adobe Commerce Cloud] ou uma implantação local](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
+[!DNL Adobe Commerce] na infraestrutura de nuvem ou no catálogo local, um catálogo [!DNL Adobe Commerce Optimizer] ou um catálogo de terceiros assimilado em [!DNL Adobe Commerce Optimizer]
+
+- [[!DNL Adobe Commerce Cloud] ou uma implantação local ou  [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
 - [Plataforma de comércio de terceiros](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
 
@@ -31,7 +33,7 @@ Antes de conectar um catálogo, confirme o seguinte:
 - Você sabe se está configurando uma sandbox ou ambiente de produção, e o catálogo e [!DNL Adobe Brand Visibility] usam o ambiente pretendido.
 - Um administrador do Commerce pode fornecer detalhes de acesso específicos da arquitetura. Para [!DNL Adobe Commerce Optimizer], fale com seu Gerente técnico de conta para concluir a conexão do locatário.
 
-## Conectar a Adobe Commerce Cloud ou o catálogo local
+## Conectar sua Adobe Commerce Cloud ou no local ou catálogo do [!DNL Adobe Commerce as a Cloud Service] {#connect-your-adobe-commerce-cloud-or-on-premises-catalog}
 
 Configure uma conexão de exibição de repositório para que [!DNL Adobe Brand Visibility] possa acessar seu catálogo [!DNL Adobe Commerce]. Prepare o URL de exibição da loja, a ID do ambiente, o código do site, o código da loja e o código de exibição da loja.
 
@@ -140,7 +142,7 @@ Os enriquecimentos de catálogo aprovados são armazenados em [!DNL Adobe Commer
 
 ## Próximas etapas
 
-Depois de conectar seu [!DNL Adobe Commerce] na Nuvem ou no local, [!DNL Adobe Commerce Optimizer], ou um catálogo de terceiros ao [!DNL Adobe Brand Visibility], você pode desbloquear as oportunidades de listagem de catálogos e páginas de produtos.
+Depois de conectar seu [!DNL Adobe Commerce] na Nuvem ou no local, [!DNL Adobe Commerce as a Cloud Service], [!DNL Adobe Commerce Optimizer], ou um catálogo de terceiros ao [!DNL Adobe Brand Visibility], você pode desbloquear o catálogo e as oportunidades de listagem de páginas de produtos.
 
 - [Oportunidade de enriquecimento do catálogo](./opportunities/enrich-product-catalog.md)
 - [Oportunidade da página de detalhes do produto](./opportunities/enrich-product-detail-pages.md)
