@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 4919b6b556b3357a054ae01a3f7c15cfa6821afc
 workflow-type: tm+mt
-source-wordcount: '1270'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # Enriquecer catálogo de produtos
@@ -39,10 +39,6 @@ Ele apresenta rapidamente duas métricas principais:
 - **Tráfego agêntico** — O total de visitas e interações em um site que são iniciadas e conduzidas por agentes de IA autônomos (como assistentes ou bots baseados em LLM) que atuam em nome dos usuários para descobrir, recuperar ou interagir com conteúdo.
 
 ![Enriquecer painel do Catálogo de produtos](/help/dashboards/opportunities/assets/enrich-product-catalog-overview.png)
-
->[!NOTE]
->
->No momento, esta oportunidade está em fase Beta e pode ser ativada pelos clientes da Adobe Commerce. Entre em contato com o Gerente de conta para obter acesso ao beta.
 
 ## Como funciona
 
@@ -77,11 +73,11 @@ As sugestões são organizadas em três modos de exibição: **Sugestões atuais
 
 Depois de revisar e, opcionalmente, editar as sugestões para os produtos selecionados, clique em **Implantar otimizações** para publicar o nome e a descrição de produto atualizados no seu catálogo do Adobe Commerce. Uma caixa de diálogo de confirmação mostra os produtos selecionados e as alterações que estão sendo aplicadas. Após a confirmação, uma tela de resultados confirma quais produtos foram atualizados com êxito.
 
-Como os enriquecimentos são aplicados diretamente ao catálogo do Adobe Commerce, os nomes e descrições atualizados dos produtos ficam imediatamente disponíveis em todos os canais que usam seu catálogo, incluindo suas lojas, feeds de anúncio e quaisquer integrações diretas de produtos do LLM. Isso garante que cada superfície onde seu produto aparece comunique informações consistentes e de alta qualidade.
+Como os enriquecimentos são aplicados diretamente ao catálogo do Adobe Commerce, os nomes e descrições atualizados dos produtos ficam imediatamente disponíveis em todos os canais que usam seu catálogo, incluindo suas lojas, feeds de anúncio e quaisquer integrações diretas de produtos do LLM. Isso garante que cada superfície onde seu produto aparece comunique informações consistentes e de alta qualidade. Consulte a [documentação do Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/enrich-products/enrich-product-catalog) para saber mais sobre enriquecimento de catálogo no Administrador do Commerce.
 
 >[!NOTE]
 >
->O enriquecimento do catálogo exige que o Adobe Brand Visibility esteja conectado ao Adobe Commerce. Se a sua instância do Commerce ainda não estiver conectada ao Adobe Brand Visibility, você será direcionado(a) para a configuração da conexão antes de poder aplicar os enriquecimentos.
+>O enriquecimento do catálogo exige que o Adobe Brand Visibility esteja conectado ao Adobe Commerce. Se a sua instância do Commerce ainda não estiver conectada ao Adobe Brand Visibility, você será direcionado(a) para a configuração da conexão antes de poder aplicar os enriquecimentos. [Saiba mais](../adobe-commerce-integration.md) sobre como conectar o Adobe Commerce na Nuvem ou o Adobe Commerce Optimizer ao Adobe Brand Visibility.
 
 ![Caixa de diálogo Aplicar enriquecimentos](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 

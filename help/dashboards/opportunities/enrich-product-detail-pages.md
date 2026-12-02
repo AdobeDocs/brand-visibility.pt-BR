@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 2d7e602237eaca26edfca66190c0afac2302bcbe
 workflow-type: tm+mt
-source-wordcount: '1216'
-ht-degree: 100%
+source-wordcount: '1234'
+ht-degree: 98%
 ---
 
 # Enriquecer páginas de detalhes do produto
@@ -78,7 +78,7 @@ A otimização é entregue exclusivamente aos agentes de usuário de IA por meio
 >
 >A implantação de otimizações requer (1) a conexão do Adobe Brand Visibility ao Adobe Commerce e (2) a conclusão do processo de integração da Otimização na borda.
 
-Se a sua instância do Commerce ainda não estiver conectada ao Adobe Brand Visibility, você será direcionado(a) para a configuração da conexão antes de poder aplicar os enriquecimentos.
+Se a sua instância do Commerce ainda não estiver conectada ao Adobe Brand Visibility, você será direcionado(a) para a configuração da conexão antes de poder aplicar os enriquecimentos. [Saiba mais](../adobe-commerce-integration.md) sobre como conectar o Adobe Commerce na Nuvem ou o Adobe Commerce Optimizer ao Adobe Brand Visibility.
 
 Se ainda não tiver integrado, clique em **Implantar otimizações** para direcioná-lo para o processo de integração. Para obter detalhes completos sobre como a Otimização na borda funciona, provedores de CDN compatíveis e o processo de integração, consulte a página [Otimizar na borda](https://experienceleague.adobe.com/pt-br/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
 
