@@ -30,15 +30,16 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
+source-git-commit: f498e583c354701acc33f9a8a4208c1f3711e7f5
 workflow-type: tm+mt
 source-wordcount: '719'
 ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
-O Adobe Brand Visibility é um aplicativo com foco em IA generativa para GEO, projetado para ajudar marcas a melhorar sua visibilidade, precisão e influência em ambientes de pesquisa orientados por IA. Ele fornece insights sobre a presença da marca em respostas geradas por IA, oferece recomendações prescritivas de conteúdo e automatiza correções de otimização.
+>[!VIDEO](https://video.tv.adobe.com/v/3507100/?learn=on){transcript=true}
 
+O Adobe Brand Visibility é um aplicativo com foco em IA generativa para GEO, projetado para ajudar marcas a melhorar sua visibilidade, precisão e influência em ambientes de pesquisa orientados por IA. Ele fornece insights sobre a presença da marca em respostas geradas por IA, oferece recomendações prescritivas de conteúdo e automatiza correções de otimização.
 
 >[!NOTE]
 >
