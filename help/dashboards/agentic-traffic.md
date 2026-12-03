@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
 workflow-type: tm+mt
-source-wordcount: '1253'
-ht-degree: 100%
+source-wordcount: '1298'
+ht-degree: 96%
 ---
 
 # Tráfego agêntico {#agentic-traffic}
@@ -41,6 +41,12 @@ Esta página detalha o seguinte:
 * [Tendências do tráfego agêntico](#agentic-trends)
 * [Melhor e pior desempenho](#top-bottom-movers)
 * [Agente de usuário e a análise de desempenho do URL](#user-url-performance)
+
+## Por que o encaminhamento de logs do CDN é importante para os profissionais de marketing
+
+Este vídeo ajuda você a entender por que os bots e agentes de IA não podem ler uma página como os humanos fazem, ver por que o encaminhamento de logs do CDN desbloqueia a visibilidade do tráfego de IA/agente e entender como essa visibilidade permite Otimizar no Edge.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507115/?captions=por_br&learn=on){transcript=true}
 
 ## Encaminhamento de logs da CDN {#cdn-setup}
 

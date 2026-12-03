@@ -1,10 +1,10 @@
 ---
 title: Gerenciamento de prompts
 description: No Adobe Brand Visibility (antigo LLM Optimizer), saiba como usar o Gerenciamento de prompts para definir, organizar e manter os prompts usados para medir a visibilidade de sua marca nas plataformas de IA.
-source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
+source-git-commit: c89be284f69762d1c0c5b394bb5a87427c74c85e
 workflow-type: tm+mt
-source-wordcount: '1249'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # Gerenciamento de prompts {#prompt-management}
@@ -22,6 +22,12 @@ Use o Gerenciamento de prompts para: {#use-prompt-management-to}
 * Criar e refinar sua estratégia de prompts.
 * Gerenciar os prompts usados para medir a visibilidade.
 * Monitorar a cobertura do prompt em categorias, intenções e URLs rastreados.
+
+## Estratégia rápida - Ignorar a adivinhação
+
+Este vídeo ilustra o que é estratégia de prompt, como se apoiar na estratégia de prompt da Brand Visibility em vez de criar um prompt sintético definido do zero e como usar a estratégia de prompt no Adobe Brand Visibility.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507135/?captions=por_br&learn=on){transcript=true}
 
 ## Recursos no Gerenciamento de prompts {#capabilities}
 
@@ -56,7 +62,7 @@ As sugestões são agrupadas pela origem de onde vieram. Além disso, as sugest�
 
 A Estratégia de prompts usa quatro origens de sugestões (clique em cada origem para obter mais detalhes):
 
-| Origem | O que sugere |
+| Fonte | O que sugere |
 |---|---|
 | [**Semrush**](/help/dashboards/semrush-suggestions.md) | Recomendações baseadas em dados de pesquisa do Semrush e de concorrentes, organizadas em categorias estratégicas. |
 | [**Google Search Console**](/help/dashboards/customer-configuration.md#google-console) | Sugestões de prompts com base nos dados do Google Search Console. |
