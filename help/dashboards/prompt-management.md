@@ -27,7 +27,7 @@ Use o Gerenciamento de prompts para: {#use-prompt-management-to}
 
 Este vídeo ilustra o que é estratégia de prompt, como se apoiar na estratégia de prompt da Brand Visibility em vez de criar um prompt sintético definido do zero e como usar a estratégia de prompt no Adobe Brand Visibility.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507135/?captions=por_br&learn=on){transcript=true}
 
 ## Recursos no Gerenciamento de prompts {#capabilities}
 

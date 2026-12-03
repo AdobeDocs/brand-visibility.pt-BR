@@ -46,7 +46,7 @@ Esta página detalha o seguinte:
 
 Este vídeo ajuda você a entender por que os bots e agentes de IA não podem ler uma página como os humanos fazem, ver por que o encaminhamento de logs do CDN desbloqueia a visibilidade do tráfego de IA/agente e entender como essa visibilidade permite Otimizar no Edge.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507115/?captions=por_br&learn=on){transcript=true}
 
 ## Encaminhamento de logs da CDN {#cdn-setup}
 
