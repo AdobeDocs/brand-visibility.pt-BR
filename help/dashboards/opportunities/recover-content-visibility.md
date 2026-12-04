@@ -45,7 +45,7 @@ Ela apresenta três métricas principais rapidamente:
 
 ![Painel Recuperar visibilidade do conteúdo](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Para obter uma visão geral em vídeo desta oportunidade, você pode assistir a [Recuperar visibilidade do conteúdo](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
+Para obter uma visão geral em vídeo desta oportunidade, você pode assistir a [Recuperar visibilidade do conteúdo](https://experienceleague.adobe.com/pt-br/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
 
 Esta oportunidade pode ser otimizada via [Otimizar na borda](/help/dashboards/optimize-at-edge/overview.md). As otimizações são entregues exclusivamente a agentes de IA, sem impacto em visitantes humanos (entrega somente de bot). As otimizações são aplicadas na camada CDN sem a necessidade de alterações no CMS e podem ter efeito em minutos sem engajamento do desenvolvedor, tornando-a uma implantação rápida e de baixo risco.
 
