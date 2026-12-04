@@ -91,7 +91,7 @@ Depois de revisar as sugestões e selecionar os URLs a serem otimizados, clique 
 
 Neste vídeo, você aprenderá por que a opção Recuperar visibilidade precisa de volume (mais de 20 URLs) para funcionar e como configurá-la corretamente.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509016/?captions=por_br&learn=on){transcript=true}
 
 ## Experimente na demonstração
 
