@@ -2,6 +2,7 @@
 title: Recuperar visibilidade do conteúdo
 description: Saiba como o Adobe Brand Visibility identifica páginas em que o conteúdo crítico está oculto dos agentes de IA e como recuperar essa visibilidade usando a otimização baseada em borda.
 feature: Opportunities
+nudge: edit
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
@@ -25,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
+source-git-commit: 48f036b083651e9e05d7f931106306a7e50a42e0
 workflow-type: tm+mt
 source-wordcount: '971'
 ht-degree: 95%
@@ -45,7 +46,7 @@ Ela apresenta três métricas principais rapidamente:
 
 ![Painel Recuperar visibilidade do conteúdo](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Para obter uma visão geral em vídeo desta oportunidade, você pode assistir a [Recuperar visibilidade do conteúdo](https://experienceleague.adobe.com/pt-br/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
+Para obter uma visão geral em vídeo desta oportunidade, você pode assistir a [Recuperar visibilidade do conteúdo](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
 
 Esta oportunidade pode ser otimizada via [Otimizar na borda](/help/dashboards/optimize-at-edge/overview.md). As otimizações são entregues exclusivamente a agentes de IA, sem impacto em visitantes humanos (entrega somente de bot). As otimizações são aplicadas na camada CDN sem a necessidade de alterações no CMS e podem ter efeito em minutos sem engajamento do desenvolvedor, tornando-a uma implantação rápida e de baixo risco.
 
@@ -91,7 +92,7 @@ Depois de revisar as sugestões e selecionar os URLs a serem otimizados, clique 
 
 Neste vídeo, você aprenderá por que a opção Recuperar visibilidade precisa de volume (mais de 20 URLs) para funcionar e como configurá-la corretamente.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509016/?captions=por_br&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## Experimente na demonstração
 
