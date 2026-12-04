@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 100%
+source-wordcount: '971'
+ht-degree: 95%
 ---
 
 # Recuperar visibilidade do conteúdo
@@ -45,7 +45,7 @@ Ela apresenta três métricas principais rapidamente:
 
 ![Painel Recuperar visibilidade do conteúdo](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Para obter uma visão geral em vídeo desta oportunidade, você pode assistir a [Recuperar visibilidade do conteúdo](https://www.youtube.com/watch?v=BigPyJssFCw).
+Para obter uma visão geral em vídeo desta oportunidade, você pode assistir a [Recuperar visibilidade do conteúdo](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
 
 Esta oportunidade pode ser otimizada via [Otimizar na borda](/help/dashboards/optimize-at-edge/overview.md). As otimizações são entregues exclusivamente a agentes de IA, sem impacto em visitantes humanos (entrega somente de bot). As otimizações são aplicadas na camada CDN sem a necessidade de alterações no CMS e podem ter efeito em minutos sem engajamento do desenvolvedor, tornando-a uma implantação rápida e de baixo risco.
 
@@ -86,6 +86,12 @@ Depois de revisar as sugestões e selecionar os URLs a serem otimizados, clique 
 >A implantação de otimizações exige a conclusão do processo de integração da Otimização na borda. Se ainda não tiver integrado, clique em **Implantar otimizações** para direcioná-lo para o processo de integração. Para obter detalhes completos sobre como a Otimização na borda funciona, provedores de CDN compatíveis e o processo de integração, consulte a página [Otimizar na borda](/help/dashboards/optimize-at-edge/overview.md).
 
 ![Caixa de diálogo Implantar na borda](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
+
+## Recuperação da visibilidade do conteúdo - escolha das páginas certas
+
+Neste vídeo, você aprenderá por que a opção Recuperar visibilidade precisa de volume (mais de 20 URLs) para funcionar e como configurá-la corretamente.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## Experimente na demonstração
 
