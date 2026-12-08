@@ -100,7 +100,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 
 * **Biblioteca de prompts**
   * **Tags personalizadas para clientes pagantes** — as tags personalizadas na Biblioteca de Prompts agora estão disponíveis para todos os clientes pagantes do Adobe Brand Visibility, para que você possa marcar prompts para organizar grandes bibliotecas de prompts em torno de sua própria taxonomia.
-* **Oportunidades e espaço de trabalho da oportunidade**
+* **Oportunidades e espaço de trabalho de oportunidades**
   * **Notificações de conclusão de experimento** — no Espaço de trabalho de oportunidades, agora você é notificado quando um experimento é concluído, com um link direto para os resultados, para que você não precise ficar verificando.
 
 ## Correções de erros
