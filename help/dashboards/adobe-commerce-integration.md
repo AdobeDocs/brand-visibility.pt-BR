@@ -21,7 +21,7 @@ Use a tarefa que corresponde à origem do catálogo:
 
 - [[!DNL Adobe Commerce Cloud] ou uma implantação local ou  [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [Plataforma de comércio de terceiros](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)
+- [Plataforma de comércio de terceiros](https://experienceleague.adobe.com/pt-br/docs/commerce/abv-integration/overview)
 
 ## Pré-requisitos comuns
 
