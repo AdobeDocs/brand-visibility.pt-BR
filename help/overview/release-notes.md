@@ -26,15 +26,22 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
+source-git-commit: a5c9d0734c65763c16d1d1db1e67323d6925e86e
 workflow-type: tm+mt
-source-wordcount: '4344'
-ht-degree: 81%
+source-wordcount: '4435'
+ht-degree: 80%
 ---
 
 # Notas de versão
 
 O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhorias e correções de erros. Consulte as notas de lançamento abaixo para saber o que mudou em cada versão.
+
+## 2026-12-02
+
+**Novidades:**
+
+* **Limites de Solicitação**
+  * A Adobe Brand Visibility agora impõe limites de solicitação com base na alocação de solicitação contratada pelo cliente, compartilhada entre todas as marcas e mercados em sua organização. Os clientes podem ver o uso imediato, a capacidade restante e os detalhamentos de alocação por marca e mercado diretamente na Biblioteca de prompts. Os banners no produto na Biblioteca de prompts alertam os clientes quando estão se aproximando ou atingiram o limite de prompts. Quando o limite for atingido, os clientes deverão excluir prompts existentes ou comprar capacidade de prompt adicional antes de adicionar ou importar novos prompts.
 
 ## 2026-11-30
 
@@ -191,7 +198,7 @@ O Adobe Brand Visibility é atualizado regularmente com novos recursos, melhoria
 
   * Exportação de oportunidades de conteúdo em CSV – as seções de oportunidades de Perguntas frequentes, Legibilidade, Resumo e Índice agora exportam arquivos CSV no nível de sugestão, para que você possa analisar ou compartilhar recomendações fora do aplicativo.
 
-**Correções de erros:**
+**Correções de erros**
 
 * Correção de um problema em que a alternância de organizações podia mostrar brevemente os dados da organização errada.
 
