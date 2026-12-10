@@ -1,9 +1,9 @@
 ---
 title: Pergunte à ABV em ação
 description: Saiba como usar o Ask ABV no Adobe Brand Visibility para obter respostas rápidas sobre sua marca e explorar insights para resolver problemas comerciais usando a linguagem natural.
-source-git-commit: 2b15ef22753836d9ea4eaec40b152b32cec9bd14
+source-git-commit: 71cddac2ae913bc182ee79439b5e57ff1c44de69
 workflow-type: tm+mt
-source-wordcount: '678'
+source-wordcount: '1085'
 ht-degree: 0%
 ---
 
@@ -11,7 +11,7 @@ ht-degree: 0%
 
 Pergunte à ABV para que ela o ajude a entender a visibilidade da IA da sua marca, investigue o desempenho, identifique oportunidades de melhoria e avalie o impacto de seus esforços de otimização por meio da linguagem natural.
 
-De uma resposta rápida a uma exploração de um problema empresarial complexo, o Ask ABV permite que você interaja com os dados do Adobe Brand Visibility sem precisar navegar por vários painéis.
+De responder uma pergunta rápida a explorar um problema comercial complexo ou criar workflows reutilizáveis com Habilidades personalizadas, o Ask ABV permite que você interaja com os dados do Adobe Brand Visibility sem precisar navegar por vários painéis.
 
 ## Obtenha respostas rápidas sobre a sua marca {#get-quick-answers}
 
@@ -37,7 +37,7 @@ Vá além das métricas individuais, fazendo perguntas de acompanhamento, invest
 
 ### Caso de uso 1: preparar para uma revisão de negócios {#use-case-1}
 
-Experimente esta conversa para ajudá-lo a se preparar para uma análise comercial mensal em que você compartilha o desempenho de sua marca nas plataformas de IA, o que mudou e onde sua equipe deve se concentrar.
+Experimente esta conversa para ajudar a se preparar para uma análise comercial mensal e compartilhar o desempenho de sua marca nas plataformas de IA, o que mudou e onde sua equipe deve se concentrar.
 
 1. Como minha marca está se saindo com Pesquisas com IA nos últimos 30 dias?
 
@@ -91,3 +91,51 @@ Experimente esta conversa para entender se as plataformas de IA podem descobrir 
 1. Os bots de IA estão encontrando erros ao acessar páginas importantes?
 1. Quais páginas acessadas com frequência raramente são citadas em respostas geradas por IA?
 1. Que oportunidades devo explorar para melhorar a visibilidade do conteúdo e as citações?
+
+## Criar fluxos de trabalho reutilizáveis com habilidades personalizadas {#custom-skills}
+
+As habilidades personalizadas no Ask ABV permitem que você transforme análises conversacionais em fluxos de trabalho reutilizáveis personalizados de acordo com as necessidades comerciais. Em vez de recriar as mesmas instruções toda vez que executar uma análise, você pode salvar o workflow como uma habilidade e executá-lo sob demanda usando os dados mais recentes disponíveis.
+
+Use Habilidades personalizadas para padronizar atividades recorrentes, como relatórios de desempenho, análise competitiva, monitoramento da percepção da marca e planejamento de otimização.
+
+### Criar uma habilidade personalizada {#create-custom-skill}
+
+1. Inicie uma conversa em Pergunte à ABV e descreva a análise que deseja realizar.
+1. Refine a análise por meio de perguntas de acompanhamento para refletir suas prioridades de negócios, métricas preferenciais e formato de saída.
+1. Peça à ABV para criar uma habilidade com base na conversa.
+1. Revise a definição de habilidade proposta, incluindo nome, descrição e pesquisas de exemplo.
+1. Confirme para salvar a habilidade.
+
+   ![Peça à ABV que proponha uma habilidade de Resumo de Liderança Geográfica Semanal com nome, descrição e pesquisas de exemplo](/help/dashboards/abv-mcp/assets/ask-abv-create-custom-skill.png)
+
+### Acesse e execute suas habilidades {#access-run-skills}
+
+Navegue até **Minhas habilidades** em Perguntar à ABV para acessar suas habilidades salvas.
+
+É possível:
+
+* Procure por habilidades criadas anteriormente.
+* Executar uma habilidade diretamente de **Minhas habilidades**.
+* Chame uma habilidade salva por meio de uma conversa em linguagem natural em Pergunte à ABV.
+* Exclua habilidades que não são mais necessárias.
+
+Cada vez que você executa uma habilidade, Pergunte à ABV usando os dados mais recentes disponíveis enquanto retém os requisitos de análise definidos na habilidade.
+
+![Painel Minhas habilidades em Perguntar ABV mostrando uma habilidade salva com opções de execução e exclusão](/help/dashboards/abv-mcp/assets/ask-abv-my-skills.png)
+
+### Caso de uso: criar um briefing semanal de liderança GEO {#use-case-weekly-briefing}
+
+Experimente esta conversa para criar um fluxo de trabalho reutilizável para relatar o desempenho de visibilidade de IA de sua marca à sua equipe de liderança.
+
+1. Criar um resumo semanal de desempenho GEO para minha marca. Inclua alterações semana a semana na visibilidade da marca, participação de voz competitiva, desempenho de tópico, tendências de citação e as três principais ações recomendadas.
+1. Personalize este informe para um VP de Marketing. Concentre-se em prompts sem marca, destaque as alterações de material, inclua um resumo executivo e separe as recomendações em ações locais e externas.
+1. Crie uma habilidade reutilizável para essa análise chamada Weekly GEO Leadership Briefing (Resumo semanal de liderança GEO).
+1. Revise e confirme a habilidade proposta.
+
+Na próxima vez que você precisar preparar seu briefing de liderança, execute a habilidade salva em **Minhas habilidades** ou pergunte:
+
+Executar minha habilidade de reunião semanal de liderança geográfica.
+
+Pergunte à ABV para gerar um resumo atualizado sem exigir que você recrie a conversa original.
+
+![Peça à ABV para executar a habilidade do Resumo de Liderança Geográfica Semanal com métricas principais, um gráfico diário de visibilidade da origem e lacunas de tópico](/help/dashboards/abv-mcp/assets/ask-abv-run-custom-skill.png)
