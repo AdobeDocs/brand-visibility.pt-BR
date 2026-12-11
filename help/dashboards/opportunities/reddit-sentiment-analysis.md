@@ -62,7 +62,7 @@ As famílias de intenção de recomendação agrupam recomendações por meta: *
 
 ![Guia Recomendações](/help/dashboards/opportunities/assets/reddit-sentiment-recommendations.png)
 
-Use a **Família de intenções** para filtrar as recomendações e o **Tipo de resumo** para se concentrar nos resumos correspondentes. Selecione **Exibir resumos** de uma recomendação para examinar seus resumos. Use o controle de lógica da recomendação, quando disponível, para ver por que é importante.
+Use a **Família de intenções** para filtrar as recomendações e o **Tipo de resumo** para se concentrar nos resumos correspondentes. Select **Exibir resumos** sobre uma recomendação para examinar seus resumos. Use o controle de lógica da recomendação, quando disponível, para ver por que é importante.
 
 ### Analisar resumos
 
@@ -77,7 +77,7 @@ Um resumo transforma uma recomendação em um produto proposto, como uma propost
 
 ![Tabela de resumo](/help/dashboards/opportunities/assets/reddit-sentiment-briefs.png)
 
-Selecione o ícone **Fontes** (**Exibir fontes deste resumo**) para ver as threads do Reddit por trás do resumo. A tabela inclui:
+Select o ícone **Fontes** (**Exibir fontes deste resumo**) para ver as threads do Reddit por trás do resumo. A tabela inclui:
 
 - **Thread** — Título e link para o thread do Reddit.
 - **Subreddit**: o subreddit no qual a thread foi postada.
@@ -90,7 +90,7 @@ Selecione o ícone **Fontes** (**Exibir fontes deste resumo**) para ver as threa
 
 ### Trabalhar com resumos
 
-- Selecione **Abrir resumo** para revisar seu proprietário, produtos finais, lógica e especificação detalhada.
+- Select **Abrir resumo** para revisar seu proprietário, produtos finais, lógica e especificação detalhada.
 - No resumo, role até **Copiar resumo** ou **Baixar resumo**. Essas ações também estão disponíveis na tabela resumida.
 - Quando os controles de status estiverem disponíveis, selecione um ou mais resumos e use **Alterar status** para movê-los entre **Pendente**, **Em andamento**, **Concluído** e **Descartado**.
 - Quando solicitado, forneça feedback para uma demissão. Para retornar um resumo rejeitado para **Pendente**, selecione-o em **Descartado** e use **Restaurar**.
@@ -124,7 +124,7 @@ Rastreia a percepção da marca em threads analisados com um gráfico **Distribu
 
 Uma tabela detalhada de threads do Reddit analisados com as seguintes colunas:
 
-- **Sugestões** — O número de sugestões vinculadas. Selecione uma contagem diferente de zero para abrir **Recommendations**.
+- **Sugestões** — O número de sugestões vinculadas. Select uma contagem diferente de zero para abrir **Recommendations**.
 - **Thread** — Título e link para o thread do Reddit.
 - **Subreddit**: o subreddit no qual a thread foi postada.
 - **Participação de voz** — a participação da sua marca em menções relativas a todas as marcas mencionadas, mostradas com a contagem de menções de marca e o total de menções.
@@ -175,11 +175,11 @@ Um resumo é um item de trabalho proposto associado a uma recomendação. Ele de
 
 **Como faço para compartilhar um resumo?**
 
-Abra o resumo para revisar sua especificação e o proprietário sugerido, e inspecione suas fontes vinculadas quando disponíveis. Selecione **Baixar resumo** para salvar a especificação como um arquivo Markdown (.md), ou use **Copiar resumo** para copiar o texto e compartilhá-lo com a sua equipe. Quando os controles de status estiverem disponíveis, use-os para rastrear o progresso. Sua equipe é responsável pela realização do trabalho.
+Abra o resumo para revisar sua especificação e o proprietário sugerido, e inspecione suas fontes vinculadas quando disponíveis. Select **Baixar resumo** para salvar a especificação como um arquivo Markdown (.md), ou use **Copiar resumo** para copiar o texto e compartilhá-lo com a sua equipe. Quando os controles de status estiverem disponíveis, use-os para rastrear o progresso. Sua equipe é responsável pela realização do trabalho.
 
 **Posso usar um resumo com o Adobe CX Enterprise Coworker?**
 
-Se você tiver acesso ao Colaborador, poderá fornecer o resumo como contexto em um chat. Selecione **+** e **Anexar arquivo** para carregar o arquivo Markdown baixado se esse formato for aceito em seu ambiente; caso contrário, cole o texto resumido copiado. Peça ajuda ao Colaborador com um material de entrega, por exemplo: &quot;Use este resumo para elaborar uma resposta útil para a discussão&quot;. Analise sua saída e as regras relevantes da plataforma antes de tomar uma ação.
+Se você tiver acesso ao Colaborador, poderá fornecer o resumo como contexto em um chat. Select **+** e **Anexar arquivo** para carregar o arquivo Markdown baixado se esse formato for aceito em seu ambiente; caso contrário, cole o breve texto copiado. Peça ajuda ao Colaborador com um material de entrega, por exemplo: &quot;Use este resumo para elaborar uma resposta útil para a discussão&quot;. Analise sua saída e as regras relevantes da plataforma antes de tomar uma ação.
 
 Os recursos e formatos de arquivo disponíveis dependem do acesso e da configuração de sua organização. Esta é uma entrega manual: o upload de um resumo por si só não executa o trabalho ou atualiza seu status no Brand Visibility. Consulte [Introdução ao Chat do Colaborador](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/ui-guide).
 

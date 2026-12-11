@@ -52,7 +52,7 @@ Use o painel Visão geral para:
 
 1. Faça logon no Adobe Brand Visibility.
 1. Navegue até **Visão geral**.
-1. Selecione a marca que deseja analisar usando o seletor **Marca** na parte superior da página.
+1. Use o seletor de **Marca** para analisar a marca na parte superior da página.
 
 O painel Visão geral inclui três seções:
 
@@ -171,9 +171,9 @@ Selecione **Ver todas as fontes** para explorar as fontes de dados disponíveis.
 
 O gráfico Distribuição de Sentimentos exibe o detalhamento percentual de sentimento positivo, neutro e negativo associado à sua marca ao longo do tempo.
 
-Selecione **Detalhes** para explorar mais insights.
+**Detalhes** do Select para explorar mais insights.
 
-Selecione **Exportar** para exportar os dados do gráfico.
+Select **Export** para exportar os dados do gráfico.
 
 ### Comparação de mercado {#market-comparison}
 
@@ -181,9 +181,9 @@ A Comparação de mercado permite que você compare as menções e citações de
 
 O gráfico exibe menções e citações semanais exclusivas e agregadas para o período do relatório.
 
-Selecione **Detalhes** para explorar insights competitivos adicionais.
+**Detalhes** do Select para explorar insights competitivos adicionais.
 
-Selecione **Exportar** para exportar os dados do gráfico.
+Select **Export** para exportar os dados do gráfico.
 
 ### Tendências de tráfego {#trial-traffic-trends}
 
@@ -194,9 +194,9 @@ O gráfico inclui:
 * **Tráfego de agente:** Tráfego dos agentes de IA para o seu site.
 * **Tráfego de referência:** tráfego para seu site originário das plataformas de IA.
 
-Selecione **Detalhes** para explorar insights de tráfego adicionais.
+**Detalhes** do Select para explorar insights de tráfego adicionais.
 
-Selecione **Exportar** para exportar os dados do gráfico.
+Select **Export** para exportar os dados do gráfico.
 
 ### Oportunidades mais recentes {#latest-opportunities}
 
@@ -204,6 +204,6 @@ A seção Oportunidades mais recentes exibe as três oportunidades de otimizaç�
 
 Cada oportunidade inclui seu nome, categoria e uma breve descrição.
 
-Selecione uma oportunidade individual para explorá-la mais detalhadamente.
+A Select tem uma oportunidade individual de explorá-la mais detalhadamente.
 
-Selecione **Detalhes** para explorar oportunidades adicionais.
+**Detalhes** do Select para explorar mais oportunidades.

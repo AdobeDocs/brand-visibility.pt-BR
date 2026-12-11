@@ -142,7 +142,7 @@ O cartão exibe:
 
 As porcentagens se baseiam em solicitações avaliadas, e não em todas as solicitações identificadas para sua marca.
 
-Selecione **Exibir declarações contraditórias** para abrir a guia **Declarações de Marca** com o filtro correspondente aplicado. Esta opção aparece quando pelo menos uma declaração tem um veredicto **Contraditado**.
+**Exibir declarações contraditórias** do Select para abrir a guia **Declarações de Marca** com o filtro correspondente aplicado. Esta opção aparece quando pelo menos uma declaração tem um veredicto **Contraditado**.
 
 Os elementos de Verificação de fatos são exibidos assim que pelo menos uma reclamação da marca selecionada tiver um resultado de verificação de fatos.
 
@@ -158,7 +158,7 @@ Use essas informações para entender se os sistemas de IA dependem de seu próp
 
 ## Explore as Alegações da marca {#explore}
 
-Selecione a guia **Reivindicações de Marca** para explorar as reivindicações identificadas para sua marca.
+Use a guia **Reivindicações de Marca** para explorar as reivindicações identificadas para sua marca.
 
 A tabela **Todas as Declarações** agrupa asserções semelhantes em clusters de declaração correspondentes aos filtros selecionados. Isso permite explorar percepções recorrentes da marca sem revisar cada afirmação individual.
 

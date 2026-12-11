@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
 source-wordcount: '1613'
-ht-degree: 0%
+ht-degree: 1%
 ---
 
 # Tags H1 e Meta
@@ -85,7 +85,7 @@ Para cada página, a tabela de sugestões mostra a **Página**, **Problemas** e 
 - A **Palavra-chave Primária**, a **Classificação Atual** da página para ela e o **Volume de Pesquisa**.
 - O **Valor Atual** e o **Valor Sugerido**, marcados como **IA gerada**.
 
-## Revisar e implantar
+## Revisão e implantação
 
 Para cada sugestão, é possível:
 
@@ -104,10 +104,10 @@ A implantação está disponível somente para sugestões qualificadas em sites 
 | Adobe Experience Manager as a Cloud Service | Cabeçalho H1, título da página e metadescrição |
 | Edge Delivery Services com uma origem de Google Docs compatível | Título da página e metadescrição no bloco de metadados da página. A implantação H1 não é suportada por meio desse fluxo de trabalho baseado em documentos. |
 
-1. Selecione as sugestões que deseja aplicar.
-2. Selecione **Implantar otimizações**.
+1. Select as sugestões que deseja aplicar.
+2. **Implantar otimizações** do Select.
 3. Revise as atualizações selecionadas na caixa de diálogo de revisão da implantação.
-4. Selecione **Implantar na origem** para enviar as atualizações.
+4. Select **Implante na origem** para enviar as atualizações.
 
 >[!NOTE]
 >
