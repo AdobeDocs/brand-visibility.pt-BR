@@ -1,9 +1,8 @@
 ---
-source-git-commit: c3a7d248d37a6ce4b2c7e4c5ae99dac8f557884e
+source-git-commit: c04b1deaea34b079c6e8ef058111d3b30116d2f4
 workflow-type: tm+mt
-source-wordcount: '300'
+source-wordcount: '293'
 ht-degree: 1%
-
 ---
 # Contribuição
 
@@ -19,7 +18,7 @@ espera-se que você mantenha esse código. Denuncie comportamento inaceitável p
 
 ## Documentação do Guia do colaborador
 
-Consulte o [Guia do Colaborador](https://experienceleague.adobe.com/docs/contributor/contributor-guide/introduction.html?lang=pt-BR).
+Consulte o [Guia do Colaborador](/guidelines.md).
 
 ## Você tem dúvidas?
 
