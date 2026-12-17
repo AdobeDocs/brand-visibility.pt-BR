@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
+source-git-commit: 751fa85eedd6c8c27caeb31a084e503e0bb39368
 workflow-type: tm+mt
-source-wordcount: '1298'
-ht-degree: 96%
+source-wordcount: '1347'
+ht-degree: 93%
 ---
 
 # Tráfego agêntico {#agentic-traffic}
@@ -46,7 +46,13 @@ Esta página detalha o seguinte:
 
 Este vídeo ajuda você a entender por que os bots e agentes de IA não podem ler uma página como os humanos fazem, ver por que o encaminhamento de logs do CDN desbloqueia a visibilidade do tráfego de IA/agente e entender como essa visibilidade permite Otimizar no Edge.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507115/?captions=por_br&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+
+## Por que o encaminhamento de registros CDN é importante para os profissionais de TI
+
+Este vídeo ajuda você a entender quais dados a Adobe Brand Visibility coleta de seus logs de CDN (e o que não faz) e orienta você na configuração do encaminhamento de logs de CDN para que você possa ativar insights de tráfego de IA enquanto mantém o controle de seus dados.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510623/?learn=on){transcript=true}
 
 ## Encaminhamento de logs da CDN {#cdn-setup}
 
