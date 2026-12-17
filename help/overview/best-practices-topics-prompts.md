@@ -43,18 +43,25 @@ topic_v2:
     internal-label: Administration
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 9945af6b609ca568011b6a959f583cd1ed3a6bf4
 workflow-type: tm+mt
-source-wordcount: '1488'
-ht-degree: 100%
+source-wordcount: '1642'
+ht-degree: 86%
 ---
 # Práticas recomendadas para configurar categorias, tópicos, prompts e outras marcas a serem monitoradas
 
 Esta seção descreve as práticas recomendadas para a configuração de categorias, tópicos, prompts e outras marcas a serem monitoradas. Além disso, ela inclui informações sobre a biblioteca de prompts do setor, desenvolvida pela Adobe através de extensa pesquisa junto a especialistas do setor.
 
-Essa configuração é uma etapa de introdução essencial. O que é decidido agora determina como as informações serão adaptadas ao seu contexto de negócios. Qualquer alteração futura nas categorias redefine os dados históricos.
+Essa configuração é uma etapa de introdução essencial. O que é decidido agora determina como as informações serão adaptadas ao seu contexto de negócios. Como as alterações nas categorias afetam seus dados históricos depende da versão do Adobe Brand Visibility usada:
 
-O painel [[!UICONTROL Gerenciamento de marcas]](/help/dashboards/customer-configuration.md) é onde você define como sua marca é monitorada e analisada na plataforma do LLM Optimizer.
+* **Avaliação:** a alteração das categorias de prompt pode resultar em perda de dados históricos.
+* **Pago (baseado na Semrush):** As atualizações de categoria e marca preservam a ID do prompt e os dados históricos, desde que você não exclua e adicione novamente os prompts.
+
+>[!NOTE]
+>
+>Tags personalizadas agora estão disponíveis para clientes pagos (viabilizados pelo Semrush). Tags personalizadas são a abordagem recomendada para organizar e agrupar prompts, substituindo categorias e subcategorias herdadas. Para obter detalhes, consulte [Gerenciar marcas personalizadas](/help/dashboards/brands-management.md#manage-custom-tags).
+
+O painel [[!UICONTROL Gerenciamento de marcas]](/help/dashboards/brands-management.md) é onde você define como sua marca é monitorada e analisada na plataforma do Adobe Brand Visibility.
 
 Aqui você pode personalizar categorias (como unidades de negócios ou linhas de produtos), acompanhar outras marcas e adicionar aliases para menções à marca, a fim de capturar todas as variações da sua marca nos prompts. Essa configuração garante que a plataforma personalize insights para o contexto empresarial, permitindo visibilidade, tráfego e análise de oportunidades precisos.
 
@@ -118,7 +125,14 @@ Ao decidir como configurar categorias, é necessário considerar suas metas e qu
 
 >[!IMPORTANT]
 >
-> Verifique se as categorias estão configuradas corretamente desde o início, já que alterações nas categorias redefinem os dados históricos. Isso significa que, se alterá-las, perderá dados históricos anteriores à alteração.
+> Verifique se as categorias estão configuradas corretamente desde o início. Como as alterações nas categorias afetam seus dados históricos depende da versão do Adobe Brand Visibility usada:
+>
+> * **Avaliação:** a alteração das categorias de prompt pode resultar em perda de dados históricos.
+> * **Pago (baseado na Semrush):** As atualizações de categoria e marca preservam a ID do prompt e os dados históricos, desde que você não exclua e adicione novamente os prompts.
+
+>[!NOTE]
+>
+>Para clientes pagos (viabilizados pelo Semrush), as tags personalizadas estão disponíveis no geral e são a abordagem recomendada para organizar e agrupar prompts, substituindo categorias e subcategorias herdadas. Para obter detalhes, consulte [Gerenciar marcas personalizadas](/help/dashboards/brands-management.md#manage-custom-tags).
 
 Esta é uma visão geral dos tipos de abordagens possíveis de realizar e quando escolher uma abordagem específica:
 
@@ -225,7 +239,8 @@ Com a guia Monitorar outras marcas, é possível ver com que frequência outras 
 
 ## Saiba mais
 
-* [Gerenciamento de marcas](/help/dashboards/customer-configuration.md) é onde você configura suas categorias e outras marcas a serem rastreadas.
-* [Biblioteca de prompts](/help/dashboards/customer-configuration.md) é onde você configura seus tópicos e prompts.
+* [Gerenciamento de marcas](/help/dashboards/brands-management.md) é onde você configura suas categorias e outras marcas a serem rastreadas.
+* [Gerenciar marcas personalizadas](/help/dashboards/brands-management.md#manage-custom-tags) descreve como clientes pagos criam e atribuem marcas personalizadas para organizar e agrupar prompts.
+* O [Gerenciamento de Solicitações](/help/dashboards/prompt-management.md) é onde você configura seus tópicos e solicitações.
 * As [Práticas recomendadas do Adobe Brand Visibility](/help/tutorials/best-practices.md) descrevem as práticas recomendadas para otimização de LLM
 
