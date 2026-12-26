@@ -52,7 +52,7 @@ Este vídeo ajuda você a entender por que os bots e agentes de IA não podem le
 
 Este vídeo ajuda você a entender quais dados a Adobe Brand Visibility coleta de seus logs de CDN (e o que não faz) e orienta você na configuração do encaminhamento de logs de CDN para que você possa ativar insights de tráfego de IA enquanto mantém o controle de seus dados.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510623/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3510639/?captions=por_br&learn=on){transcript=true}
 
 ## Encaminhamento de logs da CDN {#cdn-setup}
 
