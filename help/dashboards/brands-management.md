@@ -2,9 +2,9 @@
 title: Gerenciamento de marcas
 description: Saiba como usar o Gerenciamento de marcas para criar marcas, configurar mercados, gerenciar URLs e conexões e organizar prompts.
 source-git-commit: ec33d042e340f9fceaaf10721fce2681b4fe09a5
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '2907'
-ht-degree: 39%
+ht-degree: 100%
 ---
 
 # Gerenciamento de marcas
@@ -190,22 +190,22 @@ Para criar uma categoria:
 
 >[!IMPORTANT]
 >
->Tags personalizadas estão disponíveis somente para clientes do Adobe Brand Visibility que pagam.
+>As tags personalizadas estão disponíveis apenas para clientes com planos pagos do Adobe Brand Visibility.
 
-As tags personalizadas permitem rotular os prompts na Biblioteca de Prompts com seus próprios termos. Em seguida, você pode encontrar, filtrar e gerenciar grupos de prompts que são importantes para a sua equipe, além da Categoria e da Subcategoria que cada prompt já tem.
+As tags personalizadas permitem que você rotule os prompts em sua Biblioteca de prompts com os próprios termos. Em seguida, você pode encontrar, filtrar e gerenciar grupos de prompts que são importantes para a sua equipe, além da Categoria e da Subcategoria que cada prompt já tem.
 
-Você pode criar e manter marcas para cada marca no **Gerenciamento de marcas**. Você os atribui a prompts na **Biblioteca de Prompts** ou ao rastrear novos prompts a partir da **Visão Geral da Visibilidade**, da **Pesquisa de Prompt** e da **Comparação de Mercado**.
+Você pode criar e manter tags para cada marca em **Gerenciamento de marcas**. Você as atribui aos prompts na **Biblioteca de prompts** ou ao rastrear novos prompts em **Visão geral de visibilidade**, **Pesquisa de prompts** e **Comparação de mercado**.
 
 ### O que são tags personalizadas? {#what-are-custom-tags}
 
-Uma tag personalizada é um rótulo que você define e anexa a prompts. Cada prompt pode ter várias tags e a mesma tag pode ser usada em vários prompts.
+Uma tag personalizada é um rótulo que você define e anexa aos prompts. Cada prompt pode ter várias tags e a mesma tag pode ser usada em vários prompts.
 
 As tags podem ter dois níveis:
 
-* **Marca**: um rótulo de nível superior, por exemplo, Linha de produto.
-* **Subtag**: um rótulo aninhado com uma tag, por exemplo Linha de produto › Espresso e Linha de produto › Preparação fria.
+* **Tag**: um rótulo de nível superior, por exemplo, Linha de produto.
+* **Subtag**: um rótulo aninhado com uma tag, por exemplo, Linha de produto › Espresso e Linha de produto › Preparação fria.
 
-As tags pertencem a uma marca. Ao criar uma tag, você escolhe os mercados da marca (país e idioma) onde ela está disponível.
+As tags pertencem a uma marca. Ao criar uma tag, você escolhe os mercados da marca (país e idioma) em que ela está disponível.
 
 #### Tags personalizadas comparadas com categorias {#custom-tags-compared-with-categories}
 
@@ -213,172 +213,172 @@ Veja abaixo uma pequena comparação entre categorias e tags personalizadas:
 
 |  | Categoria e subcategoria | Tags personalizadas |
 |---|---|---|
-| **Finalidade** | Agrupar prompts por uma área de foco comum. | Rotule os prompts de qualquer dimensão que sua equipe precise. |
-| **Obrigatório** | Cada prompt tem uma categoria. A subcategoria é opcional. | Opcional. |
-| **Quantos por prompt** | Uma categoria e no máximo uma subcategoria. | Várias tags por prompt. |
-| **Onde você os gerencia** | Guia **Categorias** no Gerenciamento de marcas. | Guia **Marcas** no Gerenciamento de marcas. |
+| **Finalidade** | Agrupar prompts por uma área de foco comum. | Rotular os prompts por qualquer dimensão que sua equipe precisar. |
+| **Obrigatório** | Todo prompt tem uma categoria. A subcategoria é opcional. | Opcional. |
+| **Quantas por prompt** | Uma categoria e no máximo uma subcategoria. | Várias tags por prompt. |
+| **Onde você as gerencia** | Guia **Categorias** em Gerenciamento de marcas. | Guia **Tags** em Gerenciamento de marcas. |
 
 Use tags personalizadas para:
 
-* O grupo fornece prompts da maneira que melhor se adapta à sua equipe (independentemente da categoria).
-* Filtre a Biblioteca de Prompts para os prompts que pertencem a um grupo específico.
-* Aplique ou remova um rótulo em vários prompts de uma só vez.
-* Mantenha os termos de sua organização ao importar ou exportar prompts como CSV.
-* Rotule novos prompts enquanto os rastreia, para que eles sejam organizados desde o início.
+* Agrupar prompts da forma que melhor se adapte à sua equipe (independentemente da categoria deles).
+* Filtrar a Biblioteca de prompts para os prompts que pertencem a um grupo específico.
+* Aplicar ou remover um rótulo em vários prompts de uma só vez.
+* Manter os termos de sua organização ao importar ou exportar prompts como CSV.
+* Rotular novos prompts enquanto os rastreia, para que eles fiquem organizados desde o início.
 
 ### Como as tags personalizadas funcionam {#how-custom-tags-work}
 
-* Um administrador cria as marcas e submarcas de uma marca no **Gerenciamento de Marcas**.
-* Os usuários atribuem marcas a prompts na **Biblioteca de Prompts**: um prompt por vez, em massa ou por meio de importação de CSV.
-* Ao rastrear novos prompts de **Visão Geral da Visibilidade**, **Pesquisa de Prompt** ou **Comparação de Mercado**, você pode adicionar tags na mesma caixa de diálogo.
-* Na Biblioteca de Prompts, a coluna **Marcas** mostra as marcas de cada prompt e o filtro **Marcas** restringe a lista aos prompts que têm as marcas escolhidas.
+* Um administrador cria as tags e subtags de uma marca em **Gerenciamento de marcas**.
+* Os usuários atribuem tags aos prompts na **Biblioteca de prompts**: um prompt por vez, em massa ou por meio de importação de CSV.
+* Ao rastrear novos prompts em **Visão geral de visibilidade**, **Pesquisa de prompts** ou **Comparação de mercado**, você pode adicionar tags na mesma caixa de diálogo.
+* Na Biblioteca de prompts, a coluna **Tags** mostra as tags de cada prompt e o filtro **Tags** restringe a lista aos prompts que têm as tags escolhidas.
 
 Lembre-se do seguinte ao trabalhar com tags personalizadas:
 
-* Para criar, editar ou excluir marcas, vá para **Configuração** > **Gerenciamento de Marcas**, abra uma marca e selecione a guia **Marcas**.
-* Para atribuir marcas a solicitações e filtrar por marca, vá para **Gerenciamento de Solicitações** > **Biblioteca de Solicitações**.
+* Para criar, editar ou excluir tags, acesse **Configuração** > **Gerenciamento de marcas**, abra uma marca e selecione a guia **Tags**.
+* Para atribuir tags aos prompts e filtrar por tag, acesse **Gerenciamento de prompts** > **Biblioteca de prompts**.
 
 Você precisa de permissão para editar a configuração da marca para gerenciar tags ou alterar as tags nos prompts. Os usuários sem permissão podem ver tags, mas não podem alterá-las.
 
-### Gerenciar tags no Gerenciamento de marcas {#manage-tags-in-brands-management}
+### Gerenciar tags em Gerenciamento de marcas {#manage-tags-in-brands-management}
 
-A guia **Marcas** lista todas as marcas da marca. Para cada tag, a tabela mostra:
+A guia **Tags** lista todas as tags da marca. Para cada tag, a tabela mostra:
 
-* **Nome**: o nome da marca. Expanda uma tag para ver suas subtags.
-* **Solicitações**: o número de solicitações que usam a marca. Para uma tag com subtags, isso inclui prompts marcados com suas subtags.
-* **Mercados**: os mercados onde a marca está disponível.
-* **Ações**: editar ou excluir a marca.
+* **Nome**: o nome da tag. Expanda uma tag para ver as respectivas subtags.
+* **Prompts**: o número de prompts que usam a tag. Para uma tag com subtags, isso inclui prompts marcados com as respectivas subtags.
+* **Mercados**: os mercados em que a tag está disponível.
+* **Ações**: editar ou excluir a tag.
 
 Use o campo de pesquisa acima da tabela para localizar uma tag por nome.
 
-![Guia Marcas no Gerenciamento de marcas listando marcas e submarcas com contagens de prompts, mercados e ações de edição e exclusão](/help/dashboards/assets/brands-management-tags-tab.png)
+![Guia Tags em Gerenciamento de marcas listando tags e subtags com contagens de prompts, mercados e ações de edição e exclusão](/help/dashboards/assets/brands-management-tags-tab.png)
 
 #### Criar uma tag {#create-a-tag}
 
 Para criar uma tag:
 
-1. Vá para **Configuração** > **Gerenciamento de Marcas**.
+1. Acesse **Configuração** > **Gerenciamento de marcas**.
 1. Selecione o ícone de edição na marca.
 1. Selecione a guia **Tags**.
-1. Selecione **Adicionar marca**.
-1. Em **Name**, digite o nome da marca.
-1. Em **Mercados**, selecione os mercados nos quais a marca deve estar disponível. **Todos os mercados** é selecionado por padrão.
-1. Deixe a **marca pai** definida como **Nenhuma (marca de nível superior)**.
+1. Selecione **Adicionar tag**.
+1. Em **Nome**, digite o nome da tag.
+1. Em **Mercados**, selecione os mercados nos quais a tag deve estar disponível. A opção **Todos os mercados** fica selecionada por padrão.
+1. Deixe a **Tag pai** definida como **Nenhuma (tag de nível superior)**.
 1. Selecione **Salvar**.
 
-![Caixa de diálogo Adicionar marca com o nome Linha de produto, todos os mercados selecionados e nenhuma marca pai](/help/dashboards/assets/brands-management-tags-add-tag.png)
+![Caixa de diálogo Adicionar tag com o nome Linha de produto, todos os mercados selecionados e nenhuma tag pai](/help/dashboards/assets/brands-management-tags-add-tag.png)
 
 #### Criar uma subtag {#create-a-sub-tag}
 
-Siga as etapas para criar uma marca e, em **Marca pai**, selecione a marca à qual a nova submarca pertence.
+Siga as etapas para criar uma tag e, em **Tag pai**, selecione a tag à qual a nova subtag pertence.
 
-![Caixa de diálogo Adicionar marca com o nome Expresso e Linha de produto selecionados como marca pai](/help/dashboards/assets/brands-management-tags-add-sub-tag.png)
+![Caixa de diálogo Adicionar tag com o nome Espresso e Linha de produto selecionado como tag pai](/help/dashboards/assets/brands-management-tags-add-sub-tag.png)
 
-#### Regras de nome de tag {#tag-name-rules}
+#### Regras para nome de tags {#tag-name-rules}
 
 Ao adicionar um nome de tag, esteja ciente das seguintes regras:
 
 * Um nome pode ter até 100 caracteres.
 * Os nomes podem conter letras, números, espaços e estes caracteres: `. & - $ + ' # , ?`
-* Qualquer outro caractere é substituído por um espaço. Se o nome for alterado, a caixa de diálogo mostrará como ele será salvo, por exemplo `Will be saved as "Espresso Ristretto"`.
-* Alguns nomes são reservados para rótulos de prompt integrados e não podem ser usados: categoria, tag, intenção, origem, tipo e origem.
+* Qualquer outro caractere é substituído por um espaço. Se isso alterar o nome, a caixa de diálogo mostra como ele será salvo, por exemplo, `Will be saved as "Espresso Ristretto"`.
+* Alguns nomes são reservados para rótulos de prompt integrados e não podem ser usados: categoria, tag, intenção, tipo e origem.
 
 #### Editar uma tag {#edit-a-tag}
 
 Para editar uma tag:
 
-1. Na guia **Marcas**, selecione o ícone de edição ao lado da marca.
-1. Altere o **Nome**, os **Mercados** ou a **Marca pai**.
+1. Na guia **Tags**, selecione o ícone de edição ao lado da tag.
+1. Altere os valores de **Nome**, **Mercados** ou **Tag pai**.
 1. Selecione **Salvar**.
 
-Você pode mover uma submarca para outra marca pai ou torná-la uma marca de nível superior selecionando **Nenhuma (marca de nível superior)**. Uma tag que tem subtags não pode ser movida para outra tag.
+Você pode mover uma subtag para uma tag pai diferente ou torná-la uma tag de nível superior selecionando **Nenhuma (tag de nível superior)**. Uma tag que tem subtags não pode ser movida para outra tag.
 
 Ao renomear uma tag, os prompts que a usam mantêm a tag e mostram o novo nome.
 
 >[!IMPORTANT]
 >
->Se você limpar um mercado em **Mercados**, a marca e suas submarcas serão permanentemente excluídas desse mercado. Os prompts nesse mercado perdem a tag. A Adobe Brand Visibility solicitará sua confirmação antes de remover o mercado.
+>Se você desmarcar um mercado em **Mercados**, a tag e as respectivas subtags serão permanentemente excluídas desse mercado. Os prompts nesse mercado perdem a tag. O Adobe Brand Visibility solicitará sua confirmação antes de remover o mercado.
 
-![Caixa de diálogo Editar marca mostrando um nome que será salvo com uma barra substituída por um espaço](/help/dashboards/assets/brands-management-tags-edit-tag.png)
+![Caixa de diálogo Editar tag mostrando um nome que será salvo com uma barra substituída por um espaço](/help/dashboards/assets/brands-management-tags-edit-tag.png)
 
 #### Excluir uma tag {#delete-a-tag}
 
 Para excluir uma tag:
 
-1. Na guia **Marcas**, selecione o ícone de exclusão ao lado da marca.
+1. Na guia **Tags**, selecione o ícone de exclusão ao lado da tag.
 1. Revise a mensagem de confirmação. Ela lista os mercados dos quais a tag é excluída, quaisquer subtags excluídas com ela e o número de prompts que a usam.
 1. Selecione **Excluir**.
 
-A exclusão de uma tag a remove de todos os prompts que a usam. Os prompts em si não são excluídos e mantêm suas outras tags. A exclusão de uma tag também exclui todas as suas subtags.
+A exclusão de uma tag a remove de todos os prompts que a usam. Os prompts em si não são excluídos e mantêm as outras tags. A exclusão de uma tag também exclui todas as respectivas subtags.
 
-![Caixa de diálogo de confirmação de exclusão listando o mercado e o número de prompts que usam a marca](/help/dashboards/assets/brands-management-tags-delete-tag.png)
+![Caixa de diálogo de confirmação de exclusão de tag listando o mercado e o número de prompts que usam a tag](/help/dashboards/assets/brands-management-tags-delete-tag.png)
 
-### Atribuir tags na biblioteca de prompts {#assign-tags-in-the-prompt-library}
+### Atribuir tags na Biblioteca de prompts {#assign-tags-in-the-prompt-library}
 
-Para atribuir tags na Biblioteca de Solicitações, vá para **Gerenciamento de Solicitações** > **Biblioteca de Solicitações** e selecione a marca e o mercado. A coluna **Marcas** mostra as marcas em cada prompt. Quando um prompt tiver mais marcas do que cabe na coluna, selecione **+ mais** para ver todas.
+Para atribuir tags na Biblioteca de prompts, acesse **Gerenciamento de prompts** > **Biblioteca de prompts** e selecione a marca e o mercado. A coluna **Tags** mostra as tags em cada prompt. Quando um prompt tiver mais tags do que cabe na coluna, selecione **+ mais** para ver todas.
 
-![Solicitar biblioteca com uma coluna de marcas, um filtro de marcas e botões Atribuir marcas e Remover marcas](/help/dashboards/assets/brands-management-tags-prompt-library.png)
+![Biblioteca de prompts com uma coluna Tags, um filtro Tags e botões Atribuir tags e Remover tags](/help/dashboards/assets/brands-management-tags-prompt-library.png)
 
 #### Adicionar tags a um prompt {#add-tags-to-one-prompt}
 
 Para adicionar tags a um prompt específico:
 
 1. Na linha do prompt, selecione **Editar**.
-1. Em **Marcas**, procure uma marca e selecione-a. Repita para adicionar mais tags.
-1. Para remover uma marca, selecione **x** em seu rótulo.
+1. Em **Tags**, pesquise uma tag e selecione-a. Repita para adicionar mais tags.
+1. Para remover uma tag, selecione o **x** no rótulo dela.
 1. Selecione **Salvar**.
 
-Você também pode adicionar marcas ao criar um prompt com **Adicionar prompt**.
+Você também pode adicionar tags ao criar um prompt com **Adicionar prompt**.
 
-![Editar caixa de diálogo de prompt com o campo Marcas e duas marcas selecionadas](/help/dashboards/assets/brands-management-tags-edit-prompt.png)
+![Caixa de diálogo Editar prompt com o campo Tags e duas tags selecionadas](/help/dashboards/assets/brands-management-tags-edit-prompt.png)
 
 #### Criar uma tag ao editar um prompt {#create-a-tag-while-you-edit-a-prompt}
 
-Se a tag necessária ainda não existir, você poderá criá-la sem sair da caixa de diálogo:
+Se a tag necessária ainda não existe, você pode criá-la sem sair da caixa de diálogo:
 
-1. Em **Marcas**, selecione **Criar marca**.
-1. No painel **Nova marca**, digite um **Nome** e, para uma submarca, escolha uma **Marca pai**.
-1. Selecione **Criar marca**. A nova tag é adicionada ao prompt.
+1. Em **Tags**, selecione **Criar tag**.
+1. No painel **Nova tag**, insira um **Nome** e, para uma subtag, escolha uma **Tag pai**.
+1. Selecione **Criar tag**. A nova tag é adicionada ao prompt.
 
-Uma tag criada dessa maneira está disponível no mercado atual. Para disponibilizá-lo em outros mercados, edite-o em **Gerenciamento de marcas**.
+Uma tag criada dessa maneira fica disponível no mercado atual. Para disponibilizá-la em outros mercados, edite-a em **Gerenciamento de marcas**.
 
-![Editar caixa de diálogo de prompt com o painel Nova marca aberto](/help/dashboards/assets/brands-management-tags-create-tag-inline.png)
+![Caixa de diálogo Editar prompt com o painel Nova tag aberto](/help/dashboards/assets/brands-management-tags-create-tag-inline.png)
 
 #### Adicionar ou remover tags em vários prompts {#add-or-remove-tags-on-many-prompts}
 
-Use **Atribuir marcas** e **Remover marcas** para alterar as marcas em vários prompts de uma só vez.
+Use **Atribuir tags** e **Remover tags** para alterar as tags em vários prompts em uma etapa.
 
 1. Escolha os prompts:
-   * Para alterar prompts específicos, marque as caixas de seleção. Os botões mostram quantos prompts estão selecionados, por exemplo **Atribuir tags (4)**.
-   * Para alterar todos os avisos na exibição atual, não marque caixas de seleção. A alteração se aplica a todos os prompts que correspondem à pesquisa e aos filtros atuais.
-1. Selecione **Atribuir marcas** ou **Remover marcas**.
+   * Para alterar prompts específicos, selecione as caixas de seleção. Os botões mostram quantos prompts estão selecionados, por exemplo, **Atribuir tags (4)**.
+   * Para alterar todos os prompts na visualização atual, não marque nenhuma caixa de seleção. A alteração se aplica a todos os prompts que correspondem à pesquisa e aos filtros atuais.
+1. Selecione **Atribuir tags** ou **Remover tags**.
 1. A caixa de diálogo confirma a quantos prompts a alteração se aplica. Selecione as tags a serem adicionadas ou removidas.
 1. Selecione **Atribuir** ou **Remover**.
 
-Quando a atualização termina, a caixa de diálogo mostra quantos prompts foram atualizados, inalterados ou com falha e lista todos os prompts com falha com o motivo. Se a atualização inteira falhar, selecione **Tentar novamente**.
+Quando a atualização termina, a caixa de diálogo mostra quantos prompts foram atualizados, inalterados ou falharam e lista todos os prompts com falha com o motivo. Se a atualização inteira falhar, selecione **Tentar novamente**.
 
-![Caixa de diálogo Atribuir marcas com uma marca selecionada para 4 prompts](/help/dashboards/assets/brands-management-tags-assign-tags.png)
+![Caixa de diálogo Atribuir tags com uma tag selecionada para 4 prompts](/help/dashboards/assets/brands-management-tags-assign-tags.png)
 
-![Caixa de diálogo de atualização de marcas mostrando o número de prompts atualizados, inalterados e com falha](/help/dashboards/assets/brands-management-tags-assign-tags-result.png)
+![Caixa de diálogo Tags atualizadas mostrando o número de prompts atualizados, inalterados e com falha](/help/dashboards/assets/brands-management-tags-assign-tags-result.png)
 
 #### Filtrar prompts por tag {#filter-prompts-by-tag}
 
 Para filtrar prompts por tag:
 
-1. Na Biblioteca de Prompts, abra o filtro **Marcas**.
+1. Na Biblioteca de prompts, abra o filtro **Tags**.
 1. Selecione uma ou mais tags.
 
-A lista mostra prompts que têm **qualquer** das tags selecionadas. Ao selecionar uma tag que tenha subtags, a lista também inclui prompts marcados com essas subtags. Para remover uma marca do filtro, selecione **x** em seu rótulo.
+A lista mostra prompts que têm **qualquer** uma das tags selecionadas. Ao selecionar uma tag que tenha subtags, a lista também inclui prompts marcados com essas subtags. Para remover uma tag do filtro, selecione **x** no respectivo rótulo.
 
 #### Importar e exportar tags com CSV {#import-and-export-tags-with-csv}
 
-* **Exportar CSV** inclui uma coluna **de marcas** com as marcas de cada prompt.
-* **Importar CSV** lê uma coluna **de marcas** opcional. As outras colunas são **prompt** e **category** (obrigatório) e **subcategory** (opcional).
+* **Exportar CSV** inclui uma coluna **tags** com as tags de cada prompt.
+* **Importar CSV** lê uma coluna **tags** opcional. As outras colunas são **prompt** e **categoria** (obrigatória) e **subcategoria** (opcional).
 
 Na coluna **tags**:
 
-* Separe as marcas com um ponto e vírgula (`;`).
-* Gravar uma submarca como `Tag > Sub-tag`.
+* Separe as tags com ponto e vírgula (`;`).
+* Escreva uma subtag como `Tag > Sub-tag`.
 
 Por exemplo: `Product line > Espresso; Campaign > Holiday 2026`
 
@@ -386,35 +386,35 @@ Se uma tag no arquivo ainda não existir, ela será criada durante a importaçã
 
 ### Atribuir tags ao rastrear prompts {#assign-tags-when-you-track-prompts}
 
-Ao acompanhar um tópico de **Visão geral da visibilidade**, **Pesquisa de Solicitação** ou **Comparação de Mercado**, você pode marcar os novos prompts na mesma etapa. Não é mais necessário abrir a Biblioteca de prompts posteriormente para marcá-los.
+Ao acompanhar um tópico de **Visão geral da visibilidade**, **Pesquisa de prompts** ou **Comparação de mercado**, você pode marcar os novos prompts na mesma etapa. Não é mais necessário abrir a Biblioteca de prompts posteriormente para marcá-los.
 
-1. Abra a **Visão Geral da Visibilidade**, a **Pesquisa de Solicitação** ou a **Comparação de Mercado**.
-1. Em um tópico ou linha de prompt, selecione **Rastrear**.
+1. Abra **Visão geral de visibilidade**, **Pesquisa de prompts** ou **Comparação de mercado**.
+1. Em uma linha de tópico ou prompt, selecione **Rastrear**.
 
-   ![Tabela de tópicos de Comparação de Mercado com um botão Rastrear em cada linha](/help/dashboards/assets/brands-management-tags-market-comparison-track.png)
+   ![Tabela de tópicos da Comparação de mercado com um botão Rastrear em cada linha](/help/dashboards/assets/brands-management-tags-market-comparison-track.png)
 
-1. Na caixa de diálogo, selecione os prompts a serem adicionados e escolha a **Marca**, **Mercado**, **Idioma** e **Categoria**. O campo **Marcas** é exibido depois que você escolhe a marca e o mercado.
-1. Em **Marcas**, selecione uma ou mais marcas. Você também pode selecionar **Criar marca** para criar uma nova marca.
+1. Na caixa de diálogo, selecione os prompts a serem adicionados e escolha a **Marca**, **Mercado**, **Idioma** e **Categoria**. O campo **Tags** é exibido depois que você escolhe a marca e o mercado.
+1. Em **Tags**, selecione uma ou mais tags. Você também pode selecionar **Criar tag** para criar uma nova tag.
 1. Selecione **Adicionar prompts**.
 
-![Adicionar tópico à caixa de diálogo de configuração com o campo Marcas e uma marca selecionada](/help/dashboards/assets/brands-management-tags-track-dialog.png)
+![Caixa de diálogo Adicionar tópico à configuração com o campo Tags e uma tag selecionada](/help/dashboards/assets/brands-management-tags-track-dialog.png)
 
-Lembre-se destes pontos:
+Tenha estes pontos em mente:
 
-* As marcas selecionadas são aplicadas a **todos** os prompts adicionados nessa etapa. Para fornecer prompts a diferentes tags, rastreie-as separadamente ou altere suas tags posteriormente na Biblioteca de Prompts.
-* As tags são específicas de uma marca e de um mercado. Se você alterar a marca ou mercado na caixa de diálogo, as tags selecionadas serão apagadas.
-* Se um prompt rastreado já estiver na Biblioteca de Prompts, as tags desse prompt serão substituídas pelas tags selecionadas na caixa de diálogo. Se você não selecionar nenhuma tag, suas tags personalizadas existentes serão removidas.
+* As tags selecionadas são aplicadas a **todos** os prompts adicionados nessa etapa. Para atribuir tags diferentes aos prompts, rastreie-os separadamente ou altere as respectivas tags depois na Biblioteca de prompts.
+* As tags são específicas de uma marca e de um mercado. Se você alterar a marca ou o mercado na caixa de diálogo, as tags selecionadas serão apagadas.
+* Se um prompt rastreado já estiver na Biblioteca de prompts, as tags desse prompt serão substituídas pelas tags selecionadas na caixa de diálogo. Se você não selecionar nenhuma tag, as tags personalizadas existentes serão removidas.
 
-### Limites de tag personalizada {#custom-tag-limits}
+### Limites de tags personalizadas {#custom-tag-limits}
 
 | Limite | Valor |
 |---|---|
 | Comprimento do nome da tag | 100 caracteres |
 | Níveis de tag | Tag e um nível de subtag |
 | Tags por prompt | 50, incluindo a categoria e a subcategoria do prompt |
-| Tags em um filtro Biblioteca de Prompt | 50 |
+| Tags em um filtro Biblioteca de prompt | 50 |
 
-Para obter mais informações sobre a Biblioteca de Solicitações, consulte [Biblioteca de Solicitações](/help/dashboards/prompt-management.md#prompt-library).
+Para obter mais informações sobre a Biblioteca de prompts, consulte [Biblioteca de prompts](/help/dashboards/prompt-management.md#prompt-library).
 
 ## Rastrear outras marcas {#track-other-brands}
 
